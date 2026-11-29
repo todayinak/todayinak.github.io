@@ -1289,3 +1289,19 @@ body.n21-page main.n21 .sec{padding-top:26px}
 .n21kit-fine{font-size:15px;line-height:1.5;color:var(--gray)}
 .n21kit-fine a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
 @media (max-width:560px){.signup-action .n21kit{flex-direction:column}.signup-action .n21kit button{width:100%}}
+
+
+/* Paid Featured event badge. Only appears when events.json has featured:true. */
+.pill.featured{
+  background:var(--green);
+  color:var(--void);
+  font:800 11.5px/1.3 Inter,sans-serif;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+}
+.card.featured-card{
+  border-color:var(--green);
+  box-shadow:0 0 0 1px color-mix(in srgb,var(--green) 55%,transparent);
+}
+.featured-band{margin:0 0 22px}
+.featured-band .sech{color:var(--green)}

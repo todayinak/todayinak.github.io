@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fur Rondy 2027 in Anchorage: dates, events and where to stay</title>
+<meta name="description" content="Fur Rendezvous (Fur Rondy) runs Thursday, Feb 25 through Sunday, Mar 7, 2027 in Anchorage. Plan the parade, sled dog races, fireworks, the Running of the Reindeer, and the Iditarod ceremonial start on Saturday, Mar 6. Times are Alaska time.">
+<meta name='impact-site-verification' value='296fdaff-3c85-4fa4-a2dd-ec15bf39f020'>
+<meta name="google-site-verification" content="R-UyxeZQOgapG3BMBy2vlycc2zH-wJ_AVFE5U5Wilqs">
+<meta name="google-site-verification" content="XUgCnjfqnmBOgDKfXt2SQeZYLD7qbN6veQSigK6uvdg">
+<meta name="theme-color" content="#0D1626" id="theme-color">
+<script>
+(function(){
+  var KEY="tia-theme";
+  var THEMES={aurora:"#0D1626",dark:"#0D1626",light:"#F3F6FB",bw:"#FFFFFF",fireweed:"#1A0B14",blush:"#FBF3F6",glacier:"#071820",sunset:"#1A0E0C"};
+  var NAMES={aurora:"Aurora",light:"Light",bw:"Black & White",fireweed:"Fireweed",blush:"Blush",glacier:"Glacier",sunset:"Sunset"};
+  function known(t){ if(!t) return null; if(t==="dark") return "aurora"; if(t==="pink") return "fireweed"; return THEMES[t] ? t : null; }
+  function preferred(){
+    try{ var s=known(localStorage.getItem(KEY)); if(s) return s; }catch(e){}
+    return (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) ? "bw" : "aurora";
+  }
+  function apply(theme){
+    theme=known(theme)||"aurora";
+    document.documentElement.setAttribute("data-theme", theme);
+    var meta=document.getElementById("theme-color");
+    if(meta) meta.setAttribute("content", THEMES[theme]);
+    var btn=document.getElementById("theme-menu");
+    if(btn) btn.setAttribute("aria-label", "Color theme, "+(NAMES[theme]||theme)+" selected. Open to change.");
+    var list=document.getElementById("theme-options");
+    if(list){
+      var opts=list.querySelectorAll("[data-theme-value]");
+      for(var i=0;i<opts.length;i++){
+        var on=opts[i].getAttribute("data-theme-value")===theme;
+        opts[i].setAttribute("aria-selected", on?"true":"false");
+        opts[i].tabIndex=on?0:-1;
+      }
+    }
+  }
+  function save(theme){ try{ localStorage.setItem(KEY, theme); }catch(e){} apply(theme); }
+  apply(preferred());
+  function closeMenu(){
+    var list=document.getElementById("theme-options"), btn=document.getElementById("theme-menu");
+    if(!list||!btn) return;
+    list.hidden=true;
+    btn.setAttribute("aria-expanded","false");
+  }
+  function openMenu(){
+    var list=document.getElementById("theme-options"), btn=document.getElementById("theme-menu");
+    if(!list||!btn) return;
+    list.hidden=false;
+    btn.setAttribute("aria-expanded","true");
+    var sel=list.querySelector('[aria-selected="true"]')||list.querySelector("[data-theme-value]");
+    if(sel) sel.focus();
+  }
+  function wire(){
+    apply(preferred());
+    var root=document.getElementById("theme-picker"), btn=document.getElementById("theme-menu"), list=document.getElementById("theme-options");
+    if(!root||!btn||!list) return;
+    btn.addEventListener("click", function(ev){ ev.stopPropagation(); if(list.hidden) openMenu(); else closeMenu(); });
+    list.addEventListener("click", function(ev){
+      var t=ev.target.closest("[data-theme-value]");
+      if(!t) return;
+      ev.preventDefault();
+      save(t.getAttribute("data-theme-value"));
+      closeMenu();
+      btn.focus();
+    });
+    document.addEventListener("click", function(ev){ if(!root.contains(ev.target)) closeMenu(); });
+    document.addEventListener("keydown", function(ev){
+      if(list.hidden) return;
+      var opts=[].slice.call(list.querySelectorAll("[data-theme-value]"));
+      var i=opts.indexOf(document.activeElement);
+      if(ev.key==="Escape"){ ev.preventDefault(); closeMenu(); btn.focus(); return; }
+      if(ev.key==="ArrowRight"||ev.key==="ArrowDown"){ ev.preventDefault(); opts[(i+1+opts.length)%opts.length].focus(); }
+      if(ev.key==="ArrowLeft"||ev.key==="ArrowUp"){ ev.preventDefault(); opts[(i-1+opts.length)%opts.length].focus(); }
+      if(ev.key==="Home"){ ev.preventDefault(); opts[0].focus(); }
+      if(ev.key==="End"){ ev.preventDefault(); opts[opts.length-1].focus(); }
+    });
+  }
+  document.addEventListener("DOMContentLoaded", wire);
+})();
+</script>
+
+<link rel="canonical" href="https://todayinak.com/guides/fur-rondy/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Today in AK">
+<meta property="og:title" content="Fur Rondy 2027 in Anchorage: dates, events and where to stay">
+<meta property="og:description" content="Fur Rendezvous (Fur Rondy) runs Thursday, Feb 25 through Sunday, Mar 7, 2027 in Anchorage. Plan the parade, sled dog races, fireworks, the Running of the Reindeer, and the Iditarod ceremonial start on Saturday, Mar 6. Times are Alaska time.">
+<meta property="og:url" content="https://todayinak.com/guides/fur-rondy/">
+<meta property="og:image" content="https://todayinak.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fur Rondy 2027 in Anchorage">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fur Rondy 2027 in Anchorage: dates, events and where to stay">
+<meta name="twitter:description" content="Fur Rendezvous (Fur Rondy) runs Thursday, Feb 25 through Sunday, Mar 7, 2027 in Anchorage. Plan the parade, sled dog races, fireworks, the Running of the Reindeer, and the Iditarod ceremonial start on Saturday, Mar 6. Times are Alaska time.">
+<meta name="twitter:image" content="https://todayinak.com/assets/og-image.png">
+<!-- Generated by tools/guides_pages.py. Do not hand-edit; edit that file and re-run tools/render.py. -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Fur Rondy 2027 in Anchorage: dates, events and where to stay","description":"Fur Rendezvous (Fur Rondy) runs Thursday, Feb 25 through Sunday, Mar 7, 2027 in Anchorage. Plan the parade, sled dog races, fireworks, the Running of the Reindeer, and the Iditarod ceremonial start on Saturday, Mar 6. Times are Alaska time.","url":"https://todayinak.com/guides/fur-rondy/","isPartOf":{"@type":"WebSite","name":"Today in AK","url":"https://todayinak.com/"},"about":"Fur Rendezvous 2027 and the Iditarod ceremonial start in Anchorage"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"When is Fur Rondy 2027?","acceptedAnswer":{"@type":"Answer","text":"Fur Rendezvous, better known as Fur Rondy, runs Thursday, Feb 25 through Sunday, Mar 7, 2027, in Anchorage. Those dates are from the official festival site, furrondy.net."}},{"@type":"Question","name":"When is the 2027 Iditarod ceremonial start?","acceptedAnswer":{"@type":"Answer","text":"Saturday, Mar 6, 2027, at 10:00 AM, in downtown Anchorage. The official restart is Sunday, Mar 7, at 2:00 PM, in Willow. Those times are from the official Iditarod calendar."}},{"@type":"Question","name":"Is Fur Rondy free?","acceptedAnswer":{"@type":"Answer","text":"Many of the big outdoor events are free to watch, including the World Championship Sled Dog Races, the Grand Parade, the Outhouse Races, the fireworks at Ship Creek, the snow sculptures and the carnival grounds (rides are priced by the operator). Some ticketed events cost extra. Check the official event page before you go."}},{"@type":"Question","name":"Where should I stay?","acceptedAnswer":{"@type":"Answer","text":"Downtown Anchorage is the most practical base. The sled dog starts, the parade, the outhouse races and the Running of the Reindeer are all on or near 4th, 5th and 6th Avenues. If you also want to see the Iditarod restart, that is in Willow the next afternoon, about a 90-minute drive north."}},{"@type":"Question","name":"What should I wear?","acceptedAnswer":{"@type":"Answer","text":"Plan for cold, wind and standing still outdoors. Boots with grip, a warm hat, mittens, and a layer you can add or take off matter more than a costume. The parade, sled dog starts and fireworks are easier if you can step inside to warm up between them."}}]}]}</script>
+<link rel="preload" href="/assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=9688e35e">
+<link rel="icon" href="/favicon.ico" sizes="any">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brandrow"><span class="mark"><i></i>TODAY IN AK</span><div class="brandactions"><a class="nav21" href="/21-plus/">21+ Nights</a><div class="theme-picker" id="theme-picker"><button type="button" class="theme-toggle" id="theme-menu" aria-label="Color theme, Aurora selected. Open to change." aria-haspopup="listbox" aria-expanded="false" aria-controls="theme-options"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 2.2 17.7c.7-.2 1-1 .6-1.6-.3-.5-.5-1.1-.5-1.7a2.4 2.4 0 0 1 2.4-2.4h1.2A4.1 4.1 0 0 0 21 11.1 9 9 0 0 0 12 3z"/><circle class="dot" cx="8" cy="10" r="1.15"/><circle class="dot" cx="12" cy="7.4" r="1.15"/><circle class="dot" cx="16.2" cy="9.2" r="1.15"/><circle class="dot" cx="9.6" cy="14.2" r="1.15"/></svg></button><div class="theme-menu" id="theme-options" role="listbox" aria-label="Color theme" hidden><p class="theme-menu-label" id="theme-menu-label">Color theme</p><button type="button" role="option" class="theme-swatch" data-theme-value="aurora" aria-label="Aurora" aria-selected="true"><i style="--swatch:#5EF2B5;--swatch-bg:#0D1626"></i><span>Aurora</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="light" aria-label="Light" aria-selected="false" tabindex="-1"><i style="--swatch:#0B6B4C;--swatch-bg:#F3F6FB"></i><span>Light</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="bw" aria-label="Black &amp; White" aria-selected="false" tabindex="-1"><i style="--swatch:#111111;--swatch-bg:#FFFFFF"></i><span>Black &amp; White</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="fireweed" aria-label="Fireweed" aria-selected="false" tabindex="-1"><i style="--swatch:#FF6BA8;--swatch-bg:#1A0B14"></i><span>Fireweed</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="blush" aria-label="Blush" aria-selected="false" tabindex="-1"><i style="--swatch:#A81B58;--swatch-bg:#FBF3F6"></i><span>Blush</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="glacier" aria-label="Glacier" aria-selected="false" tabindex="-1"><i style="--swatch:#7EE0F2;--swatch-bg:#071820"></i><span>Glacier</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="sunset" aria-label="Sunset" aria-selected="false" tabindex="-1"><i style="--swatch:#FF8A5B;--swatch-bg:#1A0E0C"></i><span>Sunset</span></button></div></div><a class="handle" href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">@todayinak</a></div></div>
+    <p class="kicker">Winter visitor guide</p>
+    <h1>Fur Rondy 2027 in Anchorage</h1>
+    <p class="hero-q">When is it, what is free to watch, and where should you stay?</p>
+    <p class="range">Thursday, Feb 25 through Sunday, Mar 7, 2027</p>
+    <nav class="chips" aria-label="Sections"><a href="/">This week</a><a href="/things-to-do-in-anchorage/">Things to do</a><a href="/this-weekend/">This weekend</a><a href="/holiday-events/">Holiday events</a><a href="/holiday-lights/">Holiday lights map</a><a href="/december/">December</a><a href="/guides/">Guides</a><a href="/submit/">Submit your event</a></nav>
+    <p class="updated">Updated Sat Nov 28, 2026 · Alaska time</p>
+  </div>
+</header>
+
+<main>
+<section class="sec wrap guide">
+<nav class="chips catnav" aria-label="On this page"><a href="#why">Book now</a><a href="#weekend1">First weekend</a><a href="#weekend2">Iditarod weekend</a><a href="#all-week">All week</a><a href="#plan">A simple plan</a><a href="#faq">Questions</a></nav>
+  <p class="lede">Fur Rendezvous, better known as Fur Rondy, is Anchorage's big winter festival. In 2027 it runs <b>Thursday, Feb 25 through Sunday, Mar 7</b>. The Iditarod ceremonial start is downtown on <b>Saturday, Mar 6, at 10:00 AM</b>, in the middle of the second Rondy weekend. Times are Alaska time. Event times can still change, so check the official schedule before you go.</p>
+  <p>Official sources: the <a href="https://furrondy.net/" rel="noopener" target="_blank">Fur Rondy homepage</a>, the <a href="https://events.furrondy.net/" rel="noopener" target="_blank">2027 events schedule</a>, and the <a href="https://iditarod.com/calendar/" rel="noopener" target="_blank">Iditarod calendar</a>.</p>
+
+  <h2 id="why">Why book now</h2>
+  <p>Downtown rooms for late February and early March go early, especially for the two festival weekends and the Iditarod start. If you are flying in, this is the window to look at flights and a place to stay, even if you pick the exact events later.</p>
+  <aside class="bookcard" aria-label="Places to stay for Fur Rondy">
+    <p class="fchead">Book a place to stay downtown</p>
+    <p>Most Rondy events and the Iditarod ceremonial start are on or near 4th Avenue. A downtown stay means you can walk to the parade, the sled dog starts and the Running of the Reindeer. Rooms for late February go early, so it is worth looking now. We may earn a small commission if you book through these links, at no extra cost to you.</p>
+    <p class="booklinks">
+      <a href="https://www.stay22.com/allez/roam?aid=todayinak&amp;address=Downtown%20Anchorage%2C%20Alaska&amp;campaign=fur-rondy-2027" rel="sponsored noopener" target="_blank">Places to stay near downtown Anchorage</a>
+      <a href="https://www.stay22.com/allez/roam?aid=todayinak&amp;address=Willow%2C%20Alaska&amp;campaign=iditarod-restart-2027" rel="sponsored noopener" target="_blank">Places to stay near Willow for the Iditarod restart</a>
+    </p>
+    <p class="affil-note">Some links may earn Today in AK a small commission at no extra cost to you.</p>
+    <p class="affil-note">See our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
+  </aside>
+
+
+  <h2 id="weekend1">First weekend: Fri Feb 26 to Sun Feb 28</h2>
+  <p>This is the busiest stretch of the first week, with the sprint sled dog races, the parade and the fireworks.</p>
+  <ul>
+    <li><b><a href="https://events.furrondy.net/events/open-world-championship-sled-dog-races" rel="noopener" target="_blank">World Championship Sled Dog Races</a>.</b> Friday, Saturday and Sunday, Feb 26 to 28. The official listing is a noon start at 4th Avenue and D Street, with a window from 11:30 AM to 2:00 PM. Teams run a 26-mile heat each day. Free to watch.</li>
+    <li><b>Grand Parade.</b> Saturday, Feb 27, 10:30 AM to noon, on 5th and 6th Avenues. Alaska's largest winter parade. Free to watch. Details are on the <a href="https://events.furrondy.net/" rel="noopener" target="_blank">official schedule</a>.</li>
+    <li><b><a href="https://events.furrondy.net/events/outhouse-races" rel="noopener" target="_blank">Outhouse Races</a>.</b> Saturday, Feb 27, 4:00 to 5:30 PM, on 4th Avenue between E and F Streets. Teams push decorated, ski-mounted outhouses. Free to watch.</li>
+    <li><b><a href="https://events.furrondy.net/events/rondy-fireworks-extravaganza" rel="noopener" target="_blank">Fireworks Extravaganza</a>.</b> Saturday, Feb 27, 7:30 PM, at Ship Creek, Small Boat Harbor. The official listing calls this Alaska's largest fireworks show and says it is free. You can also watch from many downtown viewpoints.</li>
+    <li><b>Frostbite Footrace, Costume Fun Run and Frosty Paw Dog Jog.</b> Saturday, Feb 27. The official listing shows an 8:00 AM meeting time and a 9:30 AM start from the 5th Avenue skywalk at the Egan Center. See the <a href="https://events.furrondy.net/" rel="noopener" target="_blank">official schedule</a> to enter or watch.</li>
+  </ul>
+
+  <h2 id="weekend2">Second weekend: Fri Mar 5 to Sun Mar 7, plus the Iditarod</h2>
+  <p>Saturday, Mar 6, is the overlap day: the Iditarod leaves downtown in the morning, and the Running of the Reindeer is on 4th Avenue that afternoon.</p>
+  <ul>
+    <li><b><a href="https://iditarod.com/calendar/" rel="noopener" target="_blank">Iditarod ceremonial start</a>.</b> Saturday, Mar 6, 2027, at 10:00 AM, downtown Anchorage. The Iditarod race center describes teams leaving from 4th Avenue and D Street, about two minutes apart, on an 11-mile run through town. This start does not count toward race time. See the <a href="https://iditarod.com/race-center/" rel="noopener" target="_blank">Iditarod race center</a> for how the morning works.</li>
+    <li><b><a href="https://events.furrondy.net/events/reindeer" rel="noopener" target="_blank">Running of the Reindeer</a>.</b> Saturday, Mar 6. The official listing shows a 3:30 PM window and a 4:00 PM start on 4th Avenue between D and H Streets, starting at G Street. Costumed runners go down the avenue ahead of live reindeer. It is a fundraiser for Toys for Tots. Spectator viewing is from the sidewalks. Runner registration was not open yet when we read the official page.</li>
+    <li><b><a href="https://iditarod.com/calendar/" rel="noopener" target="_blank">Iditarod official restart</a>.</b> Sunday, Mar 7, 2027, at 2:00 PM, in Willow. This is when the timed race to Nome begins. Willow is in the Mat-Su, about a 90-minute drive from downtown in good road conditions. Check 511.alaska.gov before you go.</li>
+    <li><b>Iditarod Musher Meet and Greet and Banquet.</b> Thursday, Mar 4, at the Dena'ina Center. Ticketed. Details are on the <a href="https://iditarod.com/calendar/" rel="noopener" target="_blank">Iditarod calendar</a>.</li>
+  </ul>
+
+  <h2 id="all-week">Running through the festival</h2>
+  <ul>
+    <li><b><a href="https://events.furrondy.net/events/alaska-state-snow-sculpture-championship" rel="noopener" target="_blank">Alaska State Snow Sculpture Championship</a>.</b> Carving begins Saturday, Feb 20, at Ship Creek Avenue, across from the Comfort Inn, and the finished sculptures are on view through Sunday, Mar 7. Free to view. You can vote for People's Choice.</li>
+    <li><b><a href="https://events.furrondy.net/events/rondy-carnival" rel="noopener" target="_blank">Rondy Carnival</a>.</b> Thursday to Sunday, Feb 25 to 28, and Thursday to Sunday, Mar 4 to 7, at 3rd Avenue and E Street. Entry to the grounds is open; ride prices are set by the operator. Weekend hours are longer than weekdays. Check the official page for that day's hours.</li>
+    <li><b><a href="https://events.furrondy.net/events/blanket-toss" rel="noopener" target="_blank">Blanket Toss</a>.</b> A family event at the carnival lot, 3rd Avenue and E Street: Friday, Feb 26, 5:30 to 7:00 PM; Saturday, Feb 27, 4:00 to 5:30 PM; Friday, Mar 5, 5:30 to 7:00 PM; and Saturday, Mar 6, 5:30 to 7:00 PM.</li>
+    <li><b><a href="https://events.furrondy.net/events/charlotte-jensen-native-arts-market" rel="noopener" target="_blank">Charlotte Jensen Native Arts Market</a>.</b> Wednesday, Mar 3 through Sunday, Mar 7, at Dimond Center, 800 E Dimond Blvd. Official hours are 10:00 AM to 6:00 PM Wednesday through Saturday, and noon to 5:00 PM on Sunday. Free to browse. More than 125 Alaska Native artists, including basket weaving, beadwork and carving.</li>
+  </ul>
+  <p>The official schedule lists many more events, including a kids' pre-parade party, talent shows and ticketed evening events. We left 21-and-over parties off this page. For the full list, use <a href="https://events.furrondy.net/" rel="noopener" target="_blank">events.furrondy.net</a>.</p>
+
+  <h2 id="plan">A simple plan for visitors</h2>
+  <ol>
+    <li>Stay downtown if you can, so you can walk to 4th Avenue.</li>
+    <li>Pick one full weekend, or both if you have the time. The first weekend has the sprint sled dog races, the parade and the fireworks. The second has the Iditarod start and the Running of the Reindeer.</li>
+    <li>Build in warm-up stops. You will be standing outside in late February.</li>
+    <li>If you have a spare evening, look at an aurora tour, or a day trip to Girdwood for Alyeska. Leave a free night in case the sky is cloudy.</li>
+    <li>For the Willow restart, treat Sunday, Mar 7, as a road-trip day and check winter driving conditions first.</li>
+  </ol>
+  <aside class="bookcard" aria-label="Tours during Fur Rondy">
+    <p class="fchead">Aurora, dog sledding and Alyeska</p>
+    <p>If you are here for the festival, you may also want a night-sky tour, a dog sled outing, or a day on the hill in Girdwood. Sightings and trail conditions are never guaranteed. We may earn a small commission if you book through these links, at no extra cost to you.</p>
+    <p class="booklinks">
+      <a href="https://www.viator.com/tours/Anchorage/Anchorage-Aurora-Quest-Northern-Lights-Photo-Tour/d4152-9299P8?pid=P00331912&amp;mcid=42383&amp;medium=link" rel="sponsored noopener" target="_blank">Book an aurora tour on Viator</a>
+      <a href="https://www.getyourguide.com/anchorage-l978/anchorage-northern-lights-tour-t544614/?partner_id=OXJORSW" rel="sponsored noopener" target="_blank">Book an aurora tour on GetYourGuide</a>
+      <a href="https://www.getyourguide.com/anchorage-l978/dog-sledding-tc203/?partner_id=OXJORSW" rel="sponsored noopener" target="_blank">Look at dog sledding on GetYourGuide</a>
+      <a href="https://www.viator.com/Girdwood/d22916?pid=P00331912&amp;mcid=42383&amp;medium=link" rel="sponsored noopener" target="_blank">Alyeska and Girdwood tours on Viator</a>
+    </p>
+    <p class="affil-note">Some links may earn Today in AK a small commission at no extra cost to you.</p>
+    <p class="affil-note">See our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
+  </aside>
+
+
+  <h2 id="faq">Common questions</h2>
+  <div class="guidefaq">
+    <details>
+      <summary>When is Fur Rondy 2027?</summary>
+      <p>Fur Rendezvous, better known as Fur Rondy, runs Thursday, Feb 25 through Sunday, Mar 7, 2027, in Anchorage. Those dates are from the official festival site, furrondy.net.</p>
+    </details>
+    <details>
+      <summary>When is the 2027 Iditarod ceremonial start?</summary>
+      <p>Saturday, Mar 6, 2027, at 10:00 AM, in downtown Anchorage. The official restart is Sunday, Mar 7, at 2:00 PM, in Willow. Those times are from the official Iditarod calendar.</p>
+    </details>
+    <details>
+      <summary>Is Fur Rondy free?</summary>
+      <p>Many of the big outdoor events are free to watch, including the World Championship Sled Dog Races, the Grand Parade, the Outhouse Races, the fireworks at Ship Creek, the snow sculptures and the carnival grounds (rides are priced by the operator). Some ticketed events cost extra. Check the official event page before you go.</p>
+    </details>
+    <details>
+      <summary>Where should I stay?</summary>
+      <p>Downtown Anchorage is the most practical base. The sled dog starts, the parade, the outhouse races and the Running of the Reindeer are all on or near 4th, 5th and 6th Avenues. If you also want to see the Iditarod restart, that is in Willow the next afternoon, about a 90-minute drive north.</p>
+    </details>
+    <details>
+      <summary>What should I wear?</summary>
+      <p>Plan for cold, wind and standing still outdoors. Boots with grip, a warm hat, mittens, and a layer you can add or take off matter more than a costume. The parade, sled dog starts and fireworks are easier if you can step inside to warm up between them.</p>
+    </details>
+  </div>
+  <p>Back to our <a href="/guides/">guides</a>, the <a href="/winter-things-to-do-in-anchorage/">winter things to do</a> list, or the <a href="/">weekly calendar</a>.</p>
+
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="mark"><i></i>TODAY IN AK</span>
+    <p>Alaska events, all in one place.</p>
+    <div class="footsignup" id="weekmail">
+    <div class="signup-grid">
+      <div class="signup-copy">
+        <p class="signup-title">Get the best Alaska events every Thursday.</p>
+        <p class="signup-lead">A short, free email with Friday through Sunday picks. Unsubscribe any time.</p>
+        <p class="fine">We'll never sell your address.</p>
+      </div>
+      <div class="signup-action">
+        <!-- Newsletter embed is the Beehiiv v3 loader. Form id comes from beehiiv_form_id in data/site.json. -->
+    <div class="signupembed" id="footsignup">
+      <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="2e680f3e-5587-47b9-ac3c-01aea594638c"></script>
+      <noscript><p class="fine">Get the email at <a href="https://todays-newsletter-29fbf8.beehiiv.com" rel="noopener" target="_blank">todays-newsletter-29fbf8.beehiiv.com</a>.</p></noscript>
+    </div>
+        <p class="signup-text-link"><a class="signup-text-btn" href="/text-alerts/">I'd rather get a text <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      </div>
+    </div>
+  </div>
+    <p class="links"><a href="/">This week in Alaska</a><a href="/things-to-do-in-anchorage/">Things to do</a><a href="/this-weekend/">This weekend</a><a href="/guides/">Guides</a><a href="/holiday-events/">Holiday events</a><a href="/holiday-lights/">Holiday lights map</a><a href="/december/">December</a><a href="/submit/">Submit your event</a><a href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">Instagram · @todayinak</a><a href="https://www.facebook.com/profile.php?id=61595774151541" rel="noopener" target="_blank">Facebook</a><a href="/text-alerts/">Text-alert waitlist</a><a href="/advertise/">Advertise</a><a href="/privacy/">Privacy</a><a href="/affiliate-disclosure/">Affiliate disclosure</a><a href="/21-plus/">21+ Nights</a></p>
+    <p><b>Want your event featured?</b> <a href="/submit/">Submit it here</a>, or <a href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">DM @todayinak on Instagram</a>.</p>
+    <p class="fine">Most listings are free. Featured events are paid placements and are marked as Featured. Details, menus and hours change. Always check with the venue, organizer or truck before you go.</p>
+    
+  </div>
+</footer>
+<script data-goatcounter="https://todayinak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  var skip = /(?:^|\.)(instagram\.com|facebook\.com|todayinak\.com)$/i;
+  document.addEventListener("click", function(ev){
+    var a = ev.target.closest && ev.target.closest("a[href]");
+    if (!a || !window.goatcounter || !goatcounter.count) return;
+    var href = a.getAttribute("href") || "";
+    if (href.charAt(0) === "#" || href.indexOf("mailto:") === 0) return;
+    var host = "";
+    try { host = a.hostname || ""; } catch (err) { return; }
+    if (!host || host === location.hostname) return;
+    if (skip.test(host)) return;
+    var rel = a.getAttribute("rel") || "";
+    var name = a.getAttribute("data-count");
+    if (!name) {
+      name = (/\bsponsored\b/.test(rel) ? "affiliate-" : "out-") + host.replace(/^www\./, "");
+    }
+    goatcounter.count({
+      path: "/click/" + name,
+      title: (a.textContent || "").replace(/\s+/g, " ").trim().slice(0, 80),
+      event: true
+    });
+  }, true);
+})();
+</script>
+</body>
+</html>
