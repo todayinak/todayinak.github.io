@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-11-28",
  "timezone_note": "All times are Alaska time (AKDT through Sat Oct 31, AKST from Sun Nov 1).",
  "disclaimer": "Details can change. Check with the organizer before you go.",
  "events": [
@@ -31,140 +31,6 @@
    "url": "https://dimondcenter.com/events/"
   },
   {
-   "id": "2026-11-25-weekly-community-storytime-at-the-zoo",
-   "date": "2026-11-25",
-   "time": "10:30 AM",
-   "title": "Weekly Community Storytime at the Zoo",
-   "category": "Family & Outdoors",
-   "venue": "Alaska Zoo, 4731 O'Malley Rd",
-   "town": "Anchorage",
-   "price": "Included with zoo admission",
-   "ages": "All ages",
-   "start": "10:30",
-   "end": "11:00",
-   "note": "30-minute animal storybook reading in Gateway Hall; best for ages 4–7.",
-   "url": "https://www.alaskazoo.org/event-calendar/2026/november-25-weekly-community-storytime"
-  },
-  {
-   "id": "2026-11-25-handprint-art-at-muldoon-library",
-   "date": "2026-11-25",
-   "time": "2:30 PM",
-   "title": "Handprint Art at Muldoon Library",
-   "category": "Family & Outdoors",
-   "venue": "Muldoon Library, 1251 Muldoon Rd",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "14:30",
-   "end": "16:00",
-   "note": "Drop-in handprint crafts for kids.",
-   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=20874"
-  },
-  {
-   "id": "2026-11-25-mommy-mingle-at-hoarfrost-distilling",
-   "date": "2026-11-25",
-   "time": "3 PM",
-   "title": "Mommy Mingle at Hoarfrost Distilling",
-   "category": "Food & Drink",
-   "venue": "Hoarfrost Distilling, 3501 Lathrop St Ste F",
-   "town": "Fairbanks",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "15:00",
-   "end": "17:00",
-   "worth_the_drive": true,
-   "note": "Weekly social with mocktails and cocktails. Babies, partners and friends are welcome.",
-   "url": "https://www.explorefairbanks.com/event/mommy-mingle-at-hoarfrost-distilling/12655/"
-  },
-  {
-   "id": "2026-11-25-planetarium-show-james-webb-space-telescope",
-   "date": "2026-11-25",
-   "time": "4:30 PM",
-   "title": "Planetarium Show: James Webb Space Telescope",
-   "category": "Arts & Talks",
-   "venue": "Thomas Planetarium, Anchorage Museum, 625 C St",
-   "town": "Anchorage",
-   "price": "$6 plus museum admission; $3 for members",
-   "ages": "All ages",
-   "start": "16:30",
-   "end": "17:15",
-   "note": "Live interactive 45-minute planetarium show featuring images from the James Webb Space Telescope.",
-   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=coq4jeoohuje0gtl7sshf793h0_20261126T003000Z"
-  },
-  {
-   "id": "2026-11-25-girdwood-community-thanksgiving",
-   "date": "2026-11-25",
-   "time": "5 PM",
-   "title": "Girdwood Community Thanksgiving",
-   "category": "Food & Drink",
-   "venue": "Alyeska Resort Daylodge",
-   "town": "Girdwood",
-   "price": "Free; bring a dish if you can",
-   "ages": "All ages",
-   "start": "17:00",
-   "end": "20:00",
-   "note": "Turkey with all the trimmings for friends and neighbors, hosted by Girdwood churches and community groups. Everyone welcome.",
-   "url": "https://www.visitgirdwood.com/events/community-thanksgiving-alyeska-resort"
-  },
-  {
-   "id": "2026-11-25-thanksgiving-dessert-auction",
-   "date": "2026-11-25",
-   "time": "5 PM",
-   "title": "Thanksgiving Dessert Auction",
-   "category": "Food & Drink",
-   "venue": "Grace Ridge Brewing",
-   "town": "Homer",
-   "price": "Free to attend; bid on desserts",
-   "ages": "Ages not listed (brewery tasting room)",
-   "start": "17:00",
-   "end": "19:00",
-   "worth_the_drive": true,
-   "note": "Bid on homemade desserts for Thanksgiving. Proceeds support Friends of Kachemak Bay State Parks.",
-   "url": "https://www.kbbi.org/community-calendar/event/thanksgiving-dessert-auction-friends-of-kachemak-bay-state-parks-18-11-2026-13-53-22"
-  },
-  {
-   "id": "2026-11-25-geeks-who-drink-trivia-at-odd-man-rush",
-   "date": "2026-11-25",
-   "time": "6 PM",
-   "title": "Geeks Who Drink Trivia at Odd Man Rush",
-   "category": "Nightlife",
-   "venue": "Odd Man Rush Brewing, 10930 Mausel St",
-   "town": "Eagle River",
-   "price": "Free",
-   "ages": "Ages not listed (brewery tasting room)",
-   "start": "18:00",
-   "url": "https://www.oddmanrushbrewing.com/events"
-  },
-  {
-   "id": "2026-11-25-the-thanksgiving-table-a-floral-workshop",
-   "date": "2026-11-25",
-   "time": "6–8 PM",
-   "title": "The Thanksgiving Table: A Floral Workshop",
-   "category": "Make & Taste",
-   "venue": "Everett's Mat-Su Resort (Everett's Restaurant), 1850 E Bogard Rd",
-   "town": "Wasilla",
-   "price": "$125",
-   "ages": "Ages not listed",
-   "start": "18:00",
-   "end": "20:00",
-   "note": "Make a Thanksgiving centerpiece with Mountain Field Farm. Flowers, tools and a vessel included. Food and drinks sold separately. Space is limited.",
-   "url": "https://mountainfieldfarm.com/shopall/p/thanksgiving-class"
-  },
-  {
-   "id": "2026-11-25-anchorage-wolverines-vs-kenai-river-brown-bears",
-   "date": "2026-11-25",
-   "time": "7 PM",
-   "title": "Anchorage Wolverines vs. Kenai River Brown Bears",
-   "category": "Sports",
-   "venue": "Sullivan Arena, 1600 Gambell St",
-   "town": "Anchorage",
-   "price": "See ticket page",
-   "ages": "All ages",
-   "start": "19:00",
-   "note": "Thanksgiving Eve rivalry game. 21+ for the wetside area.",
-   "url": "https://tickets.anchoragewolverines.com/events/43509"
-  },
-  {
    "id": "2026-11-25-ken-ludwigs-twas-the-night-before-christmas",
    "date": "2026-11-25",
    "time": "7 PM preview; runs through Dec 20",
@@ -192,135 +58,6 @@
    "end": "20:30",
    "note": "Pay-what-you-can preview Wed Nov 25 at 7 PM; donation appreciated. Then Fri Nov 27–Sun Dec 20: Fridays 7 PM, Saturdays 3 PM and 7 PM, Sundays 3 PM. A one-hour family play with music, plus a character meet-and-greet after. General admission.",
    "url": "https://www.cyranos.org/tnbc"
-  },
-  {
-   "id": "2026-11-25-koots-comedy-open-mic",
-   "date": "2026-11-25",
-   "time": "7 PM",
-   "title": "Koot's Comedy Open Mic",
-   "category": "Comedy",
-   "venue": "Koot's, 2435 Spenard Rd",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "21+",
-   "start": "19:00",
-   "end": "22:00",
-   "note": "Weekly Wednesday open mic, 7–10 PM.",
-   "url": "https://koots.com/events"
-  },
-  {
-   "id": "2026-11-25-open-mic-at-the-fairview-inn",
-   "date": "2026-11-25",
-   "time": "8 PM",
-   "title": "Open Mic at the Fairview Inn",
-   "category": "Music",
-   "venue": "Fairview Inn, 101 Main St",
-   "town": "Talkeetna",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "start": "20:00",
-   "worth_the_drive": true,
-   "url": "https://alaskamusic.live/mat-su"
-  },
-  {
-   "id": "2026-11-25-turkeys-last-stand-with-jay-straw",
-   "date": "2026-11-25",
-   "time": "9 PM",
-   "title": "Turkey's Last Stand with Jay Straw",
-   "category": "Music",
-   "venue": "Van's Dive Bar, 1027 E 5th Ave",
-   "town": "Anchorage",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "start": "21:00",
-   "note": "Thanksgiving Eve show.",
-   "url": "https://www.facebook.com/vansdivebar/events"
-  },
-  {
-   "id": "2026-11-26-jtrr-turkey-trot",
-   "date": "2026-11-26",
-   "time": "1 mile 9:30 AM; 5K 10 AM",
-   "title": "JTRR Turkey Trot",
-   "category": "Sports",
-   "venue": "Airport Dike Trail, 2009 Radcliffe Rd",
-   "town": "Juneau",
-   "price": "5K $20; 1 mile $15",
-   "ages": "Ages not listed",
-   "start": "09:30",
-   "worth_the_drive": true,
-   "note": "Thanksgiving morning run/walk; costumes encouraged. Proceeds go to the JDHS cross-country team.",
-   "url": "https://www.raceentry.com/2026-turkey-trot-jtrr/race-information"
-  },
-  {
-   "id": "2026-11-26-tonsina-turkey-trot",
-   "date": "2026-11-26",
-   "time": "10 AM",
-   "title": "Tonsina Turkey Trot",
-   "category": "Sports",
-   "venue": "Tonsina Trailhead / Tonsina Creek Road, Seward",
-   "town": "Seward",
-   "price": "$30 adult race; $20 kids race",
-   "ages": "Ages not listed",
-   "start": "10:00",
-   "worth_the_drive": true,
-   "note": "About 4.4 miles. Fees may apply at checkout.",
-   "url": "https://runsignup.com/Race/AK/Seward/TonsinaTurkeyTrot"
-  },
-  {
-   "id": "2026-11-26-skinny-raven-turkey-trot",
-   "date": "2026-11-26",
-   "time": "5K 10:30 AM; 2-mile 10:40 AM",
-   "title": "Skinny Raven Turkey Trot",
-   "category": "Sports",
-   "venue": "Start 8th Ave & G St; indoor finish Dena'ina Civic & Convention Center",
-   "town": "Anchorage",
-   "price": "$42 ages 16+; $27 ages 15 & under",
-   "ages": "All ages",
-   "start": "10:30",
-   "url": "https://runsignup.com/Race/AK/Anchorage/TurkeyTrotAK"
-  },
-  {
-   "id": "2026-11-26-thanksgiving-buffet-at-alyeska-resort",
-   "date": "2026-11-26",
-   "time": "Seatings 12 PM, 2:30 PM & 5 PM",
-   "title": "Thanksgiving Buffet at Alyeska Resort",
-   "category": "Food & Drink",
-   "venue": "Kahiltna Court, Alyeska Resort",
-   "town": "Girdwood",
-   "price": "$99 per adult",
-   "ages": "All ages",
-   "start": "12:00",
-   "note": "Roast turkey, stuffing, seasonal sides and desserts. Reservations needed.",
-   "url": "https://www.visitgirdwood.com/events/thanksgiving-buffet-alyeska-resort"
-  },
-  {
-   "id": "2026-11-26-30-30-society-grown-folks-houseparty",
-   "date": "2026-11-26",
-   "time": "8 PM",
-   "title": "30/30 Society Grown Folks Houseparty",
-   "category": "Nightlife",
-   "venue": "The Aurora Room, 415 E St",
-   "town": "Anchorage",
-   "price": "$20",
-   "ages": "21+",
-   "start": "20:00",
-   "note": "Thanksgiving night party with DJ Thug Passion, on the top floor of the old Hard Rock Cafe building.",
-   "url": "https://www.eventbrite.com/e/3030-society-grown-folks-houseparty-tickets-2004924867249"
-  },
-  {
-   "id": "2026-11-27-alaska-native-heritage-center-black-friday-gallery-sale",
-   "date": "2026-11-27",
-   "time": "10 AM",
-   "title": "Alaska Native Heritage Center Black Friday Gallery Sale",
-   "category": "Seasonal",
-   "venue": "Alaska Native Heritage Center, 8800 Heritage Center Dr",
-   "town": "Anchorage",
-   "price": "Free entry to the sale",
-   "ages": "All ages",
-   "start": "10:00",
-   "end": "16:00",
-   "note": "Shop work by hundreds of Alaska Native artists at Anchorage's only Alaska Native-owned gallery.",
-   "url": "https://www.alaskanative.net/events/"
   },
   {
    "id": "2026-11-27-crafted-in-alaska",
@@ -377,35 +114,6 @@
    "url": "https://kenaiartcenter.org/event-kenai-arts-crafts-fair-2026/"
   },
   {
-   "id": "2026-11-27-make-a-card-for-an-elder",
-   "date": "2026-11-27",
-   "time": "10 AM",
-   "title": "Make a Card for an Elder",
-   "category": "Family & Outdoors",
-   "venue": "Art Lab, Anchorage Museum, 625 C St",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "10:00",
-   "end": "18:00",
-   "note": "Drop in and make a holiday card for an Elder in an Anchorage assisted living home.",
-   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=ol6v8jqocauir6j8anlfc2b33o"
-  },
-  {
-   "id": "2026-11-27-santa-arrives-at-midtown-mall",
-   "date": "2026-11-27",
-   "time": "10 AM",
-   "title": "Santa Arrives at Midtown Mall",
-   "category": "Seasonal",
-   "venue": "Midtown Mall, 600 E Northern Lights Blvd",
-   "town": "Anchorage",
-   "price": "Free photos with Santa",
-   "ages": "All ages",
-   "start": "10:00",
-   "note": "Santa's hours Wed–Sat 10 AM–6 PM, Sun noon–5 PM through Christmas Eve.",
-   "url": "https://midtownmall.com/free-portrait-with-santa/"
-  },
-  {
    "id": "2026-11-27-skinny-raven-black-friday-and-small-business-saturday",
    "date": "2026-11-27",
    "time": "10 AM",
@@ -439,21 +147,6 @@
    "start": "10:00",
    "note": "Visit Cabin Fever, Sevigny Studio, The Kobuk and other downtown shops for a chance at a holiday gift bundle.",
    "url": "https://www.cabinfeveralaska.com/"
-  },
-  {
-   "id": "2026-11-27-christmas-comes-to-kenai",
-   "date": "2026-11-27",
-   "time": "Santa 11 AM–4 PM; parade 6 PM; fireworks 7 PM",
-   "title": "Christmas Comes to Kenai",
-   "category": "Seasonal",
-   "venue": "Kenai Chamber of Commerce & Visitor Center, 11471 Kenai Spur Hwy",
-   "town": "Kenai",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "11:00",
-   "worth_the_drive": true,
-   "note": "Santa and reindeer by fire truck, an Electric Lights Parade on Frontage Road, a bonfire and fireworks set to local radio.",
-   "url": "https://www.kenaichamber.org/"
   },
   {
    "id": "2026-11-27-7th-annual-downtown-anchorage-holiday-market",
@@ -493,19 +186,22 @@
    "url": "https://alaskavintagemarkets.com/"
   },
   {
-   "id": "2026-11-27-barbara-lavallee-calendar-signing",
+   "id": "2026-11-27-free-photos-with-santa-and-his-reindeer-at-dimond-center",
    "date": "2026-11-27",
-   "time": "12 PM",
-   "title": "Barbara Lavallee Calendar Signing",
-   "category": "Arts & Talks",
-   "venue": "Cabin Fever, 412 G St",
+   "time": "Reindeer noon–4 PM",
+   "title": "Free Photos with Santa and His Reindeer at Dimond Center",
+   "category": "Seasonal",
+   "venue": "Dimond Center, 800 E Dimond Blvd",
    "town": "Anchorage",
-   "price": "Free (calendars and books for sale)",
-   "ages": "All ages",
+   "price": "Free; food bank donations welcome",
+   "ages": "Ages not listed",
+   "extra_dates": [
+    "2026-11-28"
+   ],
    "start": "12:00",
-   "end": "15:00",
-   "note": "Alaska artist Barbara Lavallee signs her calendars and the classic picture book Mama, Do You Love Me?",
-   "url": "https://www.cabinfeveralaska.com/celebrating-indigenous-artists-for-alaska-native-native-american-heritage-month-barbara-lavallee-is-coming-back/"
+   "end": "16:00",
+   "note": "Santa's reindeer visit Fri and Sat noon–4 PM. Free Santa photos run through Dec 24 (Wed–Sat noon–8 PM, Sun noon–7 PM). Santa welcomes non-perishable food for the Food Bank of Alaska.",
+   "url": "https://dimondcenter.com/events/"
   },
   {
    "id": "2026-11-27-juneau-public-market",
@@ -617,88 +313,32 @@
    "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=8tpmi476iuk89cg5kuhismi7dk_20261128T013000Z"
   },
   {
-   "id": "2026-11-27-sleeping-lady-twig-art-workshop",
+   "id": "2026-11-27-every-christmas-story-ever-told-and-then-some",
    "date": "2026-11-27",
-   "time": "Fri 6 PM–Sat 1 PM",
-   "title": "Sleeping Lady Twig Art Workshop",
-   "category": "Make & Taste",
-   "venue": "Birch & Bloom, 10950 Mausel St B4",
-   "town": "Eagle River",
-   "price": "$175 plus fees",
+   "time": "Fri & Sat 7 PM, Sun 2 PM through Dec 20",
+   "title": "Every Christmas Story Ever Told (And Then Some!)",
+   "category": "Theater",
+   "venue": "Valley Performing Arts Theatre, 251 W Swanson Ave",
+   "town": "Wasilla",
+   "price": "$25 adults; $22 military, seniors, students & children",
    "ages": "Ages not listed",
-   "start": "18:00",
-   "note": "Two-session class with artist Holly Goozen making a Sleeping Lady twig piece. Supplies included.",
-   "url": "https://www.eventbrite.com/e/sleeping-lady-twig-art-tickets-2004569131233"
-  },
-  {
-   "id": "2026-11-27-engineering-for-mars-kayla-andersen-on-perseverance-and-skyf",
-   "date": "2026-11-27",
-   "time": "6:30 PM",
-   "title": "Engineering for Mars: Kayla Andersen on Perseverance and Skyfall",
-   "category": "Arts & Talks",
-   "venue": "Kaladi Brothers Coffee, 6901 E Tudor Rd",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "Ages not listed",
-   "start": "18:30",
-   "note": "A NASA/JPL mechanical engineer talks about building the Perseverance rover and the new Skyfall mission.",
-   "url": "https://www.kaladi.com/"
-  },
-  {
-   "id": "2026-11-27-h3-alaska-reggae-at-odd-man-rush",
-   "date": "2026-11-27",
-   "time": "7 PM",
-   "title": "H3 Alaska Reggae at Odd Man Rush",
-   "category": "Music",
-   "venue": "Odd Man Rush Brewing, 10930 Mausel St",
-   "town": "Eagle River",
-   "price": "$12.51 with fees",
-   "ages": "21+",
+   "extra_dates": [
+    "2026-11-28",
+    "2026-11-29",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
    "start": "19:00",
-   "end": "22:00",
-   "note": "Local reggae band H3 plays the taproom.",
-   "url": "https://www.eventbrite.com/e/h3-alaska-reggae-tickets-2003377791905"
-  },
-  {
-   "id": "2026-11-27-laughing-with-the-lions-comedy-fundraiser",
-   "date": "2026-11-27",
-   "time": "7 PM",
-   "title": "Laughing with the Lions Comedy Fundraiser",
-   "category": "Comedy",
-   "venue": "Eagle River Lions Club, 18344 Eagle River Rd",
-   "town": "Eagle River",
-   "price": "$25",
-   "ages": "Ages not listed",
-   "start": "19:00",
-   "note": "Power Plant Comedy with Curtis Dunham, Logan George and Mat Plant.",
-   "url": "https://www.rubberptarmigan.com/events/laughing-with-the-lions-comedy-fundraiser-eagle-river-lions-club-house-nov-2026"
-  },
-  {
-   "id": "2026-11-27-nerdvana-trivia-night",
-   "date": "2026-11-27",
-   "time": "7 PM",
-   "title": "Nerdvana Trivia Night",
-   "category": "Nightlife",
-   "venue": "Whale's Tail, Hotel Captain Cook, 939 W 5th Ave",
-   "town": "Anchorage",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "start": "19:00",
-   "url": "https://captaincook.com/event/nerdvana-trivia-night-whales-tail/2026-11-27/"
-  },
-  {
-   "id": "2026-11-27-r-and-b-bingo-at-the-four-eleven",
-   "date": "2026-11-27",
-   "time": "7 PM",
-   "title": "R&B Bingo at The Four Eleven",
-   "category": "Nightlife",
-   "venue": "The Four Eleven, 411 W 4th Ave",
-   "town": "Anchorage",
-   "price": "$55.20 with fees",
-   "ages": "Ages not listed",
-   "start": "19:00",
-   "note": "Bingo with soul music from DJ Thug Passion, food and prizes.",
-   "url": "https://www.eventbrite.com/e/beautiful-clay-presents-rb-bingo-tickets-2004531121545"
+   "worth_the_drive": true,
+   "note": "Three actors race through every holiday story they can remember in a 90-minute comedy. Fridays and Saturdays 7 PM, Sundays 2 PM.",
+   "url": "https://vpaalaska.org/shows/"
   },
   {
    "id": "2026-11-27-uaa-womens-basketball-vs-benedictine-mesa",
@@ -717,21 +357,6 @@
    "url": "https://goseawolves.com/calendar.aspx?game_id=8056&sport_id=7"
   },
   {
-   "id": "2026-11-27-the-vintage-retro-70s-dance-party-at-907-alehouse",
-   "date": "2026-11-27",
-   "time": "7:30 PM",
-   "title": "The Vintage Retro: 70s Dance Party at 907 Alehouse",
-   "category": "Music",
-   "venue": "907 Alehouse & Grill, 8001 Old Seward Hwy",
-   "town": "Anchorage",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "start": "19:30",
-   "end": "23:00",
-   "note": "Alaska's 70s band plays Stevie Wonder, KC and the Sunshine Band, Kool and the Gang and more. Bell-bottoms encouraged.",
-   "url": "https://www.thevintageretroband.com/showschedule"
-  },
-  {
    "id": "2026-11-27-mad-myrnas-diva-variety-show",
    "date": "2026-11-27",
    "time": "9 PM",
@@ -747,20 +372,6 @@
    "start": "21:00",
    "note": "Live vocals, comedy and dance every Fri & Sat. Check in by 8:45 PM.",
    "url": "https://madmyrnas.com/diva-variety-show"
-  },
-  {
-   "id": "2026-11-27-vintage-cooks-at-the-fairview-inn",
-   "date": "2026-11-27",
-   "time": "9 PM",
-   "title": "Vintage Cooks at the Fairview Inn",
-   "category": "Music",
-   "venue": "Fairview Inn, 101 Main St",
-   "town": "Talkeetna",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "start": "21:00",
-   "worth_the_drive": true,
-   "url": "https://alaskamusic.live/shows/2026-11-27-ventage-cooks-at-fairview-inn"
   },
   {
    "id": "2026-11-28-alaska-railroad-aurora-winter-train-northbound",
@@ -929,12 +540,12 @@
    "category": "Seasonal",
    "venue": "Alyeska Resort, 1000 Arlberg Ave",
    "town": "Girdwood",
-   "price": "See lift ticket page",
+   "price": "See lift ticket page; kids 6 & under ski free",
    "ages": "All ages",
    "start": "10:30",
    "end": "17:30",
    "note": "First day of the 2026-27 regular ski season (runs through Apr 25, 2027, weather permitting). Lifts run 10:30 AM–5:30 PM.",
-   "url": "https://www.alyeskaresort.com/wp-content/uploads/2026/09/alyeska-resort-winter-mountain-facts.pdf"
+   "url": "https://shop.alyeskaresort.com/category/products?categoryId=62"
   },
   {
    "id": "2026-11-28-saturday-morning-storytime-at-muldoon",
@@ -952,6 +563,24 @@
    "url": "https://www.anchoragelibrary.org/events/classes-schedules/full-calendar/"
   },
   {
+   "id": "2026-11-28-big-lake-lions-christmas-bazaar",
+   "date": "2026-11-28",
+   "time": "11 AM",
+   "title": "Big Lake Lions Christmas Bazaar",
+   "category": "Seasonal",
+   "venue": "East Lake Mall, 3261 S Big Lake Rd",
+   "town": "Big Lake",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "extra_dates": [
+    "2026-11-29"
+   ],
+   "start": "11:00",
+   "end": "18:00",
+   "note": "Local vendors both days, plus free pictures with Santa (times to be announced).",
+   "url": "https://biglakelionsclub.com/christmas-bazaar/"
+  },
+  {
    "id": "2026-11-28-planetarium-cartoons-in-the-dome-larry-cat-in-space",
    "date": "2026-11-28",
    "time": "11:30 AM",
@@ -964,6 +593,21 @@
    "start": "11:30",
    "note": "Full-dome cartoon for ages 2–5 about a cat who sneaks onto a moon rocket.",
    "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=g2tdbes80l2ba18t8rjjk4pakc_20261128T193000Z"
+  },
+  {
+   "id": "2026-11-28-united-way-young-entrepreneur-holiday-expo",
+   "date": "2026-11-28",
+   "time": "12 PM",
+   "title": "United Way Young Entrepreneur Holiday Expo",
+   "category": "Seasonal",
+   "venue": "Everett's at Mat-Su Resort, 1850 Bogard Rd",
+   "town": "Wasilla",
+   "price": "Free to shop",
+   "ages": "Ages not listed",
+   "start": "12:00",
+   "end": "16:00",
+   "note": "Shop gifts and baked goods from Mat-Su K–12 student businesses, judged for cash prizes.",
+   "url": "https://business.wasillachamber.org/events/details/united-way-young-entrepreneur-holiday-expo-23903"
   },
   {
    "id": "2026-11-28-planetarium-cartoons-in-the-dome-mysteries-of-your-brain",
@@ -982,6 +626,21 @@
    "end": "13:00",
    "note": "Animated brain adventure for kids 5–13.",
    "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=93hjqndb88tnv4ego4svs2fqpc_20261129T203000Z"
+  },
+  {
+   "id": "2026-11-28-sara-donkersloot-book-signing-at-fireside-books",
+   "date": "2026-11-28",
+   "time": "1 PM",
+   "title": "Sara Donkersloot Book Signing at Fireside Books",
+   "category": "Arts & Talks",
+   "venue": "Fireside Books, 720 S Alaska St",
+   "town": "Palmer",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "13:00",
+   "end": "16:00",
+   "note": "The author signs her Alaska picture books Down by the River and Out on the Tundra.",
+   "url": "https://visitpalmer.com/event/signing-with-author-sara-donkersloot/"
   },
   {
    "id": "2026-11-28-planetarium-kiuguyat-the-northern-lights",
@@ -1030,6 +689,21 @@
    "end": "17:30",
    "note": "Free family movie with concessions.",
    "url": "https://www.anchoragelibrary.org/events/classes-schedules/full-calendar/"
+  },
+  {
+   "id": "2026-11-28-contra-dance-friendsgiving-community-meal",
+   "date": "2026-11-28",
+   "time": "Potluck 5 PM; dance 7:15–10:30 PM",
+   "title": "Contra Dance + Friendsgiving Community Meal",
+   "category": "Music",
+   "venue": "Spenard Recreation Center, 2020 W 48th Ave",
+   "town": "Anchorage",
+   "price": "Pay what you wish $10–$25; students $5; kids 12 & under free",
+   "ages": "All ages",
+   "start": "17:00",
+   "end": "22:30",
+   "note": "Friendsgiving community meal 5–7 PM (sign up to bring a dish), then contra dancing with a caller and live band. Orientation 7:15 PM; no partner or experience needed. Clean indoor shoes only.",
+   "url": "https://www.thedancingbears.org/events/2026-11-28-contra-dance-friendsgiving/"
   },
   {
    "id": "2026-11-28-comedysportz-and-scared-scriptless-at-the-nave",
@@ -1176,6 +850,23 @@
    "url": "https://www.thevintageretroband.com/showschedule"
   },
   {
+   "id": "2026-11-29-alaskan-vendors-holiday-bazaar-at-bells-nursery-cranberry",
+   "date": "2026-11-29",
+   "time": "Sundays; bazaar hours not posted (store opens 10:30 AM)",
+   "title": "Alaskan Vendors Holiday Bazaar at Bell's Nursery (Cranberry)",
+   "category": "Seasonal",
+   "venue": "Bell's Nursery, 7653 Cranberry Rd",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "extra_dates": [
+    "2026-12-06"
+   ],
+   "start": "10:30",
+   "note": "Alaskan vendors at Bell's new Cranberry Road store on two Sundays. Santa photos there Sun Nov 29, 11 AM–4 PM.",
+   "url": "https://www.bellsnurseryalaska.com/"
+  },
+  {
    "id": "2026-11-29-grateful-skate-at-soldotna-ice-arena",
    "date": "2026-11-29",
    "time": "1 PM",
@@ -1190,6 +881,50 @@
    "worth_the_drive": true,
    "note": "Free public skate when you bring a food donation; rentals available.",
    "url": "https://www.soldotna.org/"
+  },
+  {
+   "id": "2026-11-29-chunky-blanket-class-at-ravens-ring-brewing",
+   "date": "2026-11-29",
+   "time": "4 PM",
+   "title": "Chunky Blanket Class at Ravens Ring Brewing",
+   "category": "Make & Taste",
+   "venue": "Ravens Ring Brewing Company, 12150 Industry Way, Unit Q-1",
+   "town": "Anchorage",
+   "price": "$76.54–$92.55",
+   "ages": "21+",
+   "start": "16:00",
+   "end": "20:00",
+   "note": "Beginner-friendly hands-on class; leave with your own chunky blanket.",
+   "url": "https://www.eventbrite.com/e/chunky-blanket-class-at-raven-ring-brewing-tickets-2004548593805"
+  },
+  {
+   "id": "2026-11-29-alc-concert-series-anchorage-brass-band",
+   "date": "2026-11-29",
+   "time": "4:30 PM",
+   "title": "ALC Concert Series: Anchorage Brass Band",
+   "category": "Music",
+   "venue": "Anchorage Lutheran Church, 1420 N St",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "All ages",
+   "start": "16:30",
+   "end": "18:00",
+   "note": "British-style brass band concert. Free and family friendly.",
+   "url": "https://www.eventbrite.com/e/alc-concert-series-anchorage-brass-band-tickets-2004917293596"
+  },
+  {
+   "id": "2026-11-29-melodies-of-christmas-with-adele-morgan",
+   "date": "2026-11-29",
+   "time": "5 PM",
+   "title": "Melodies of Christmas with Adele Morgan",
+   "category": "Music",
+   "venue": "Fishhook Bar & Grill, 9231 N Palmer Fishhook Rd",
+   "town": "Palmer",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "17:00",
+   "note": "Holiday music night at the base of Hatcher Pass.",
+   "url": "https://fishhookbarandgrill.com/"
   },
   {
    "id": "2026-11-29-teton-gravity-research-actually-it-is-rocket-science",
@@ -1247,6 +982,27 @@
    "start": "18:00",
    "end": "21:00",
    "url": "https://www.oddmanrushbrewing.com/events"
+  },
+  {
+   "id": "2026-12-21-mat-su-happy-run-monday-6-pm",
+   "date": "2026-11-30",
+   "time": "6 PM",
+   "title": "Mat-Su Happy Run (Monday 6 PM)",
+   "category": "Family & Outdoors",
+   "venue": "Aktive Soles Performance Footwear, 642 S Alaska St #100",
+   "town": "Palmer",
+   "price": "Free",
+   "ages": "All ages",
+   "extra_dates": [
+    "2026-12-07",
+    "2026-12-14",
+    "2026-12-21",
+    "2026-12-28"
+   ],
+   "start": "18:00",
+   "worth_the_drive": true,
+   "note": "Year-round Monday family fun run/walk in Palmer (strollers welcome). Headlamps and reflective gear required in winter; 7 PM raffle.",
+   "url": "https://www.thematsualaska.com/event/happy-run-2/"
   },
   {
    "id": "2026-11-30-monday-jazz-jam-at-fire-island",
@@ -2060,6 +1816,21 @@
    "url": "https://alaskamusic.live/shows/2026-12-05-braden-rollins-of-bwrr-at-creekbend-cafe"
   },
   {
+   "id": "2026-12-05-contra-dance-kids-dance-with-the-dancing-bears",
+   "date": "2026-12-05",
+   "time": "Kids dance 6 PM; contra 7:15–10:30 PM",
+   "title": "Contra Dance + Kids Dance with the Dancing Bears",
+   "category": "Music",
+   "venue": "Spenard Recreation Center, 2020 W 48th Ave",
+   "town": "Anchorage",
+   "price": "Kids dance free; contra pay what you wish $10–$25; students $5; kids 12 & under free",
+   "ages": "All ages",
+   "start": "18:00",
+   "end": "22:30",
+   "note": "Free kids dance upstairs 6–7 PM (geared to ages 4–12), then the evening contra dance with live music. Orientation 7:15 PM.",
+   "url": "https://www.thedancingbears.org/events/2026-12-05-contra-dance/"
+  },
+  {
    "id": "2026-12-05-don-louis-and-band-with-jesse-james",
    "date": "2026-12-05",
    "time": "7 PM",
@@ -2098,6 +1869,20 @@
    "ages": "21+",
    "start": "20:00",
    "url": "https://www.rubberptarmigan.com/events/vin-pal-koots"
+  },
+  {
+   "id": "2026-12-05-santoro-at-the-carousel-lounge",
+   "date": "2026-12-05",
+   "time": "9 PM",
+   "title": "Santoro at the Carousel Lounge",
+   "category": "Music",
+   "venue": "The Carousel Lounge, 3206 Spenard Rd",
+   "town": "Anchorage",
+   "price": "Free (no cover)",
+   "ages": "Ages not listed",
+   "start": "21:00",
+   "note": "Live music in Spenard. No cover charge.",
+   "url": "https://carouselalaska.com/events/live-music-featuring-santoro-in-the-heart-of-spenard"
   },
   {
    "id": "2026-12-06-jams-for-fams-holiday-pajama-jam",
@@ -2690,6 +2475,21 @@
    "ages": "All ages",
    "start": "16:00",
    "url": "https://centertix.com/events/accb-concert"
+  },
+  {
+   "id": "2026-12-13-alc-concert-series-anchorage-civic-orchestra-holiday-concert",
+   "date": "2026-12-13",
+   "time": "4:30 PM",
+   "title": "ALC Concert Series: Anchorage Civic Orchestra Holiday Concert",
+   "category": "Music",
+   "venue": "Anchorage Lutheran Church, 1420 N St",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "16:30",
+   "end": "18:00",
+   "note": "Selections from Handel's Messiah with soprano Maura Wharton, plus Bach and more.",
+   "url": "https://www.eventbrite.com/e/alc-concert-series-anchorage-civic-orchestra-holiday-concert-tickets-2004980482596"
   },
   {
    "id": "2026-12-13-holiday-ornament-paint-class-at-south",
@@ -3317,24 +3117,6 @@
    "url": "https://beartooththeatre.filmbot.com/movies/miracle-on-34th-street/"
   },
   {
-   "id": "2026-12-21-mat-su-happy-run-monday-6-pm",
-   "date": "2026-12-21",
-   "time": "6 PM",
-   "title": "Mat-Su Happy Run (Monday 6 PM)",
-   "category": "Family & Outdoors",
-   "venue": "Aktive Soles Performance Footwear, 642 S Alaska St #100",
-   "town": "Palmer",
-   "price": "Free",
-   "ages": "All ages",
-   "extra_dates": [
-    "2026-12-28"
-   ],
-   "start": "18:00",
-   "worth_the_drive": true,
-   "note": "Year-round Monday family fun run/walk in Palmer (strollers welcome). Headlamps and reflective gear required in winter; 7 PM raffle.",
-   "url": "https://www.thematsualaska.com/event/happy-run-2/"
-  },
-  {
    "id": "2026-12-22-winter-break-camp-arctic-marine-science-ages-7-9",
    "date": "2026-12-22",
    "time": "9:30 AM",
@@ -3792,5 +3574,5 @@
   }
  ],
  "through": "2027-01-04",
- "last_verified": "2026-11-25"
+ "last_verified": "2026-11-27"
 }
