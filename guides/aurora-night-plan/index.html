@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Night Plan · printable northern lights guide · Today in AK</title>
+<meta name="description" content="A 33-page, 6-by-9-inch printable aurora guide for Anchorage and Fairbanks. English and Japanese editions, $7 each. Honest odds, named parking lots, and a plan for cloudy nights.">
+<meta name='impact-site-verification' value='296fdaff-3c85-4fa4-a2dd-ec15bf39f020'>
+<meta name="google-site-verification" content="R-UyxeZQOgapG3BMBy2vlycc2zH-wJ_AVFE5U5Wilqs">
+<meta name="google-site-verification" content="XUgCnjfqnmBOgDKfXt2SQeZYLD7qbN6veQSigK6uvdg">
+<meta name="theme-color" content="#0D1626" id="theme-color">
+<script>
+(function(){
+  var KEY="tia-theme";
+  var THEMES={aurora:"#0D1626",dark:"#0D1626",light:"#F3F6FB",bw:"#FFFFFF",fireweed:"#1A0B14",blush:"#FBF3F6",glacier:"#071820",sunset:"#1A0E0C"};
+  var NAMES={aurora:"Aurora",light:"Light",bw:"Black & White",fireweed:"Fireweed",blush:"Blush",glacier:"Glacier",sunset:"Sunset"};
+  function known(t){ if(!t) return null; if(t==="dark") return "aurora"; if(t==="pink") return "fireweed"; return THEMES[t] ? t : null; }
+  function preferred(){
+    try{ var s=known(localStorage.getItem(KEY)); if(s) return s; }catch(e){}
+    return (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) ? "bw" : "aurora";
+  }
+  function apply(theme){
+    theme=known(theme)||"aurora";
+    document.documentElement.setAttribute("data-theme", theme);
+    var meta=document.getElementById("theme-color");
+    if(meta) meta.setAttribute("content", THEMES[theme]);
+    var btn=document.getElementById("theme-menu");
+    if(btn) btn.setAttribute("aria-label", "Color theme, "+(NAMES[theme]||theme)+" selected. Open to change.");
+    var list=document.getElementById("theme-options");
+    if(list){
+      var opts=list.querySelectorAll("[data-theme-value]");
+      for(var i=0;i<opts.length;i++){
+        var on=opts[i].getAttribute("data-theme-value")===theme;
+        opts[i].setAttribute("aria-selected", on?"true":"false");
+        opts[i].tabIndex=on?0:-1;
+      }
+    }
+  }
+  function save(theme){ try{ localStorage.setItem(KEY, theme); }catch(e){} apply(theme); }
+  apply(preferred());
+  function closeMenu(){
+    var list=document.getElementById("theme-options"), btn=document.getElementById("theme-menu");
+    if(!list||!btn) return;
+    list.hidden=true;
+    btn.setAttribute("aria-expanded","false");
+  }
+  function openMenu(){
+    var list=document.getElementById("theme-options"), btn=document.getElementById("theme-menu");
+    if(!list||!btn) return;
+    list.hidden=false;
+    btn.setAttribute("aria-expanded","true");
+    var sel=list.querySelector('[aria-selected="true"]')||list.querySelector("[data-theme-value]");
+    if(sel) sel.focus();
+  }
+  function wire(){
+    apply(preferred());
+    var root=document.getElementById("theme-picker"), btn=document.getElementById("theme-menu"), list=document.getElementById("theme-options");
+    if(!root||!btn||!list) return;
+    btn.addEventListener("click", function(ev){ ev.stopPropagation(); if(list.hidden) openMenu(); else closeMenu(); });
+    list.addEventListener("click", function(ev){
+      var t=ev.target.closest("[data-theme-value]");
+      if(!t) return;
+      ev.preventDefault();
+      save(t.getAttribute("data-theme-value"));
+      closeMenu();
+      btn.focus();
+    });
+    document.addEventListener("click", function(ev){ if(!root.contains(ev.target)) closeMenu(); });
+    document.addEventListener("keydown", function(ev){
+      if(list.hidden) return;
+      var opts=[].slice.call(list.querySelectorAll("[data-theme-value]"));
+      var i=opts.indexOf(document.activeElement);
+      if(ev.key==="Escape"){ ev.preventDefault(); closeMenu(); btn.focus(); return; }
+      if(ev.key==="ArrowRight"||ev.key==="ArrowDown"){ ev.preventDefault(); opts[(i+1+opts.length)%opts.length].focus(); }
+      if(ev.key==="ArrowLeft"||ev.key==="ArrowUp"){ ev.preventDefault(); opts[(i-1+opts.length)%opts.length].focus(); }
+      if(ev.key==="Home"){ ev.preventDefault(); opts[0].focus(); }
+      if(ev.key==="End"){ ev.preventDefault(); opts[opts.length-1].focus(); }
+    });
+  }
+  document.addEventListener("DOMContentLoaded", wire);
+})();
+</script>
+
+<link rel="canonical" href="https://todayinak.com/guides/aurora-night-plan/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Today in AK">
+<meta property="og:title" content="Aurora Night Plan · printable northern lights guide · Today in AK">
+<meta property="og:description" content="A 33-page, 6-by-9-inch printable aurora guide for Anchorage and Fairbanks. English and Japanese editions, $7 each. Honest odds, named parking lots, and a plan for cloudy nights.">
+<meta property="og:url" content="https://todayinak.com/guides/aurora-night-plan/">
+<meta property="og:image" content="https://todayinak.com/assets/guides/aurora-night-plan/cover-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aurora Night Plan, a printable northern lights guide from Today in AK">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aurora Night Plan · printable northern lights guide · Today in AK">
+<meta name="twitter:description" content="A 33-page, 6-by-9-inch printable aurora guide for Anchorage and Fairbanks. English and Japanese editions, $7 each. Honest odds, named parking lots, and a plan for cloudy nights.">
+<meta name="twitter:image" content="https://todayinak.com/assets/guides/aurora-night-plan/cover-en.jpg">
+<style>
+.aurora-shop .lede{font:500 18px/1.55 Inter,sans-serif;max-width:38rem}
+.aurora-shop .preview-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:8px 0 28px}
+.aurora-shop .preview-row figure{margin:0}
+.aurora-shop .preview-row img{width:100%;height:auto;border-radius:10px;border:1.5px solid var(--line);background:var(--card);display:block}
+.aurora-shop .preview-row figcaption{font:500 13px/1.4 Inter,sans-serif;color:var(--gray);margin-top:6px}
+.aurora-shop .lang-note{margin:0 0 10px;font:600 15px/1.5 Inter,sans-serif;color:var(--gray)}
+.aurora-shop .whats-in{margin:0 0 28px;padding:0;list-style:none}
+.aurora-shop .whats-in li{position:relative;padding:8px 0 8px 22px;font:500 17px/1.5 Inter,sans-serif;border-bottom:1px solid var(--line)}
+.aurora-shop .whats-in li:before{content:"";position:absolute;left:0;top:16px;width:8px;height:8px;border-radius:2px;background:var(--green)}
+.aurora-shop .bundle-note{background:var(--card);border:1.5px solid var(--line);border-radius:var(--slab);padding:18px 16px;margin:0 0 28px}
+.aurora-shop .plan[lang="ja"],
+.aurora-shop .plan[lang="ja"] h3,
+.aurora-shop .plan[lang="ja"] p,
+.aurora-shop .plan[lang="ja"] .eyebrow,
+.aurora-shop .plan[lang="ja"] .btn{
+  font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Noto Sans CJK JP","Yu Gothic",YuGothic,Meiryo,Inter,sans-serif;
+}
+.aurora-shop .plan[lang="ja"] .price{font-family:Montserrat,Inter,sans-serif}
+@media (max-width:700px){
+  .aurora-shop .preview-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+</style>
+<!-- Generated by tools/guides_pages.py. Do not hand-edit; edit that file and re-run tools/render.py. -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Aurora Night Plan","description":"A 33-page, 6-by-9-inch printable aurora guide for Anchorage and Fairbanks. English and Japanese editions, $7 each. Honest odds, named parking lots, and a plan for cloudy nights.","brand":{"@type":"Brand","name":"Today in AK"},"image":"https://todayinak.com/assets/guides/aurora-night-plan/cover-en.jpg","url":"https://todayinak.com/guides/aurora-night-plan/","offers":[{"@type":"Offer","name":"English PDF","price":"7.00","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://buy.stripe.com/4gMcN525WcDY80F1yEgfu06"},{"@type":"Offer","name":"Japanese PDF","price":"7.00","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://buy.stripe.com/9B66oH8ukfQa80F0uAgfu07"}]}</script>
+<link rel="preload" href="/assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=9688e35e">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3737202766158746" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brandrow"><span class="mark"><i></i>TODAY IN AK</span><div class="brandactions"><a class="nav21" href="/21-plus/">21+ Nights</a><div class="theme-picker" id="theme-picker"><button type="button" class="theme-toggle" id="theme-menu" aria-label="Color theme, Aurora selected. Open to change." aria-haspopup="listbox" aria-expanded="false" aria-controls="theme-options"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 2.2 17.7c.7-.2 1-1 .6-1.6-.3-.5-.5-1.1-.5-1.7a2.4 2.4 0 0 1 2.4-2.4h1.2A4.1 4.1 0 0 0 21 11.1 9 9 0 0 0 12 3z"/><circle class="dot" cx="8" cy="10" r="1.15"/><circle class="dot" cx="12" cy="7.4" r="1.15"/><circle class="dot" cx="16.2" cy="9.2" r="1.15"/><circle class="dot" cx="9.6" cy="14.2" r="1.15"/></svg></button><div class="theme-menu" id="theme-options" role="listbox" aria-label="Color theme" hidden><p class="theme-menu-label" id="theme-menu-label">Color theme</p><button type="button" role="option" class="theme-swatch" data-theme-value="aurora" aria-label="Aurora" aria-selected="true"><i style="--swatch:#5EF2B5;--swatch-bg:#0D1626"></i><span>Aurora</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="light" aria-label="Light" aria-selected="false" tabindex="-1"><i style="--swatch:#0B6B4C;--swatch-bg:#F3F6FB"></i><span>Light</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="bw" aria-label="Black &amp; White" aria-selected="false" tabindex="-1"><i style="--swatch:#111111;--swatch-bg:#FFFFFF"></i><span>Black &amp; White</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="fireweed" aria-label="Fireweed" aria-selected="false" tabindex="-1"><i style="--swatch:#FF6BA8;--swatch-bg:#1A0B14"></i><span>Fireweed</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="blush" aria-label="Blush" aria-selected="false" tabindex="-1"><i style="--swatch:#A81B58;--swatch-bg:#FBF3F6"></i><span>Blush</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="glacier" aria-label="Glacier" aria-selected="false" tabindex="-1"><i style="--swatch:#7EE0F2;--swatch-bg:#071820"></i><span>Glacier</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="sunset" aria-label="Sunset" aria-selected="false" tabindex="-1"><i style="--swatch:#FF8A5B;--swatch-bg:#1A0E0C"></i><span>Sunset</span></button></div></div><a class="handle" href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">@todayinak</a></div></div>
+    <p class="kicker">Printable guide</p>
+    <h1>Aurora Night Plan</h1>
+    <p class="hero-q">A printable northern lights guide for Anchorage and Fairbanks, $7.</p>
+    <p class="range">English and Japanese editions</p>
+    <nav class="chips" aria-label="Sections"><a href="/">This week</a><a href="/things-to-do-in-anchorage/">Things to do</a><a href="/this-weekend/">This weekend</a><a href="/holiday-events/">Holiday events</a><a href="/holiday-lights/">Holiday lights map</a><a href="/december/">December</a><a href="/guides/">Guides</a><a href="/submit/">Submit your event</a></nav>
+    <p class="updated">Updated Sat Nov 28, 2026 · Alaska time</p>
+  </div>
+</header>
+
+<main>
+<section class="sec wrap guide">
+<nav class="chips catnav" aria-label="On this page"><a href="#buy">Buy</a><a href="#inside">What's inside</a><a href="#preview">Preview</a><a href="#bundle">Bundle</a><a href="#faq">Questions</a></nav>
+<div class="aurora-shop">
+  <p class="crumbs"><a href="/guides/">Guides</a> · Aurora Night Plan</p>
+  <p class="lede">The free page on this site tells you where people go. This is the version you take with you. Aurora Night Plan is a 33-page, 6-by-9-inch printable guide for visitors and locals based in Anchorage or Fairbanks. It gives honest odds, real parking lots, and no promises about the sky. $7 in English or Japanese.</p>
+
+  <h2 id="buy">Get the guide · $7</h2>
+  <div class="plans feat-plans">
+    <article class="plan">
+      <p class="eyebrow">English PDF</p>
+      <h3>Aurora Night Plan</h3>
+      <p class="price">$7</p>
+      <p>33 pages you can print or keep on your phone. A tonight-in-5-steps plan, named spots, a go or no-go card, and a cloudy-night backup.</p>
+      <p class="plan-pay"><a class="btn" href="https://buy.stripe.com/4gMcN525WcDY80F1yEgfu06" rel="noopener" target="_blank">Buy the English guide · $7</a></p>
+    </article>
+    <article class="plan" lang="ja">
+      <p class="eyebrow">日本語PDF</p>
+      <h3>オーロラ夜間プラン</h3>
+      <p class="price">$7</p>
+      <p class="lang-note">Japanese edition</p>
+      <p>同じ33ページのガイドの日本語版です。見込みは正直に、駐車場は具体的に。空の約束はしません。</p>
+      <p class="plan-pay"><a class="btn" href="https://buy.stripe.com/9B66oH8ukfQa80F0uAgfu07" rel="noopener" target="_blank">日本語版を買う · $7</a></p>
+    </article>
+  </div>
+  <p>After you pay, Stripe sends you to a private page where you can download the PDF. Save the file and bookmark that page. If you lose the link, email <a href="mailto:todayinak@gmail.com">todayinak@gmail.com</a> with your receipt.</p>
+
+  <h2 id="inside">What's inside</h2>
+  <ul class="whats-in">
+    <li>A tonight plan in five steps, so you can decide go, wait, or stay in</li>
+    <li>Named viewing spots near Anchorage and Fairbanks, with drive times and parking</li>
+    <li>How to read the UAF and NOAA forecast in plain words</li>
+    <li>A printable packing list, photo checklist, and aurora log</li>
+    <li>Cloudy-night backups, including the December planetarium show</li>
+    <li>Tour and stay links, clearly marked, if you would rather not drive</li>
+  </ul>
+
+  <h2 id="preview">A look inside</h2>
+  <div class="preview-row">
+    <figure>
+      <img src="/assets/guides/aurora-night-plan/cover-en.jpg" width="540" height="810" alt="Cover of the English Aurora Night Plan guide">
+      <figcaption>English cover</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/guides/aurora-night-plan/preview-en-steps.jpg" width="540" height="810" alt="Tonight in 5 steps page from the aurora guide">
+      <figcaption>Tonight in 5 steps</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/guides/aurora-night-plan/preview-en-spot.jpg" width="540" height="810" alt="Glen Alps spot card from the aurora guide">
+      <figcaption>Spot cards</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/guides/aurora-night-plan/cover-ja.jpg" width="540" height="810" alt="Cover of the Japanese Aurora Night Plan guide">
+      <figcaption>Japanese cover</figcaption>
+    </figure>
+  </div>
+
+  <div class="bundle-note" id="bundle">
+    <h2>Walking tour bundle · $11</h2>
+    <p>This guide is $7 on its own. Today in AK's self-guided downtown Anchorage walking tour will also be $7. Together they will be $11: walk the city by day, chase the sky by night. The bundle is not on sale yet. We'll add it here when the walking tour is ready.</p>
+  </div>
+
+  <h2 id="faq">Questions</h2>
+  <div class="guidefaq">
+    <details>
+      <summary>What do I get after I pay?</summary>
+      <p>A PDF you can download, print, or keep on your phone. There is an English edition and a Japanese edition. Buy the language you want. The file is yours to keep.</p>
+    </details>
+    <details>
+      <summary>Is this the same as the free northern lights page?</summary>
+      <p>No. The <a href="/guides/northern-lights/">free northern lights page</a> is an overview we keep updated on the site. This paid guide is a printable night-of workbook with a go or no-go sheet, spot cards, packing lists, and a photo checklist.</p>
+    </details>
+    <details>
+      <summary>Can I get a refund?</summary>
+      <p>If the download does not work, email <a href="mailto:todayinak@gmail.com">todayinak@gmail.com</a> with your receipt and we will help. Because this is a digital file, we cannot refund a completed download except when the file cannot be delivered.</p>
+    </details>
+    <details>
+      <summary>What is the $11 bundle?</summary>
+      <p>This guide is $7. The downtown walking tour will be $7. Together they will be $11. The bundle checkout is not open yet.</p>
+    </details>
+  </div>
+
+  <p>Questions? Email <a href="mailto:todayinak@gmail.com">todayinak@gmail.com</a> or <a href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">DM @todayinak on Instagram</a>.</p>
+  <p class="fine">This is a digital product. You'll have the PDF as soon as you finish checkout. For tours and stays mentioned in the guide, we may earn a commission if you book through our links. See our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
+</div>
+
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="mark"><i></i>TODAY IN AK</span>
+    <p>Alaska events, all in one place.</p>
+    <div class="footsignup" id="weekmail">
+    <div class="signup-grid">
+      <div class="signup-copy">
+        <p class="signup-title">Get the best Alaska events every Thursday.</p>
+        <p class="signup-lead">A short, free email with Friday through Sunday picks. Unsubscribe any time.</p>
+        <p class="fine">We'll never sell your address.</p>
+      </div>
+      <div class="signup-action">
+        <!-- Newsletter embed is the Beehiiv v3 loader. Form id comes from beehiiv_form_id in data/site.json. -->
+    <div class="signupembed" id="footsignup">
+      <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="2e680f3e-5587-47b9-ac3c-01aea594638c"></script>
+      <noscript><p class="fine">Get the email at <a href="https://todays-newsletter-29fbf8.beehiiv.com" rel="noopener" target="_blank">todays-newsletter-29fbf8.beehiiv.com</a>.</p></noscript>
+    </div>
+        <p class="signup-text-link"><a class="signup-text-btn" href="/text-alerts/">I'd rather get a text <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      </div>
+    </div>
+  </div>
+    <p class="links"><a href="/">This week in Alaska</a><a href="/things-to-do-in-anchorage/">Things to do</a><a href="/this-weekend/">This weekend</a><a href="/guides/">Guides</a><a href="/holiday-events/">Holiday events</a><a href="/holiday-lights/">Holiday lights map</a><a href="/december/">December</a><a href="/submit/">Submit your event</a><a href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">Instagram · @todayinak</a><a href="https://www.facebook.com/profile.php?id=61595774151541" rel="noopener" target="_blank">Facebook</a><a href="/text-alerts/">Text-alert waitlist</a><a href="/advertise/">Advertise</a><a href="/privacy/">Privacy</a><a href="/affiliate-disclosure/">Affiliate disclosure</a><a href="/21-plus/">21+ Nights</a></p>
+    <p>Questions about this guide? Email <a href="mailto:todayinak@gmail.com">todayinak@gmail.com</a>, or <a href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">DM @todayinak on Instagram</a>.</p>
+    <p class="fine">Most listings are free. Featured events are paid placements and are marked as Featured. Details, menus and hours change. Always check with the venue, organizer or truck before you go.</p>
+    
+  </div>
+</footer>
+<script data-goatcounter="https://todayinak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  var skip = /(?:^|\.)(instagram\.com|facebook\.com|todayinak\.com)$/i;
+  document.addEventListener("click", function(ev){
+    var a = ev.target.closest && ev.target.closest("a[href]");
+    if (!a || !window.goatcounter || !goatcounter.count) return;
+    var href = a.getAttribute("href") || "";
+    if (href.charAt(0) === "#" || href.indexOf("mailto:") === 0) return;
+    var host = "";
+    try { host = a.hostname || ""; } catch (err) { return; }
+    if (!host || host === location.hostname) return;
+    if (skip.test(host)) return;
+    var rel = a.getAttribute("rel") || "";
+    var name = a.getAttribute("data-count");
+    if (!name) {
+      name = (/\bsponsored\b/.test(rel) ? "affiliate-" : "out-") + host.replace(/^www\./, "");
+    }
+    goatcounter.count({
+      path: "/click/" + name,
+      title: (a.textContent || "").replace(/\s+/g, " ").trim().slice(0, 80),
+      event: true
+    });
+  }, true);
+})();
+</script>
+</body>
+</html>
