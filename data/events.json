@@ -803,6 +803,20 @@
    "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=fbluk455f0g24m1tq3h52chcok"
   },
   {
+   "id": "2026-12-04-film-festival-opening-night-the-ascent",
+   "date": "2026-12-04",
+   "time": "7 PM",
+   "title": "Film Festival Opening Night: The Ascent",
+   "category": "Arts & Talks",
+   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
+   "town": "Anchorage",
+   "price": "$12",
+   "ages": "Ages not listed",
+   "start": "19:00",
+   "note": "Opening night film of the Anchorage International Film Festival. Documentary about a climb up Mount Kilimanjaro, 103 minutes, not rated. Filmmaker Q&A after.",
+   "url": "https://beartooththeatre.filmbot.com/movies/aiff-the-ascent/"
+  },
+  {
    "id": "2026-12-04-open-mic-night-at-south",
    "date": "2026-12-04",
    "time": "7 PM",
@@ -1007,9 +1021,10 @@
    "category": "Arts & Talks",
    "venue": "Sydney Laurence Theatre, 621 W 6th Ave",
    "town": "Anchorage",
-   "price": "From $15",
+   "price": "Free at 11 AM; $15 at 2 PM and 6 PM",
    "ages": "6+",
    "start": "11:00",
+   "note": "Kids Animation Program at 11 AM is free, first come, first served. Native Voices Showcase at 2 PM and the feature Their Town at 6 PM.",
    "url": "https://centertix.com/events/anchorage-international-film-festival"
   },
   {
@@ -1175,6 +1190,20 @@
    "ages": "All ages",
    "start": "14:00",
    "url": "https://centertix.com/events/community-messiah"
+  },
+  {
+   "id": "2026-12-06-film-festival-free-outdoor-screening",
+   "date": "2026-12-06",
+   "time": "5:30 PM",
+   "title": "Film Festival: Free Outdoor Screening",
+   "category": "Arts & Talks",
+   "venue": "Anchorage Museum lawn, 625 C St",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "All ages",
+   "start": "17:30",
+   "note": "Films Worth Freezing For: a free outdoor screening in front of the museum, open to everyone. Dress warm.",
+   "url": "https://anchoragefilmfestival.org/special-events/films-worth-freezing-for-outdoor-screening/"
   },
   {
    "id": "2026-12-06-byo-craft-night-at-south",
@@ -1358,6 +1387,38 @@
    "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=erbt6vt20edtcqb0e4f1263cjc"
   },
   {
+   "id": "2026-12-10-anchorage-music-week-pro-conference",
+   "date": "2026-12-10",
+   "time": "9 AM",
+   "title": "Anchorage Music Week Pro Conference",
+   "category": "Arts & Talks",
+   "venue": "Wildbirch Hotel, Yukon Room, 239 W 4th Ave",
+   "town": "Anchorage",
+   "price": "$79 two-day pass",
+   "ages": "Ages not listed",
+   "extra_dates": [
+    "2026-12-11"
+   ],
+   "start": "09:00",
+   "end": "14:00",
+   "note": "Two mornings of music-industry talks and workshops, with coffee, pastries and a light lunch.",
+   "url": "https://darkdazemusicfest.com/anchorage-music-week"
+  },
+  {
+   "id": "2026-12-10-film-festival-dear-alaska",
+   "date": "2026-12-10",
+   "time": "4 PM",
+   "title": "Film Festival: Dear Alaska",
+   "category": "Arts & Talks",
+   "venue": "Alaska Experience Theatre, 333 W 4th Ave",
+   "town": "Anchorage",
+   "price": "$12; kids $5",
+   "ages": "Ages not listed",
+   "start": "16:00",
+   "note": "Documentary about a Tlingit family reconnecting with culture through homecoming journeys. 86 minutes.",
+   "url": "https://www.goelevent.com/AIFF/e/dear-alaska"
+  },
+  {
    "id": "2026-12-10-dungeons-and-dragons-at-loussac",
    "date": "2026-12-10",
    "time": "5:30 PM",
@@ -1450,6 +1511,20 @@
    "worth_the_drive": true,
    "note": "45+ holiday vendors, quilt raffle and silent auction during Palmer's Colony Christmas.",
    "url": "https://www.matsuseniors.com/2026-holiday-bazaar"
+  },
+  {
+   "id": "2026-12-11-film-festival-iditarod-2026-a-seven-dog-night",
+   "date": "2026-12-11",
+   "time": "3 PM",
+   "title": "Film Festival: Iditarod 2026: A Seven Dog Night",
+   "category": "Arts & Talks",
+   "venue": "Alaska Experience Theatre, 333 W 4th Ave",
+   "town": "Anchorage",
+   "price": "$12; kids $5",
+   "ages": "Ages not listed",
+   "start": "15:00",
+   "note": "Film about Jessie Holmes and his team on the 2026 Iditarod trail. 140 minutes.",
+   "url": "https://www.goelevent.com/AIFF/e/iditarod-2026-a-seven-dog-night"
   },
   {
    "id": "2026-12-11-an-alaskan-holiday-featuring-the-land-of-the-sweets",
@@ -1688,7 +1763,7 @@
    "price": "$40 advance, $50 at the door for the museum only; $59 early-bird weekend pass",
    "ages": "Ages not listed",
    "start": "18:30",
-   "note": "The museum is one venue for this downtown Alaska music festival. Lineup to be announced. Museum-only tickets go on sale in early December.",
+   "note": "The museum is one venue for this all-ages downtown Alaska music festival. The festival lineup includes Ya Tseen, T-Loc and the Bettye Davis East Anchorage Jazz Band.",
    "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=5h7o4bb8dg79a1r87tledbrk38"
   },
   {
@@ -1735,6 +1810,20 @@
    "url": "https://www.alaskazoo.org/christmas-for-the-animals"
   },
   {
+   "id": "2026-12-13-film-festival-only-in-alaska-shorts",
+   "date": "2026-12-13",
+   "time": "10 AM",
+   "title": "Film Festival: Only in Alaska Shorts",
+   "category": "Arts & Talks",
+   "venue": "Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "$12; kids $5",
+   "ages": "Ages not listed",
+   "start": "10:00",
+   "note": "Six short Alaska films, including stories from Whittier, Ketchikan and a village beneath a volcano. About 1 hour 48 minutes.",
+   "url": "https://www.goelevent.com/AIFF/e/only-in-alaska"
+  },
+  {
    "id": "2026-12-13-charles-dickens-brunch-at-49th-state-brewing",
    "date": "2026-12-13",
    "time": "12 PM",
@@ -1747,6 +1836,20 @@
    "start": "12:00",
    "note": "Holiday brunch with a live reading of A Christmas Carol.",
    "url": "https://www.49thstatebrewing.com/calendar/dickens-brunch-at-49th-state-brewing/"
+  },
+  {
+   "id": "2026-12-13-film-festival-alaska-does-it-different-shorts",
+   "date": "2026-12-13",
+   "time": "12:30 PM",
+   "title": "Film Festival: Alaska Does It Different Shorts",
+   "category": "Arts & Talks",
+   "venue": "Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "$12; kids $5",
+   "ages": "Ages not listed",
+   "start": "12:30",
+   "note": "Three Alaska films, including 100 years of Alaska hockey and glacier pilots. About 1 hour 38 minutes.",
+   "url": "https://www.goelevent.com/AIFF/e/alaska-does-it-different"
   },
   {
    "id": "2026-12-13-christmas-with-alaska-chamber-singers",
@@ -1790,6 +1893,20 @@
    "url": "https://www.eventbrite.com/e/alc-concert-series-anchorage-civic-orchestra-holiday-concert-tickets-2004980482596"
   },
   {
+   "id": "2026-12-13-film-festival-how-we-survive-diomede",
+   "date": "2026-12-13",
+   "time": "5:15 PM",
+   "title": "Film Festival: How We Survive Diomede",
+   "category": "Arts & Talks",
+   "venue": "Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "$12; kids $5",
+   "ages": "Ages not listed",
+   "start": "17:15",
+   "note": "Documentary about the Inupiat of Little Diomede and a changing climate. 93 minutes.",
+   "url": "https://www.goelevent.com/AIFF/e/how-we-survive-diomede"
+  },
+  {
    "id": "2026-12-13-holiday-ornament-paint-class-at-south",
    "date": "2026-12-13",
    "time": "6:45 PM",
@@ -1817,6 +1934,20 @@
    "start": "19:00",
    "note": "Science-minded stand-up from Shane Mauss, with Grace C. Elliot opening and closing. Doors 6 PM. Under 21 admitted with a parent or guardian.",
    "url": "https://www.ericksonevents.com/shane-mauss-grace-elliot-12132026-anchorage/"
+  },
+  {
+   "id": "2026-12-13-film-festival-made-in-alaska-audience-awards",
+   "date": "2026-12-13",
+   "time": "9 PM",
+   "title": "Film Festival: Made in Alaska Audience Awards",
+   "category": "Arts & Talks",
+   "venue": "Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "21:00",
+   "note": "Closing awards night of the Anchorage International Film Festival.",
+   "url": "https://anchoragefilmfestival.org/special-events/made-in-alaska-audience-awards/"
   },
   {
    "id": "2026-12-14-early-literacy-games-at-loussac",
