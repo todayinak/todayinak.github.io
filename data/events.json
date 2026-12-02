@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "timezone_note": "All times are Alaska time (AKDT through Sat Oct 31, AKST from Sun Nov 1).",
  "disclaimer": "Details can change. Check with the organizer before you go.",
  "events": [
@@ -125,35 +125,6 @@
    "url": "https://www.bellsnurseryalaska.com/"
   },
   {
-   "id": "2026-11-30-alaskas-wild-icons-winter-tour",
-   "date": "2026-11-30",
-   "time": "12:30 PM",
-   "title": "Alaska's Wild Icons Winter Tour",
-   "category": "Family & Outdoors",
-   "venue": "Alaska Zoo, 4731 O'Malley Rd",
-   "town": "Anchorage",
-   "price": "$50 per person ages 3+; ages 2 & under free; members 30% off",
-   "ages": "All ages",
-   "start": "12:30",
-   "end": "14:00",
-   "url": "https://www.alaskazoo.org/event-calendar/2026/11/30/alaskas-wild-icons-winter-tour"
-  },
-  {
-   "id": "2026-11-30-mahj-monday-beginner-american-mahjong-class",
-   "date": "2026-11-30",
-   "time": "1 PM",
-   "title": "Mahj Monday: Beginner American Mahjong Class",
-   "category": "Make & Taste",
-   "venue": "Birch & Bloom, 10950 Mausel St #B4",
-   "town": "Eagle River",
-   "price": "$50 ($55.20 with fees)",
-   "ages": "Ages not listed",
-   "start": "13:00",
-   "end": "15:00",
-   "note": "Beginner-friendly 2-hour class; sets and materials provided. Limited to 8 students.",
-   "url": "https://www.eventbrite.com/e/mahj-monday-beginner-american-mahjong-class-tickets-2004342030970"
-  },
-  {
    "id": "2026-11-30-karaoke-mondays-at-odd-man-rush",
    "date": "2026-11-30",
    "time": "6–9 PM",
@@ -232,35 +203,6 @@
    "start": "10:30",
    "note": "Drop-in play time for little ones at the Girdwood library.",
    "url": "https://anchorage.librarycalendar.com/event/free-play-mornings-gerrish-21276"
-  },
-  {
-   "id": "2026-12-01-paper-bag-luminaria-craft-at-muldoon-library",
-   "date": "2026-12-01",
-   "time": "4:30 PM",
-   "title": "Paper Bag Luminaria Craft at Muldoon Library",
-   "category": "Family & Outdoors",
-   "venue": "Muldoon Library, 1251 Muldoon Rd",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "16:30",
-   "end": "17:30",
-   "note": "Ideal for ages 8+ with a caregiver; supplies provided.",
-   "url": "https://anchorage.librarycalendar.com/event/tuesday-crafts-muldoon-library-21244"
-  },
-  {
-   "id": "2026-12-01-the-grinch-slime-night-at-birch-and-bloom",
-   "date": "2026-12-01",
-   "time": "5 PM",
-   "title": "The Grinch Slime Night at Birch & Bloom",
-   "category": "Family & Outdoors",
-   "venue": "Birch & Bloom, 10950 Mausel St B4",
-   "town": "Eagle River",
-   "price": "From $11.44 with fees",
-   "ages": "Ages not listed",
-   "start": "17:00",
-   "note": "Grinchy slime lab, then a screening of the 2018 animated Grinch.",
-   "url": "https://www.eventbrite.com/e/the-grinch-slime-night-at-birch-bloom-tickets-2004873777438"
   },
   {
    "id": "2026-12-01-bear-tooth-tuesday-night-trivia",
@@ -3016,5 +2958,5 @@
   }
  ],
  "through": "2027-01-04",
- "last_verified": "2026-11-30"
+ "last_verified": "2026-12-01"
 }
