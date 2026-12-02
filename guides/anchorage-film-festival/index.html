@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anchorage Film Festival 2026 (AIFF): Dec 4 to 13 schedule, tickets and free shows</title>
+<meta name="description" content="The 26th Anchorage International Film Festival runs Friday, Dec 4 through Sunday, Dec 13, 2026. Day-by-day schedule, venues, $12 tickets, the free kids and outdoor shows, and the best Alaska films. Times are Alaska time.">
+<meta name='impact-site-verification' value='296fdaff-3c85-4fa4-a2dd-ec15bf39f020'>
+<meta name="google-site-verification" content="R-UyxeZQOgapG3BMBy2vlycc2zH-wJ_AVFE5U5Wilqs">
+<meta name="google-site-verification" content="XUgCnjfqnmBOgDKfXt2SQeZYLD7qbN6veQSigK6uvdg">
+<meta name="theme-color" content="#0D1626" id="theme-color">
+<script>
+(function(){
+  var KEY="tia-theme";
+  var THEMES={aurora:"#0D1626",dark:"#0D1626",light:"#F3F6FB",bw:"#FFFFFF",fireweed:"#1A0B14",blush:"#FBF3F6",glacier:"#071820",sunset:"#1A0E0C"};
+  var NAMES={aurora:"Aurora",light:"Light",bw:"Black & White",fireweed:"Fireweed",blush:"Blush",glacier:"Glacier",sunset:"Sunset"};
+  function known(t){ if(!t) return null; if(t==="dark") return "aurora"; if(t==="pink") return "fireweed"; return THEMES[t] ? t : null; }
+  function preferred(){
+    try{ var s=known(localStorage.getItem(KEY)); if(s) return s; }catch(e){}
+    return (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) ? "bw" : "aurora";
+  }
+  function apply(theme){
+    theme=known(theme)||"aurora";
+    document.documentElement.setAttribute("data-theme", theme);
+    var meta=document.getElementById("theme-color");
+    if(meta) meta.setAttribute("content", THEMES[theme]);
+    var btn=document.getElementById("theme-menu");
+    if(btn) btn.setAttribute("aria-label", "Color theme, "+(NAMES[theme]||theme)+" selected. Open to change.");
+    var list=document.getElementById("theme-options");
+    if(list){
+      var opts=list.querySelectorAll("[data-theme-value]");
+      for(var i=0;i<opts.length;i++){
+        var on=opts[i].getAttribute("data-theme-value")===theme;
+        opts[i].setAttribute("aria-selected", on?"true":"false");
+        opts[i].tabIndex=on?0:-1;
+      }
+    }
+  }
+  function save(theme){ try{ localStorage.setItem(KEY, theme); }catch(e){} apply(theme); }
+  apply(preferred());
+  function closeMenu(){
+    var list=document.getElementById("theme-options"), btn=document.getElementById("theme-menu");
+    if(!list||!btn) return;
+    list.hidden=true;
+    btn.setAttribute("aria-expanded","false");
+  }
+  function openMenu(){
+    var list=document.getElementById("theme-options"), btn=document.getElementById("theme-menu");
+    if(!list||!btn) return;
+    list.hidden=false;
+    btn.setAttribute("aria-expanded","true");
+    var sel=list.querySelector('[aria-selected="true"]')||list.querySelector("[data-theme-value]");
+    if(sel) sel.focus();
+  }
+  function wire(){
+    apply(preferred());
+    var root=document.getElementById("theme-picker"), btn=document.getElementById("theme-menu"), list=document.getElementById("theme-options");
+    if(!root||!btn||!list) return;
+    btn.addEventListener("click", function(ev){ ev.stopPropagation(); if(list.hidden) openMenu(); else closeMenu(); });
+    list.addEventListener("click", function(ev){
+      var t=ev.target.closest("[data-theme-value]");
+      if(!t) return;
+      ev.preventDefault();
+      save(t.getAttribute("data-theme-value"));
+      closeMenu();
+      btn.focus();
+    });
+    document.addEventListener("click", function(ev){ if(!root.contains(ev.target)) closeMenu(); });
+    document.addEventListener("keydown", function(ev){
+      if(list.hidden) return;
+      var opts=[].slice.call(list.querySelectorAll("[data-theme-value]"));
+      var i=opts.indexOf(document.activeElement);
+      if(ev.key==="Escape"){ ev.preventDefault(); closeMenu(); btn.focus(); return; }
+      if(ev.key==="ArrowRight"||ev.key==="ArrowDown"){ ev.preventDefault(); opts[(i+1+opts.length)%opts.length].focus(); }
+      if(ev.key==="ArrowLeft"||ev.key==="ArrowUp"){ ev.preventDefault(); opts[(i-1+opts.length)%opts.length].focus(); }
+      if(ev.key==="Home"){ ev.preventDefault(); opts[0].focus(); }
+      if(ev.key==="End"){ ev.preventDefault(); opts[opts.length-1].focus(); }
+    });
+  }
+  document.addEventListener("DOMContentLoaded", wire);
+})();
+</script>
+
+<link rel="canonical" href="https://todayinak.com/guides/anchorage-film-festival/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Today in AK">
+<meta property="og:title" content="Anchorage Film Festival 2026 (AIFF): Dec 4 to 13 schedule, tickets and free shows">
+<meta property="og:description" content="The 26th Anchorage International Film Festival runs Friday, Dec 4 through Sunday, Dec 13, 2026. Day-by-day schedule, venues, $12 tickets, the free kids and outdoor shows, and the best Alaska films. Times are Alaska time.">
+<meta property="og:url" content="https://todayinak.com/guides/anchorage-film-festival/">
+<meta property="og:image" content="https://todayinak.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Anchorage International Film Festival 2026">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anchorage Film Festival 2026 (AIFF): Dec 4 to 13 schedule, tickets and free shows">
+<meta name="twitter:description" content="The 26th Anchorage International Film Festival runs Friday, Dec 4 through Sunday, Dec 13, 2026. Day-by-day schedule, venues, $12 tickets, the free kids and outdoor shows, and the best Alaska films. Times are Alaska time.">
+<meta name="twitter:image" content="https://todayinak.com/assets/og-image.png">
+<style>.guide ul.fg-sched{list-style:none;padding:0;margin:6px 0 18px;display:grid;gap:8px}.guide ul.fg-sched li{margin:0}.guide .fg-sched a,.guide .fg-sched div{display:block;min-height:52px;padding:10px 14px;background:var(--card);border:1.5px solid var(--line);border-left:6px solid var(--green);border-radius:var(--slab);text-decoration:none;color:inherit}.fg-sched .fg-time{display:block;color:var(--green);font:700 14px/1.3 Inter}.fg-sched b{display:block;font:800 17px/1.3 Montserrat;color:var(--white)}.fg-sched small{display:block;color:var(--gray);font-size:14.5px;line-height:1.4}.guide .fg-sched a:hover b,.guide .fg-sched a:focus-visible b{text-decoration:underline}.guide .spots span,.guide .spots small{font-size:16px;line-height:1.5}.guide .spots b a{display:block;padding:4px 0;min-height:32px}.guide .guidefaq summary{min-height:44px}</style>
+<!-- Generated by tools/guides_pages.py. Do not hand-edit; edit that file and re-run tools/render.py. -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Anchorage Film Festival 2026 (AIFF): Dec 4 to 13 schedule, tickets and free shows","description":"The 26th Anchorage International Film Festival runs Friday, Dec 4 through Sunday, Dec 13, 2026. Day-by-day schedule, venues, $12 tickets, the free kids and outdoor shows, and the best Alaska films. Times are Alaska time.","url":"https://todayinak.com/guides/anchorage-film-festival/","inLanguage":"en-US","isPartOf":{"@type":"WebSite","name":"Today in AK","url":"https://todayinak.com/"},"about":"Anchorage International Film Festival 2026"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Today in AK","item":"https://todayinak.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://todayinak.com/guides/"},{"@type":"ListItem","position":3,"name":"Anchorage International Film Festival 2026","item":"https://todayinak.com/guides/anchorage-film-festival/"}]},{"@type":"Festival","name":"Anchorage International Film Festival 2026","description":"The 26th Anchorage International Film Festival: nearly 200 independent films over ten days in Anchorage, Alaska.","startDate":"2026-12-04","endDate":"2026-12-13","url":"https://anchoragefilmfestival.org/","organizer":{"@type":"Organization","name":"Anchorage International Film Festival","url":"https://anchoragefilmfestival.org/"},"offers":{"@type":"Offer","name":"All-Access Cinema Pass","price":"200","priceCurrency":"USD","url":"https://www.goelevent.com/AIFF/Pass/Sale/all-access-2026-aiff-festival-pass","availability":"https://schema.org/InStock"},"eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":[{"@type":"Place","name":"Alaska Experience Theatre","address":{"@type":"PostalAddress","streetAddress":"333 W 4th Ave","addressLocality":"Anchorage","addressRegion":"AK","postalCode":"99501","addressCountry":"US"}},{"@type":"Place","name":"Anchorage Museum","address":{"@type":"PostalAddress","streetAddress":"625 C St","addressLocality":"Anchorage","addressRegion":"AK","postalCode":"99501","addressCountry":"US"}},{"@type":"Place","name":"E Street Theater","address":{"@type":"PostalAddress","streetAddress":"315 E St","addressLocality":"Anchorage","addressRegion":"AK","postalCode":"99501","addressCountry":"US"}},{"@type":"Place","name":"Bear Tooth Theatrepub","address":{"@type":"PostalAddress","streetAddress":"1230 W 27th Ave","addressLocality":"Anchorage","addressRegion":"AK","postalCode":"99503","addressCountry":"US"}},{"@type":"Place","name":"Alaska Center for the Performing Arts, Sydney Laurence Theatre","address":{"@type":"PostalAddress","streetAddress":"621 W 6th Ave","addressLocality":"Anchorage","addressRegion":"AK","postalCode":"99501","addressCountry":"US"}}],"subEvent":[{"@type":"ScreeningEvent","name":"AIFF Opening Night: The Ascent","startDate":"2026-12-04T19:00:00-09:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bear Tooth Theatrepub","address":{"@type":"PostalAddress","streetAddress":"1230 W 27th Ave","addressLocality":"Anchorage","addressRegion":"AK","postalCode":"99503","addressCountry":"US"}},"url":"https://beartooththeatre.filmbot.com/movies/aiff-the-ascent/","description":"Opening night documentary, 103 minutes, with a filmmaker Q&A after.","organizer":{"@type":"Organization","name":"Anchorage International Film Festival","url":"https://anchoragefilmfestival.org/"},"offers":{"@type":"Offer","price":"12","priceCurrency":"USD","url":"https://beartooththeatre.filmbot.com/movies/aiff-the-ascent/","availability":"https://schema.org/InStock"}},{"@type":"ScreeningEvent","name":"AIFF Kids Animation Program","startDate":"2026-12-05T11:00:00-09:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Alaska Center for the Performing Arts, Sydney Laurence Theatre","address":{"@type":"PostalAddress","streetAddress":"621 W 6th Ave","addressLocality":"Anchorage","addressRegion":"AK","postalCode":"99501","addressCountry":"US"}},"url":"https://centertix.com/events/anchorage-international-film-festival","description":"Free animated short films for families. No tickets; first come, first served.","organizer":{"@type":"Organization","name":"Anchorage International Film Festival","url":"https://anchoragefilmfestival.org/"},"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://centertix.com/events/anchorage-international-film-festival","availability":"https://schema.org/InStock"}},{"@type":"ScreeningEvent","name":"AIFF Films Worth Freezing For: free outdoor screening","startDate":"2026-12-06T17:30:00-09:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Anchorage Museum","address":{"@type":"PostalAddress","streetAddress":"625 C St","addressLocality":"Anchorage","addressRegion":"AK","postalCode":"99501","addressCountry":"US"}},"url":"https://anchoragefilmfestival.org/special-events/films-worth-freezing-for-outdoor-screening/","description":"Free outdoor screening on the Anchorage Museum lawn, open to everyone.","organizer":{"@type":"Organization","name":"Anchorage International Film Festival","url":"https://anchoragefilmfestival.org/"},"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://anchoragefilmfestival.org/special-events/films-worth-freezing-for-outdoor-screening/","availability":"https://schema.org/InStock"}},{"@type":"ScreeningEvent","name":"Iditarod 2026: A Seven Dog Night","startDate":"2026-12-11T15:00:00-09:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Alaska Experience Theatre","address":{"@type":"PostalAddress","streetAddress":"333 W 4th Ave","addressLocality":"Anchorage","addressRegion":"AK","postalCode":"99501","addressCountry":"US"}},"url":"https://www.goelevent.com/AIFF/e/iditarod-2026-a-seven-dog-night","description":"Film about Jessie Holmes and his team on the 2026 Iditarod. 140 minutes.","organizer":{"@type":"Organization","name":"Anchorage International Film Festival","url":"https://anchoragefilmfestival.org/"},"offers":{"@type":"Offer","price":"12","priceCurrency":"USD","url":"https://www.goelevent.com/AIFF/e/iditarod-2026-a-seven-dog-night","availability":"https://schema.org/InStock"}},{"@type":"ScreeningEvent","name":"AIFF Only in Alaska shorts","startDate":"2026-12-13T10:00:00-09:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Anchorage Museum","address":{"@type":"PostalAddress","streetAddress":"625 C St","addressLocality":"Anchorage","addressRegion":"AK","postalCode":"99501","addressCountry":"US"}},"url":"https://www.goelevent.com/AIFF/e/only-in-alaska","description":"Six short Alaska films. About 1 hour 48 minutes.","organizer":{"@type":"Organization","name":"Anchorage International Film Festival","url":"https://anchoragefilmfestival.org/"},"offers":{"@type":"Offer","price":"12","priceCurrency":"USD","url":"https://www.goelevent.com/AIFF/e/only-in-alaska","availability":"https://schema.org/InStock"}},{"@type":"Event","name":"AIFF Made in Alaska Audience Awards","startDate":"2026-12-13T21:00:00-09:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Anchorage Museum","address":{"@type":"PostalAddress","streetAddress":"625 C St","addressLocality":"Anchorage","addressRegion":"AK","postalCode":"99501","addressCountry":"US"}},"url":"https://anchoragefilmfestival.org/special-events/made-in-alaska-audience-awards/","description":"Closing awards night of the festival.","organizer":{"@type":"Organization","name":"Anchorage International Film Festival","url":"https://anchoragefilmfestival.org/"}}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"When is the Anchorage International Film Festival 2026?","acceptedAnswer":{"@type":"Answer","text":"Friday, Dec 4 through Sunday, Dec 13, 2026. It is the 26th annual festival, with nearly 200 films over ten days. The full list is on the official schedule."}},{"@type":"Question","name":"How much are film festival tickets?","acceptedAnswer":{"@type":"Answer","text":"Most screenings are $12, and $5 for kids. Shows at the Performing Arts Center are $15, except the free Kids Animation Program. The All-Access Cinema Pass is $200. Buy through the festival tickets page, which sends you to the right seller for each theater."}},{"@type":"Question","name":"Are any film festival events free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Kids Animation Program is free on Saturday, Dec 5, at 11:00 AM at the Performing Arts Center, first come, first served. The outdoor screening on the Anchorage Museum lawn is free on Sunday, Dec 6, at 5:30 PM."}},{"@type":"Question","name":"Where are the screenings?","acceptedAnswer":{"@type":"Answer","text":"Alaska Experience Theatre (333 W 4th Ave), the Anchorage Museum (625 C St), E Street Theater (315 E St), the Alaska Center for the Performing Arts (621 W 6th Ave) and Bear Tooth Theatrepub (1230 W 27th Ave)."}},{"@type":"Question","name":"Is the film festival good for kids?","acceptedAnswer":{"@type":"Answer","text":"Some of it is. Start with the free Kids Animation Program on Saturday, Dec 5. Kids tickets are $5 for screenings sold through the festival's ticket site. Many films are not rated, so read each description first. At the Performing Arts Center, kids under 16 must come with an adult 21 or older."}},{"@type":"Question","name":"How does the AIFF pass work?","acceptedAnswer":{"@type":"Answer","text":"Pick up your pass at the Bear Tooth box office 24 hours after you buy it. You get three reservation codes by email, one for each ticket seller, to reserve seats ahead of time. You can also show the pass at the door if seats are left. Details are on the festival's passes page."}}]}]}</script>
+<link rel="preload" href="/assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=9688e35e">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3737202766158746" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brandrow"><span class="mark"><i></i>TODAY IN AK</span><div class="brandactions"><a class="nav21" href="/21-plus/">21+ Nights</a><div class="theme-picker" id="theme-picker"><button type="button" class="theme-toggle" id="theme-menu" aria-label="Color theme, Aurora selected. Open to change." aria-haspopup="listbox" aria-expanded="false" aria-controls="theme-options"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 2.2 17.7c.7-.2 1-1 .6-1.6-.3-.5-.5-1.1-.5-1.7a2.4 2.4 0 0 1 2.4-2.4h1.2A4.1 4.1 0 0 0 21 11.1 9 9 0 0 0 12 3z"/><circle class="dot" cx="8" cy="10" r="1.15"/><circle class="dot" cx="12" cy="7.4" r="1.15"/><circle class="dot" cx="16.2" cy="9.2" r="1.15"/><circle class="dot" cx="9.6" cy="14.2" r="1.15"/></svg></button><div class="theme-menu" id="theme-options" role="listbox" aria-label="Color theme" hidden><p class="theme-menu-label" id="theme-menu-label">Color theme</p><button type="button" role="option" class="theme-swatch" data-theme-value="aurora" aria-label="Aurora" aria-selected="true"><i style="--swatch:#5EF2B5;--swatch-bg:#0D1626"></i><span>Aurora</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="light" aria-label="Light" aria-selected="false" tabindex="-1"><i style="--swatch:#0B6B4C;--swatch-bg:#F3F6FB"></i><span>Light</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="bw" aria-label="Black &amp; White" aria-selected="false" tabindex="-1"><i style="--swatch:#111111;--swatch-bg:#FFFFFF"></i><span>Black &amp; White</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="fireweed" aria-label="Fireweed" aria-selected="false" tabindex="-1"><i style="--swatch:#FF6BA8;--swatch-bg:#1A0B14"></i><span>Fireweed</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="blush" aria-label="Blush" aria-selected="false" tabindex="-1"><i style="--swatch:#A81B58;--swatch-bg:#FBF3F6"></i><span>Blush</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="glacier" aria-label="Glacier" aria-selected="false" tabindex="-1"><i style="--swatch:#7EE0F2;--swatch-bg:#071820"></i><span>Glacier</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="sunset" aria-label="Sunset" aria-selected="false" tabindex="-1"><i style="--swatch:#FF8A5B;--swatch-bg:#1A0E0C"></i><span>Sunset</span></button></div></div><a class="handle" href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">@todayinak</a></div></div>
+    <p class="kicker">Festival guide</p>
+    <h1>Anchorage International Film Festival 2026</h1>
+    <p class="hero-q">When is it, how much are tickets, and what is free?</p>
+    <p class="range">Friday, Dec 4 through Sunday, Dec 13, 2026</p>
+    <nav class="chips" aria-label="Sections"><a href="/">This week</a><a href="/things-to-do-in-anchorage/">Things to do</a><a href="/this-weekend/">This weekend</a><a href="/holiday-events/">Holiday events</a><a href="/holiday-lights/">Holiday lights map</a><a href="/december/">December</a><a href="/guides/">Guides</a><a href="/submit/">Submit your event</a></nav>
+    <p class="updated">Updated Mon Nov 30, 2026 · Alaska time</p>
+  </div>
+</header>
+
+<main>
+<section class="sec wrap guide">
+<nav class="chips catnav" aria-label="On this page"><a href="#glance">At a glance</a><a href="#free">Free shows</a><a href="#alaska">Alaska films</a><a href="#big-nights">Big nights</a><a href="#schedule">Day by day</a><a href="#venues">Where</a><a href="#tips">Tips</a><a href="#faq">Questions</a></nav>
+  <p class="lede">The 26th Anchorage International Film Festival (AIFF) runs Friday, Dec 4 through Sunday, Dec 13, 2026. That is ten days and nearly 200 films at five Anchorage theaters, from Alaska-made documentaries to short films from around the world. Most screenings are $12. Two of the best events are free. Times are Alaska time.</p>
+  <p>Everything here comes from the festival&#x27;s own pages: the <a href="https://anchoragefilmfestival.org/festival-schedule/" rel="noopener" target="_blank">official schedule</a>, <a href="https://anchoragefilmfestival.org/tickets-passes/" rel="noopener" target="_blank">tickets and passes</a>, and the <a href="https://anchoragefilmfestival.org/wp-content/uploads/2026/11/2026-AIFF-Program.pdf" rel="noopener" target="_blank">2026 program</a>. The festival can still change a time, so check the official page before you go.</p>
+
+  <h2 id="glance">At a glance</h2>
+  <ul class="spots">
+    <li><b>Dates</b><span>Friday, Dec 4 through Sunday, Dec 13, 2026. The busiest days are the two weekends.</span></li>
+    <li><b><a href="https://anchoragefilmfestival.org/tickets-passes/" rel="noopener" target="_blank">Tickets</a></b><span>$12 for most screenings, $5 for kids. Shows at the Performing Arts Center are $15. Tickets are sold by three different partners depending on the theater, so start from the festival&#x27;s tickets page.</span></li>
+    <li><b>Free events</b><span>The Kids Animation Program on Saturday, Dec 5, at 11 AM, and the outdoor screening on the museum lawn on Sunday, Dec 6, at 5:30 PM.</span></li>
+    <li><b><a href="https://www.goelevent.com/AIFF/Pass/Sale/all-access-2026-aiff-festival-pass" rel="noopener" target="_blank">All-Access Cinema Pass</a></b><span>$200 for every screening, plus opening night, closing night and the awards. Worth it only if you plan to see a lot of films.</span></li>
+  </ul>
+
+  <h2 id="free">The free shows</h2>
+  <p>Two festival events cost nothing. Both are good picks for grandkids.</p>
+  <ul class="spots">
+    <li><b><a href="https://centertix.com/events/anchorage-international-film-festival" rel="noopener" target="_blank">Kids Animation Program</a></b><small>Saturday, Dec 5, 11:00 AM · Performing Arts Center, 621 W 6th Ave · Free</small><span>Animated short films from around the world, made for young audiences. There are no tickets or reservations. Seats are first come, first served, so arrive early.</span></li>
+    <li><b><a href="https://anchoragefilmfestival.org/special-events/films-worth-freezing-for-outdoor-screening/" rel="noopener" target="_blank">Films Worth Freezing For: outdoor screening</a></b><small>Sunday, Dec 6, 5:30 PM · Anchorage Museum lawn, 625 C St · Free</small><span>A free outdoor movie night in front of the museum, open to the whole community. The festival program promises hot chocolate and fire pits. Wear your warmest boots and bring a blanket to stand on.</span></li>
+  </ul>
+
+  <h2 id="alaska">Alaska films worth planning around</h2>
+  <p>If you only pick one or two screenings, these are the Alaska stories. All are $12, or $5 for kids, unless noted.</p>
+  <ul class="spots">
+    <li><b><a href="https://www.goelevent.com/AIFF/e/iditarod-2026-a-seven-dog-night" rel="noopener" target="_blank">Iditarod 2026: A Seven Dog Night</a></b><small>Friday, Dec 11, 3:00 PM · Alaska Experience Theatre, 333 W 4th Ave</small><span>Jessie Holmes and his dogs push through brutal cold and wind on the 2026 Iditarod. 2 hours 20 minutes.</span></li>
+    <li><b><a href="https://www.goelevent.com/AIFF/e/only-in-alaska" rel="noopener" target="_blank">Only in Alaska (shorts)</a></b><small>Sunday, Dec 13, 10:00 AM · Anchorage Museum</small><span>Six short films, including life under one roof in Whittier, Filipino heritage in Ketchikan, and a village beneath an active volcano.</span></li>
+    <li><b><a href="https://www.goelevent.com/AIFF/e/alaska-does-it-different" rel="noopener" target="_blank">Alaska Does It Different (shorts)</a></b><small>Sunday, Dec 13, 12:30 PM · Anchorage Museum</small><span>A century of Alaska hockey, glacier pilots, and a homegrown reality show.</span></li>
+    <li><b><a href="https://www.goelevent.com/AIFF/e/dear-alaska" rel="noopener" target="_blank">Dear Alaska</a></b><small>Thursday, Dec 10, 4:00 PM · Alaska Experience Theatre</small><span>A Tlingit family reconnects with culture through homecoming journeys, from elder to youth and back.</span></li>
+    <li><b><a href="https://www.goelevent.com/AIFF/e/how-we-survive-diomede" rel="noopener" target="_blank">How We Survive Diomede</a></b><small>Sunday, Dec 13, 5:15 PM · Anchorage Museum</small><span>The Inupiat of Little Diomede and life in a warming climate.</span></li>
+    <li><b><a href="https://centertix.com/events/anchorage-international-film-festival" rel="noopener" target="_blank">Native Voices Showcase</a></b><small>Saturday, Dec 5, 2:00 PM · Performing Arts Center · $15</small><span>Short films by Native filmmakers about identity, family and tradition.</span></li>
+  </ul>
+
+  <h2 id="big-nights">Opening night and the awards</h2>
+  <ul class="spots">
+    <li><b><a href="https://beartooththeatre.filmbot.com/movies/aiff-the-ascent/" rel="noopener" target="_blank">Opening Night: The Ascent</a></b><small>Friday, Dec 4, 7:00 PM · Bear Tooth Theatrepub, 1230 W 27th Ave · $12</small><span>A documentary about Mandy Horvath crawling to the top of Mount Kilimanjaro using only her hands. Not rated, 1 hour 43 minutes. The filmmakers answer questions after.</span></li>
+    <li><b><a href="https://anchoragefilmfestival.org/special-events/made-in-alaska-audience-awards/" rel="noopener" target="_blank">Made in Alaska Audience Awards</a></b><small>Sunday, Dec 13, 9:00 PM · Anchorage Museum</small><span>The festival&#x27;s closing night, where audience votes decide the Alaska-made winners.</span></li>
+  </ul>
+
+  <h2 id="schedule">Day-by-day schedule</h2>
+  <p>Every screening on the official schedule, with the theater. Shorts programs are several short films in one ticket. Tap a title to buy or reserve. We left the late-night bar parties off this list.</p>
+  <h3 id="fri-dec-4">Friday, Dec 4</h3>
+  <ul class="fg-sched">
+    <li><a href="https://www.goelevent.com/AIFF/e/the-things-that-shape-us" rel="noopener" target="_blank"><span class="fg-time">12:00 PM</span><b>The Things That Shape Us (shorts)</b><small>Alaska Experience Theatre</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/international-gems" rel="noopener" target="_blank"><span class="fg-time">2:30 PM</span><b>International Gems (shorts)</b><small>Alaska Experience Theatre</small></a></li>
+    <li><a href="https://beartooththeatre.filmbot.com/movies/aiff-the-ascent/" rel="noopener" target="_blank"><span class="fg-time">7:00 PM</span><b>Opening Night: The Ascent</b><small>Bear Tooth Theatrepub · filmmaker Q&amp;A</small></a></li>
+  </ul>
+  <h3 id="sat-dec-5">Saturday, Dec 5</h3>
+  <ul class="fg-sched">
+    <li><a href="https://centertix.com/events/anchorage-international-film-festival" rel="noopener" target="_blank"><span class="fg-time">11:00 AM</span><b>Kids Animation Program</b><small>Performing Arts Center · free, no tickets</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/flip-the-lens" rel="noopener" target="_blank"><span class="fg-time">11:00 AM</span><b>Flip the Lens (shorts)</b><small>Alaska Experience Theatre</small></a></li>
+    <li><a href="https://centertix.com/events/anchorage-international-film-festival" rel="noopener" target="_blank"><span class="fg-time">2:00 PM</span><b>Native Voices Showcase</b><small>Performing Arts Center</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/loafers-passing-trains" rel="noopener" target="_blank"><span class="fg-time">2:00 PM</span><b>Loafers + Passing Trains</b><small>Alaska Experience Theatre</small></a></li>
+    <li><a href="https://centertix.com/events/anchorage-international-film-festival" rel="noopener" target="_blank"><span class="fg-time">6:00 PM</span><b>Their Town</b><small>Performing Arts Center</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/the-best-summer" rel="noopener" target="_blank"><span class="fg-time">8:30 PM</span><b>The Best Summer</b><small>Alaska Experience Theatre</small></a></li>
+  </ul>
+  <h3 id="sun-dec-6">Sunday, Dec 6</h3>
+  <ul class="fg-sched">
+    <li><a href="https://www.goelevent.com/AIFF/e/amazing-live-sea-monkeys" rel="noopener" target="_blank"><span class="fg-time">11:00 AM</span><b>Amazing Live Sea Monkeys</b><small>Anchorage Museum</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/whatever-it-takes" rel="noopener" target="_blank"><span class="fg-time">11:00 AM</span><b>Whatever It Takes (shorts)</b><small>Alaska Experience Theatre</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/how-to-survive-a-marriage" rel="noopener" target="_blank"><span class="fg-time">1:15 PM</span><b>How to Survive a Marriage</b><small>Anchorage Museum</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/beneath-the-surface" rel="noopener" target="_blank"><span class="fg-time">1:30 PM</span><b>Beneath the Surface (shorts)</b><small>E Street Theater</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/the-man-with-the-big-hat" rel="noopener" target="_blank"><span class="fg-time">1:30 PM</span><b>The Man with the Big Hat</b><small>Alaska Experience Theatre</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/arctic-link" rel="noopener" target="_blank"><span class="fg-time">3:30 PM</span><b>Arctic Link</b><small>Anchorage Museum</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/if-that-s-what-you-want" rel="noopener" target="_blank"><span class="fg-time">3:30 PM</span><b>If That&#x27;s What You Want</b><small>E Street Theater</small></a></li>
+    <li><a href="https://anchoragefilmfestival.org/special-events/films-worth-freezing-for-outdoor-screening/" rel="noopener" target="_blank"><span class="fg-time">5:30 PM</span><b>Films Worth Freezing For: free outdoor screening</b><small>Anchorage Museum lawn · free</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/thriller-shorts" rel="noopener" target="_blank"><span class="fg-time">7:30 PM</span><b>Thriller Shorts</b><small>Anchorage Museum</small></a></li>
+  </ul>
+  <h3 id="mon-dec-7">Monday, Dec 7</h3>
+  <ul class="fg-sched">
+    <li><a href="https://www.goelevent.com/AIFF/e/before-and-after-us" rel="noopener" target="_blank"><span class="fg-time">11:00 AM</span><b>Before and After Us (shorts)</b><small>Anchorage Museum</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/american-stories" rel="noopener" target="_blank"><span class="fg-time">2:00 PM</span><b>American Stories (shorts)</b><small>Anchorage Museum</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/Woody-Guthrie" rel="noopener" target="_blank"><span class="fg-time">4:00 PM</span><b>Dust Bowls and Jewish Souls: Another Side of Woody Guthrie</b><small>Anchorage Museum</small></a></li>
+    <li><a href="https://beartooththeatre.filmbot.com/purchase/1758363/" rel="noopener" target="_blank"><span class="fg-time">6:00 PM</span><b>Chili Finger</b><small>Bear Tooth Theatrepub</small></a></li>
+  </ul>
+  <h3 id="tue-dec-8">Tuesday, Dec 8</h3>
+  <ul class="fg-sched">
+    <li><a href="https://www.goelevent.com/AIFF/e/medicine-ball" rel="noopener" target="_blank"><span class="fg-time">10:00 AM</span><b>Medicine Ball</b><small>E Street Theater</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/portraits-of-life" rel="noopener" target="_blank"><span class="fg-time">12:00 PM</span><b>Portraits of Life (shorts)</b><small>E Street Theater</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/hard-to-believe" rel="noopener" target="_blank"><span class="fg-time">3:00 PM</span><b>Hard to Believe (shorts)</b><small>E Street Theater</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/mackenzie-gone-weg" rel="noopener" target="_blank"><span class="fg-time">5:30 PM</span><b>Mackenzie + Gone (Weg)</b><small>Alaska Experience Theatre</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/sender" rel="noopener" target="_blank"><span class="fg-time">8:30 PM</span><b>Sender</b><small>Alaska Experience Theatre</small></a></li>
+  </ul>
+  <h3 id="wed-dec-9">Wednesday, Dec 9</h3>
+  <ul class="fg-sched">
+    <li><a href="https://www.goelevent.com/AIFF/e/the-trouble-we-re-in" rel="noopener" target="_blank"><span class="fg-time">10:00 AM</span><b>The Trouble We&#x27;re In (shorts)</b><small>E Street Theater</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/the-world-we-ve-made" rel="noopener" target="_blank"><span class="fg-time">12:00 PM</span><b>The World We&#x27;ve Made (shorts)</b><small>E Street Theater</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/the-red-hangar" rel="noopener" target="_blank"><span class="fg-time">3:00 PM</span><b>The Red Hangar</b><small>E Street Theater</small></a></li>
+    <li><a href="https://beartooththeatre.filmbot.com/purchase/1758377/" rel="noopener" target="_blank"><span class="fg-time">6:00 PM</span><b>Female Filmmaker Showcase (shorts)</b><small>Bear Tooth Theatrepub</small></a></li>
+  </ul>
+  <h3 id="thu-dec-10">Thursday, Dec 10</h3>
+  <ul class="fg-sched">
+    <li><a href="https://www.goelevent.com/AIFF/e/finding-our-place" rel="noopener" target="_blank"><span class="fg-time">12:00 PM</span><b>Finding Our Place (shorts)</b><small>Alaska Experience Theatre</small></a></li>
+    <li><a href="https://beartooththeatre.filmbot.com/purchase/1758391/" rel="noopener" target="_blank"><span class="fg-time">2:00 PM</span><b>Stories Gone Wild (shorts)</b><small>Bear Tooth Theatrepub</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/dear-alaska" rel="noopener" target="_blank"><span class="fg-time">4:00 PM</span><b>Dear Alaska</b><small>Alaska Experience Theatre</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/PeopleVsPolitics" rel="noopener" target="_blank"><span class="fg-time">4:00 PM</span><b>People vs. Politics</b><small>Anchorage Museum</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/reservation-redemption" rel="noopener" target="_blank"><span class="fg-time">6:00 PM</span><b>Reservation Redemption</b><small>Alaska Experience Theatre</small></a></li>
+    <li><a href="https://beartooththeatre.filmbot.com/movies/aiff-the-snake/" rel="noopener" target="_blank"><span class="fg-time">6:00 PM</span><b>The Snake + The Money</b><small>Bear Tooth Theatrepub</small></a></li>
+  </ul>
+  <h3 id="fri-dec-11">Friday, Dec 11</h3>
+  <ul class="fg-sched">
+    <li><a href="https://www.goelevent.com/AIFF/e/characters" rel="noopener" target="_blank"><span class="fg-time">10:30 AM</span><b>Characters (shorts)</b><small>Anchorage Museum</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/true-connections" rel="noopener" target="_blank"><span class="fg-time">1:00 PM</span><b>True Connections (shorts)</b><small>Anchorage Museum</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/against-the-odds" rel="noopener" target="_blank"><span class="fg-time">3:00 PM</span><b>Against the Odds (shorts)</b><small>Anchorage Museum</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/iditarod-2026-a-seven-dog-night" rel="noopener" target="_blank"><span class="fg-time">3:00 PM</span><b>Iditarod 2026: A Seven Dog Night</b><small>Alaska Experience Theatre</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/stranger-than-fiction" rel="noopener" target="_blank"><span class="fg-time">6:30 PM</span><b>Stranger Than Fiction (shorts)</b><small>Alaska Experience Theatre</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/downbeat" rel="noopener" target="_blank"><span class="fg-time">8:30 PM</span><b>Downbeat</b><small>Alaska Experience Theatre</small></a></li>
+  </ul>
+  <h3 id="sat-dec-12">Saturday, Dec 12</h3>
+  <ul class="fg-sched">
+    <li><a href="https://beartooththeatre.filmbot.com/movies/aiff-kikuyu-land/" rel="noopener" target="_blank"><span class="fg-time">11:00 AM</span><b>Kikuyu Land</b><small>Bear Tooth Theatrepub</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/theatre-of-pain" rel="noopener" target="_blank"><span class="fg-time">11:00 AM</span><b>Theatre of Pain</b><small>Alaska Experience Theatre</small></a></li>
+    <li><a href="https://beartooththeatre.filmbot.com/purchase/1758421/" rel="noopener" target="_blank"><span class="fg-time">2:00 PM</span><b>The Long Haul</b><small>Bear Tooth Theatrepub</small></a></li>
+  </ul>
+  <h3 id="sun-dec-13">Sunday, Dec 13</h3>
+  <ul class="fg-sched">
+    <li><a href="https://www.goelevent.com/AIFF/e/only-in-alaska" rel="noopener" target="_blank"><span class="fg-time">10:00 AM</span><b>Only in Alaska (shorts)</b><small>Anchorage Museum</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/alaska-does-it-different" rel="noopener" target="_blank"><span class="fg-time">12:30 PM</span><b>Alaska Does It Different (shorts)</b><small>Anchorage Museum</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/what-we-carry-forward" rel="noopener" target="_blank"><span class="fg-time">3:00 PM</span><b>What We Carry Forward (shorts)</b><small>Anchorage Museum</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/how-we-survive-diomede" rel="noopener" target="_blank"><span class="fg-time">5:15 PM</span><b>How We Survive Diomede</b><small>Anchorage Museum</small></a></li>
+    <li><a href="https://www.goelevent.com/AIFF/e/art-at-the-edge" rel="noopener" target="_blank"><span class="fg-time">7:30 PM</span><b>Art at the Edge (shorts)</b><small>Anchorage Museum</small></a></li>
+    <li><a href="https://anchoragefilmfestival.org/special-events/made-in-alaska-audience-awards/" rel="noopener" target="_blank"><span class="fg-time">9:00 PM</span><b>Made in Alaska Audience Awards</b><small>Anchorage Museum</small></a></li>
+  </ul>
+  <p>Want the film-by-film details? The <a href="https://anchoragefilmfestival.org/festival-schedule/" rel="noopener" target="_blank">official schedule</a> lists every short in each program.</p>
+
+  <h2 id="venues">Where the films are</h2>
+  <ul class="spots">
+    <li><b>Alaska Experience Theatre</b><small>333 W 4th Ave, downtown</small><span>Enter on C Street, at the northwest corner of 4th and C. Tickets through the festival&#x27;s ticket site.</span></li>
+    <li><b>Anchorage Museum</b><small>625 C St, downtown</small><span>Screenings inside, plus the free outdoor screening on the lawn. Tickets through the festival&#x27;s ticket site.</span></li>
+    <li><b>E Street Theater</b><small>315 E St, downtown</small><span>Weekday daytime screenings. Tickets through the festival&#x27;s ticket site.</span></li>
+    <li><b>Alaska Center for the Performing Arts</b><small>621 W 6th Ave, downtown</small><span>The Saturday, Dec 5 lineup in the Sydney Laurence Theatre. Tickets through CenterTix. Kids under 16 must come with an adult 21 or older.</span></li>
+    <li><b><a href="https://beartooththeatre.filmbot.com/film-series/aiff/" rel="noopener" target="_blank">Bear Tooth Theatrepub</a></b><small>1230 W 27th Ave, Midtown</small><span>Opening night and evening features. Tickets through the Bear Tooth website or box office. This one is a short drive from downtown.</span></li>
+  </ul>
+
+  <h2 id="tips">Tips for a good festival day</h2>
+  <ul>
+    <li>Seats are general admission. Even with a ticket, arrive early for a good seat. Popular films can sell out.</li>
+    <li>Downtown theaters are close together. You can walk between the museum, Alaska Experience Theatre, E Street Theater and the Performing Arts Center. Bear Tooth is a short drive.</li>
+    <li>Most festival films are not rated. Read the description on the ticket page before you bring kids.</li>
+    <li>Pass holders: pick up your pass at the Bear Tooth box office at least 24 hours after you buy it, then use the emailed codes to reserve seats. See <a href="https://anchoragefilmfestival.org/how-aiff-festival-passes-work/" rel="noopener" target="_blank">how passes work</a>.</li>
+    <li>December sidewalks are icy. Wear boots with grip, and give yourself extra time to park downtown.</li>
+    <li>Same week, same downtown: the all-ages <a href="/guides/dark-daze-music-fest/">Dark Daze Music Fest</a> runs Thursday, Dec 10 through Saturday, Dec 12.</li>
+  </ul>
+
+  <h2 id="faq">Common questions</h2>
+  <div class="guidefaq">
+    <details>
+      <summary>When is the Anchorage International Film Festival 2026?</summary>
+      <p>Friday, Dec 4 through Sunday, Dec 13, 2026. It is the 26th annual festival, with nearly 200 films over ten days. The full list is on the <a href="https://anchoragefilmfestival.org/festival-schedule/" rel="noopener" target="_blank">official schedule</a>.</p>
+    </details>
+    <details>
+      <summary>How much are film festival tickets?</summary>
+      <p>Most screenings are $12, and $5 for kids. Shows at the Performing Arts Center are $15, except the free Kids Animation Program. The All-Access Cinema Pass is $200. Buy through the <a href="https://anchoragefilmfestival.org/tickets-passes/" rel="noopener" target="_blank">festival tickets page</a>, which sends you to the right seller for each theater.</p>
+    </details>
+    <details>
+      <summary>Are any film festival events free?</summary>
+      <p>Yes. The Kids Animation Program is free on Saturday, Dec 5, at 11:00 AM at the Performing Arts Center, first come, first served. The outdoor screening on the Anchorage Museum lawn is free on Sunday, Dec 6, at 5:30 PM.</p>
+    </details>
+    <details>
+      <summary>Where are the screenings?</summary>
+      <p>Alaska Experience Theatre (333 W 4th Ave), the Anchorage Museum (625 C St), E Street Theater (315 E St), the Alaska Center for the Performing Arts (621 W 6th Ave) and Bear Tooth Theatrepub (1230 W 27th Ave).</p>
+    </details>
+    <details>
+      <summary>Is the film festival good for kids?</summary>
+      <p>Some of it is. Start with the free Kids Animation Program on Saturday, Dec 5. Kids tickets are $5 for screenings sold through the festival&#x27;s ticket site. Many films are not rated, so read each description first. At the Performing Arts Center, kids under 16 must come with an adult 21 or older.</p>
+    </details>
+    <details>
+      <summary>How does the AIFF pass work?</summary>
+      <p>Pick up your pass at the Bear Tooth box office 24 hours after you buy it. You get three reservation codes by email, one for each ticket seller, to reserve seats ahead of time. You can also show the pass at the door if seats are left. Details are on the festival&#x27;s <a href="https://anchoragefilmfestival.org/how-aiff-festival-passes-work/" rel="noopener" target="_blank">passes page</a>.</p>
+    </details>
+  </div>
+  <p>Back to our <a href="/guides/">guides</a>, <a href="/december/">things to do in December</a>, or the <a href="/">weekly calendar</a>.</p>
+
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="mark"><i></i>TODAY IN AK</span>
+    <p>Alaska events, all in one place.</p>
+    <div class="footsignup" id="weekmail">
+    <div class="signup-grid">
+      <div class="signup-copy">
+        <p class="signup-title">Get the best Alaska events every Thursday.</p>
+        <p class="signup-lead">A short, free email with Friday through Sunday picks. Unsubscribe any time.</p>
+        <p class="fine">We'll never sell your address.</p>
+      </div>
+      <div class="signup-action">
+        <!-- Newsletter embed is the Beehiiv v3 loader. Form id comes from beehiiv_form_id in data/site.json. -->
+    <div class="signupembed" id="footsignup">
+      <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="2e680f3e-5587-47b9-ac3c-01aea594638c"></script>
+      <noscript><p class="fine">Get the email at <a href="https://todays-newsletter-29fbf8.beehiiv.com" rel="noopener" target="_blank">todays-newsletter-29fbf8.beehiiv.com</a>.</p></noscript>
+    </div>
+        <p class="signup-text-link"><a class="signup-text-btn" href="/text-alerts/">I'd rather get a text <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      </div>
+    </div>
+  </div>
+    <p class="links"><a href="/">This week in Alaska</a><a href="/things-to-do-in-anchorage/">Things to do</a><a href="/this-weekend/">This weekend</a><a href="/guides/">Guides</a><a href="/holiday-events/">Holiday events</a><a href="/holiday-lights/">Holiday lights map</a><a href="/december/">December</a><a href="/submit/">Submit your event</a><a href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">Instagram · @todayinak</a><a href="https://www.facebook.com/profile.php?id=61595774151541" rel="noopener" target="_blank">Facebook</a><a href="/text-alerts/">Text-alert waitlist</a><a href="/advertise/">Advertise</a><a href="/privacy/">Privacy</a><a href="/affiliate-disclosure/">Affiliate disclosure</a><a href="/21-plus/">21+ Nights</a></p>
+    <p><b>Want your event featured?</b> <a href="/submit/">Submit it here</a>, or <a href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">DM @todayinak on Instagram</a>.</p>
+    <p class="fine">Most listings are free. Featured events are paid placements and are marked as Featured. Details, menus and hours change. Always check with the venue, organizer or truck before you go.</p>
+    
+  </div>
+</footer>
+<script data-goatcounter="https://todayinak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  var skip = /(?:^|\.)(instagram\.com|facebook\.com|todayinak\.com)$/i;
+  document.addEventListener("click", function(ev){
+    var a = ev.target.closest && ev.target.closest("a[href]");
+    if (!a || !window.goatcounter || !goatcounter.count) return;
+    var href = a.getAttribute("href") || "";
+    if (href.charAt(0) === "#" || href.indexOf("mailto:") === 0) return;
+    var host = "";
+    try { host = a.hostname || ""; } catch (err) { return; }
+    if (!host || host === location.hostname) return;
+    if (skip.test(host)) return;
+    var rel = a.getAttribute("rel") || "";
+    var name = a.getAttribute("data-count");
+    if (!name) {
+      name = (/\bsponsored\b/.test(rel) ? "affiliate-" : "out-") + host.replace(/^www\./, "");
+    }
+    goatcounter.count({
+      path: "/click/" + name,
+      title: (a.textContent || "").replace(/\s+/g, " ").trim().slice(0, 80),
+      event: true
+    });
+  }, true);
+})();
+</script>
+</body>
+</html>
