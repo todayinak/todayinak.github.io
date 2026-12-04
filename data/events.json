@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "timezone_note": "All times are Alaska time (AKDT through Sat Oct 31, AKST from Sun Nov 1).",
  "disclaimer": "Details can change. Check with the organizer before you go.",
  "events": [
@@ -284,23 +284,6 @@
    "url": "https://www.oddmanrushbrewing.com/events"
   },
   {
-   "id": "2026-12-02-northern-aspects-film-festival",
-   "date": "2026-12-02",
-   "time": "6 PM",
-   "title": "Northern Aspects Film Festival",
-   "category": "Arts & Talks",
-   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
-   "town": "Anchorage",
-   "price": "$25",
-   "ages": "Ages not listed",
-   "extra_dates": [
-    "2026-12-03"
-   ],
-   "start": "18:00",
-   "note": "Fifth year of short Alaska ski films from local up-and-comers and established filmmakers. 120 minutes, not rated. 6 PM both nights.",
-   "url": "https://beartooththeatre.filmbot.com/movies/northern-aspects-film-festival-2026/"
-  },
-  {
    "id": "2026-12-02-koots-comedy-open-mic",
    "date": "2026-12-02",
    "time": "7 PM",
@@ -339,36 +322,6 @@
    "worth_the_drive": true,
    "note": "Weekly Wednesday open mic.",
    "url": "https://alaskamusic.live/shows/2026-12-02-open-mic"
-  },
-  {
-   "id": "2026-12-03-alaska-railroad-hurricane-turn-winter-run",
-   "date": "2026-12-03",
-   "time": "8:30 AM",
-   "title": "Alaska Railroad Hurricane Turn (winter run)",
-   "category": "Family & Outdoors",
-   "venue": "Anchorage Depot, 411 W 1st Ave",
-   "town": "Anchorage",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "start": "08:30",
-   "end": "20:00",
-   "note": "Once-a-month flagstop train to Talkeetna and the Hurricane area and back the same day, returning 8 PM.",
-   "url": "https://www.alaskarailroad.com/ride-a-train/schedules"
-  },
-  {
-   "id": "2026-12-03-blink-storytime-in-the-dome",
-   "date": "2026-12-03",
-   "time": "10:30 AM",
-   "title": "Blink: Storytime in the Dome",
-   "category": "Family & Outdoors",
-   "venue": "Thomas Planetarium, Anchorage Museum, 625 C St",
-   "town": "Anchorage",
-   "price": "Included with museum admission",
-   "ages": "All ages",
-   "start": "10:30",
-   "end": "11:30",
-   "note": "Live storyteller under the planetarium dome; best for ages 5 and under.",
-   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=gin2gn5qldrjvm5mcqqu9c2vfg"
   },
   {
    "id": "2026-12-03-family-storytime-at-chugiak-eagle-river-library",
@@ -431,62 +384,19 @@
    "url": "https://www.alaskabg.org/brighter-winter-nights"
   },
   {
-   "id": "2026-12-03-hpac-state-of-the-snowpack",
-   "date": "2026-12-03",
-   "time": "6:15 PM",
-   "title": "HPAC State of the Snowpack",
-   "category": "Family & Outdoors",
-   "venue": "Backcountry Bike & Ski",
-   "town": "Palmer",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "18:15",
-   "note": "Avalanche forecasters talk about the early-season snowpack at Hatcher Pass. Open to everyone.",
-   "url": "https://hpavalanche.org/december-state-of-the-snowpack-2/"
-  },
-  {
-   "id": "2026-12-03-power-plant-comedy-vin-pal-at-main-street-tap-and-grill",
-   "date": "2026-12-03",
-   "time": "7 PM",
-   "title": "Power Plant Comedy: Vin Pal at Main Street Tap & Grill",
-   "category": "Comedy",
-   "venue": "Main Street Tap & Grill, 10800 Kenai Spur Hwy",
-   "town": "Kenai",
-   "price": "$28.52 with fees",
-   "ages": "21+",
-   "start": "19:00",
-   "end": "20:30",
-   "worth_the_drive": true,
-   "note": "Touring headliner Vin Pal brings stand-up to Kenai.",
-   "url": "https://www.eventbrite.com/e/power-plant-comedy-returns-to-main-street-tap-grill-tickets-2005479122040"
-  },
-  {
-   "id": "2026-12-03-snow-film-series-ski-for-the-love-double-feature",
-   "date": "2026-12-03",
-   "time": "7 PM",
-   "title": "Snow Film Series: Ski for the Love Double Feature",
+   "id": "2026-12-04-uaa-clay-body-club-winter-pottery-sale",
+   "date": "2026-12-04",
+   "time": "8 AM",
+   "title": "UAA Clay Body Club Winter Pottery Sale",
    "category": "Arts & Talks",
-   "venue": "The Sitzmark, 100 Olympic Mountain Loop",
-   "town": "Girdwood",
-   "price": "Free",
-   "ages": "Ages not listed",
-   "start": "19:00",
-   "note": "Free screenings of Way She Goes (2026) and Yard Sale (2025).",
-   "url": "https://www.alyeskaresort.com/"
-  },
-  {
-   "id": "2026-12-03-wolf-at-the-door-pay-as-you-can-preview",
-   "date": "2026-12-03",
-   "time": "7:30 PM",
-   "title": "Wolf at the Door (Pay-As-You-Can Preview)",
-   "category": "Theater",
-   "venue": "UAA Mainstage Theatre",
+   "venue": "UAA Gordon Hartlieb Hall, Room 108",
    "town": "Anchorage",
-   "price": "Pay what you can at the door",
-   "ages": "16+",
-   "start": "19:30",
-   "note": "Perseverance Theatre and Arciniega Street Productions stage Marisela Treviño Orta's Latino folklore fairy tale. Preview night before the Dec 4 opening; strong adult themes (domestic violence), recommended 16+. UAA Fine Arts Building, 3700 Alumni Dr.",
-   "url": "https://www.ptalaska.org/wolf-at-the-door/"
+   "price": "Free entry",
+   "ages": "All ages",
+   "start": "08:00",
+   "end": "17:00",
+   "note": "Student and faculty pottery for sale; proceeds support the ceramics club and its visiting artist fund.",
+   "url": "https://www.uaa.alaska.edu/news/archive/2026/12/winter-pottery-sale.cshtml"
   },
   {
    "id": "2026-12-04-providence-employee-bazaar",
@@ -696,6 +606,39 @@
    "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=il9p5upq2n1iug4nvsgqqlj86s"
   },
   {
+   "id": "2026-12-04-hare-jumps-over-the-moon-felt-embroidery",
+   "date": "2026-12-04",
+   "time": "6 PM",
+   "title": "Hare Jumps Over the Moon Felt Embroidery",
+   "category": "Make & Taste",
+   "venue": "Campbell Creek Science Center",
+   "town": "Anchorage",
+   "price": "$15; register on Recreation.gov",
+   "ages": "12+",
+   "start": "18:00",
+   "end": "20:00",
+   "note": "Beginner-friendly felt embroidery workshop with a lesson on Alaska's two hare species. Materials included.",
+   "url": "https://www.blm.gov/learn/interpretive-centers/campbell-creek-science-center/public-programs-and-events"
+  },
+  {
+   "id": "2026-12-04-talkeetna-winterfest",
+   "date": "2026-12-04",
+   "time": "Fri tree lighting & 6 PM Parade of Lights; Sat 10 AM Wilderness Woman Contest",
+   "title": "Talkeetna Winterfest",
+   "category": "Seasonal",
+   "venue": "Village Park & Main Street, downtown Talkeetna",
+   "town": "Talkeetna",
+   "price": "Price not listed",
+   "ages": "All ages",
+   "extra_dates": [
+    "2026-12-05"
+   ],
+   "start": "18:00",
+   "worth_the_drive": true,
+   "note": "Tree decorating and lighting in Village Park, the Main Street Parade of Lights, and Saturday's Wilderness Woman Contest. The Bachelor Auction & Ball is sold out.",
+   "url": "https://www.thematsualaska.com/event/talkeetna-winterfest-2026/"
+  },
+  {
    "id": "2026-12-04-after-hours-aspenyarrow-lauren-langford",
    "date": "2026-12-04",
    "time": "7 PM",
@@ -811,6 +754,28 @@
    "ages": "Ages not listed",
    "start": "19:30",
    "url": "https://www.rubberptarmigan.com/events/vin-pal-everetts"
+  },
+  {
+   "id": "2026-12-04-wolf-at-the-door",
+   "date": "2026-12-04",
+   "time": "Fri & Sat 7:30 PM, Sun 4 PM, Thu Dec 10 7:30 PM, through Dec 13",
+   "title": "Wolf at the Door",
+   "category": "Theater",
+   "venue": "UAA Fine Arts Building Mainstage, 3700 Alumni Dr",
+   "town": "Anchorage",
+   "price": "$35–$45; students $20, youth $10; pay what you can at the door Sun Dec 6 & Thu Dec 10",
+   "ages": "16+",
+   "extra_dates": [
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "start": "19:30",
+   "note": "Perseverance Theatre and Arciniega Street Productions stage Marisela Treviño Orta's Latino folklore fairy tale. Strong adult themes, including domestic violence; recommended 16+.",
+   "url": "https://www.ptalaska.org/wolf-at-the-door/"
   },
   {
    "id": "2026-12-04-dj-3rdgeorge-at-the-whales-tail",
@@ -1041,6 +1006,23 @@
    "url": "https://anchorage.librarycalendar.com/event/family-storytime-loussac-20324"
   },
   {
+   "id": "2026-12-05-gifts-and-grails-cards-and-collectibles-show",
+   "date": "2026-12-05",
+   "time": "Sat & Sun; daily hours on the organizer's event page",
+   "title": "Gifts & Grails Cards and Collectibles Show",
+   "category": "Seasonal",
+   "venue": "Arctic Rec Center, 4855 Arctic Blvd",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "All ages",
+   "extra_dates": [
+    "2026-12-06"
+   ],
+   "start": "11:00",
+   "note": "Local vendors with trading cards, comics, vintage toys, art and handmade gifts; some vendors buy, too. Photos with Santa, free hot chocolate and candy canes.",
+   "url": "https://collectorsofthenorth.com/"
+  },
+  {
    "id": "2026-12-05-knik-tribe-holiday-craft-fair",
    "date": "2026-12-05",
    "time": "11 AM",
@@ -1054,6 +1036,21 @@
    "end": "16:00",
    "note": "Up to 40 local artists, crafters and small businesses.",
    "url": "https://www.kniktribe.org/post/call-for-vendors"
+  },
+  {
+   "id": "2026-12-05-little-fish-winter-makers-market",
+   "date": "2026-12-05",
+   "time": "11 AM",
+   "title": "Little Fish Winter Makers Market",
+   "category": "Seasonal",
+   "venue": "Atwood Center, Alaska Pacific University, 4455 University Dr",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "11:00",
+   "end": "16:00",
+   "note": "50+ Alaska makers and artisans selling handmade goods on two floors, plus food trucks.",
+   "url": "https://www.facebook.com/events/1112754231496023"
   },
   {
    "id": "2026-12-05-artist-trading-card-club-at-muldoon",
@@ -1116,6 +1113,21 @@
    "end": "16:30",
    "note": "Bring any knitting, crochet or fiber project and work on it with others.",
    "url": "https://anchorage.librarycalendar.com/event/yak-n-yarn-fiber-arts-muldoon-20685"
+  },
+  {
+   "id": "2026-12-05-christmas-in-the-park-light-up-the-night",
+   "date": "2026-12-05",
+   "time": "4:30 PM",
+   "title": "Christmas in the Park: Light Up the Night",
+   "category": "Seasonal",
+   "venue": "Iditapark, 500 W Nelson Ave",
+   "town": "Wasilla",
+   "price": "Price not listed",
+   "ages": "All ages",
+   "start": "16:30",
+   "end": "18:00",
+   "note": "City of Wasilla's holiday celebration in downtown Wasilla with a tree lighting.",
+   "url": "https://www.cityofwasilla.gov/Calendar.aspx?EID=1290"
   },
   {
    "id": "2026-12-05-planetarium-pink-floyd-dark-side-of-the-moon",
@@ -1290,6 +1302,20 @@
    "url": "https://www.eventbrite.com/e/jams-for-fams-pajama-jam-tickets-2002095027121"
   },
   {
+   "id": "2026-12-06-amh-anchorage-cup-1-2x2x2-ski-relay",
+   "date": "2026-12-06",
+   "time": "Women 12 PM, men 12:30 PM, mixed 1 PM, Cub Ski 1:30 PM",
+   "title": "AMH Anchorage Cup #1: 2x2x2 Ski Relay",
+   "category": "Sports",
+   "venue": "Kincaid Park (race HQ at the wax bunker)",
+   "town": "Anchorage",
+   "price": "Youth 11 & under free; students $20; NSAA members $30; others $50",
+   "ages": "All ages",
+   "start": "12:00",
+   "note": "Family-friendly citizen ski relay: teams of two each ski two 2K laps, with a one-lap Cub Ski for young kids and an after party in the bunker. Register ahead or on race day.",
+   "url": "https://anchoragenordicski.com/races/amh-anchorage-cup/"
+  },
+  {
    "id": "2026-12-06-gingerbread-house-party",
    "date": "2026-12-06",
    "time": "12 PM",
@@ -1328,6 +1354,24 @@
    "ages": "All ages",
    "start": "14:00",
    "url": "https://centertix.com/events/community-messiah"
+  },
+  {
+   "id": "2026-12-06-irish-session-at-turnagain-brewing",
+   "date": "2026-12-06",
+   "time": "3 PM",
+   "title": "Irish Session at Turnagain Brewing",
+   "category": "Music",
+   "venue": "Turnagain Brewing, 7920 King St",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed (brewery tasting room)",
+   "extra_dates": [
+    "2026-12-20"
+   ],
+   "start": "15:00",
+   "end": "17:00",
+   "note": "Traditional Irish music session in the taproom.",
+   "url": "https://www.turnagainbrewing.com/events"
   },
   {
    "id": "2026-12-06-cirque-du-chanukah",
@@ -1384,6 +1428,20 @@
    "start": "16:00",
    "note": "Read with a visiting therapy dog in Youth Services.",
    "url": "https://anchorage.librarycalendar.com/event/pawsitive-reading-loussac-21231"
+  },
+  {
+   "id": "2026-12-07-12th-annual-chanukah-extravaganza",
+   "date": "2026-12-07",
+   "time": "5 PM",
+   "title": "12th Annual Chanukah Extravaganza",
+   "category": "Seasonal",
+   "venue": "MVFCU Building, Alaska State Fairgrounds (Purple Gate), 2075 Glenn Hwy",
+   "town": "Palmer",
+   "price": "$5; kids 3 and under free",
+   "ages": "All ages",
+   "start": "17:00",
+   "note": "Zuma Zuma Acrobats, buffet dinner, bounce house, games, Chanukah music and a giant menorah lighting. Tickets online or at the door.",
+   "url": "https://www.matsujewishcenter.org/12th-annual-chanukah-extravaganza"
   },
   {
    "id": "2026-12-08-genealogy-workshop-at-loussac",
@@ -2029,6 +2087,21 @@
    "url": "https://centertix.com/events/christmas-with-alaska-chamber-singers"
   },
   {
+   "id": "2026-12-13-solstice-stories",
+   "date": "2026-12-13",
+   "time": "3 PM",
+   "title": "Solstice Stories",
+   "category": "Arts & Talks",
+   "venue": "203 Kombucha",
+   "town": "Palmer",
+   "price": "Free",
+   "ages": "All ages",
+   "start": "15:00",
+   "end": "16:30",
+   "note": "Palmer Arts Council's literary open mic for the solstice: read poems, book excerpts or stories about winter. Part of Colony Christmas.",
+   "url": "https://www.palmerarts.org/events"
+  },
+  {
    "id": "2026-12-13-lion-king-courtly-airs-and-dances",
    "date": "2026-12-13",
    "time": "4 PM",
@@ -2499,7 +2572,7 @@
    "time": "7 PM",
    "title": "Frambwahaha Comedy Show at Turnagain Brewing",
    "category": "Comedy",
-   "venue": "Turnagain Brewing, 7290 King St",
+   "venue": "Turnagain Brewing, 7920 King St",
    "town": "Anchorage",
    "price": "By donation ($10 suggested)",
    "ages": "Ages not listed (brewery tasting room)",
@@ -3400,5 +3473,5 @@
   }
  ],
  "through": "2027-01-16",
- "last_verified": "2026-12-03"
+ "last_verified": "2026-12-04"
 }
