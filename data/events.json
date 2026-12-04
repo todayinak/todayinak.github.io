@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "timezone_note": "All times are Alaska time (AKDT through Sat Oct 31, AKST from Sun Nov 1).",
  "disclaimer": "Details can change. Check with the organizer before you go.",
  "events": [
@@ -264,65 +264,6 @@
    "url": "https://anchorage.librarycalendar.com/event/family-storytime-gerrish-21286"
   },
   {
-   "id": "2026-12-02-weekly-community-storytime-at-the-zoo",
-   "date": "2026-12-02",
-   "time": "10:30 AM",
-   "title": "Weekly Community Storytime at the Zoo",
-   "category": "Family & Outdoors",
-   "venue": "Alaska Zoo, 4731 O'Malley Rd",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "10:30",
-   "end": "11:00",
-   "note": "30-minute animal storybook reading in Gateway Hall; best for ages 4–7.",
-   "url": "https://www.alaskazoo.org/zoo-storytime"
-  },
-  {
-   "id": "2026-12-02-alaska-junior-theater-meet-the-hatter-book-and-craft",
-   "date": "2026-12-02",
-   "time": "4 PM",
-   "title": "Alaska Junior Theater: Meet the Hatter Book & Craft",
-   "category": "Family & Outdoors",
-   "venue": "Muldoon Library, 1251 Muldoon Rd",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "16:00",
-   "end": "17:00",
-   "note": "Actors from Meet the Hatter read a book, lead a craft and answer questions.",
-   "url": "https://anchorage.librarycalendar.com/event/alaska-junior-theater-meet-hatter-book-craft-muldoon-library-21301"
-  },
-  {
-   "id": "2026-12-02-great-land-trust-winter-party",
-   "date": "2026-12-02",
-   "time": "5:30–8 PM (program around 6 PM)",
-   "title": "Great Land Trust Winter Party",
-   "category": "Food & Drink",
-   "venue": "49th State Brewing, 717 W 3rd Ave",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "Ages not listed",
-   "start": "17:30",
-   "end": "20:00",
-   "note": "Light snacks, beverages and live music at 49th State Brewing. RSVP on the Great Land Trust page.",
-   "url": "https://greatlandtrust.org/2026/10/20/great-land-trust-winter-party-3/"
-  },
-  {
-   "id": "2026-12-02-dish-cookbook-club",
-   "date": "2026-12-02",
-   "time": "6 PM",
-   "title": "Dish! Cookbook Club",
-   "category": "Arts & Talks",
-   "venue": "Z.J. Loussac Library, 3600 Denali St",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "Ages not listed",
-   "start": "18:00",
-   "end": "19:00",
-   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=20116"
-  },
-  {
    "id": "2026-12-02-geeks-who-drink-trivia-at-odd-man-rush",
    "date": "2026-12-02",
    "time": "6 PM",
@@ -343,21 +284,6 @@
    "url": "https://www.oddmanrushbrewing.com/events"
   },
   {
-   "id": "2026-12-02-junior-derby-info-and-open-skate-night",
-   "date": "2026-12-02",
-   "time": "6 PM",
-   "title": "Junior Derby Info & Open Skate Night",
-   "category": "Family & Outdoors",
-   "venue": "Borough Community Gym, 350 E Dahlia Ave",
-   "town": "Palmer",
-   "price": "Free",
-   "ages": "7+",
-   "start": "18:00",
-   "end": "19:30",
-   "note": "Kids 7–17 can meet the junior roller derby team, try on gear and skate.",
-   "url": "https://partiful.com/e/p0X0b7Gz5E5HsFiBlwFD"
-  },
-  {
    "id": "2026-12-02-northern-aspects-film-festival",
    "date": "2026-12-02",
    "time": "6 PM",
@@ -373,21 +299,6 @@
    "start": "18:00",
    "note": "Fifth year of short Alaska ski films from local up-and-comers and established filmmakers. 120 minutes, not rated. 6 PM both nights.",
    "url": "https://beartooththeatre.filmbot.com/movies/northern-aspects-film-festival-2026/"
-  },
-  {
-   "id": "2026-12-02-slow-craft-sessions-sprang",
-   "date": "2026-12-02",
-   "time": "6 PM",
-   "title": "Slow Craft Sessions: Sprang",
-   "category": "Make & Taste",
-   "venue": "Seed Lab, 111 W 6th Ave",
-   "town": "Anchorage",
-   "price": "$5 materials fee (registration required)",
-   "ages": "Ages not listed",
-   "start": "18:00",
-   "end": "20:00",
-   "note": "Learn sprang, a warp-only weaving method, with the Anchorage Weavers and Spinners Guild.",
-   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=sapfpj5cdnlgcak1cu9ah825j4"
   },
   {
    "id": "2026-12-02-koots-comedy-open-mic",
@@ -407,19 +318,6 @@
    "end": "22:00",
    "note": "Weekly Wednesday open mic, 7–10 PM.",
    "url": "https://koots.com/events"
-  },
-  {
-   "id": "2026-12-02-uaa-jazz-ensemble-groove-spectrum",
-   "date": "2026-12-02",
-   "time": "7:30 PM",
-   "title": "UAA Jazz Ensemble: Groove Spectrum",
-   "category": "Music",
-   "venue": "UAA Mainstage Theatre, 3700 Alumni Drive",
-   "town": "Anchorage",
-   "price": "From $13",
-   "ages": "6+",
-   "start": "19:30",
-   "url": "https://centertix.com/events/uaa-jazz-ensemble-groove-spectrum"
   },
   {
    "id": "2026-12-02-open-mic-at-the-fairview-inn",
@@ -538,7 +436,7 @@
    "time": "6:15 PM",
    "title": "HPAC State of the Snowpack",
    "category": "Family & Outdoors",
-   "venue": "Backcountry Bike & Ski, Palmer",
+   "venue": "Backcountry Bike & Ski",
    "town": "Palmer",
    "price": "Free",
    "ages": "All ages",
@@ -575,6 +473,20 @@
    "start": "19:00",
    "note": "Free screenings of Way She Goes (2026) and Yard Sale (2025).",
    "url": "https://www.alyeskaresort.com/"
+  },
+  {
+   "id": "2026-12-03-wolf-at-the-door-pay-as-you-can-preview",
+   "date": "2026-12-03",
+   "time": "7:30 PM",
+   "title": "Wolf at the Door (Pay-As-You-Can Preview)",
+   "category": "Theater",
+   "venue": "UAA Mainstage Theatre",
+   "town": "Anchorage",
+   "price": "Pay what you can at the door",
+   "ages": "16+",
+   "start": "19:30",
+   "note": "Perseverance Theatre and Arciniega Street Productions stage Marisela Treviño Orta's Latino folklore fairy tale. Preview night before the Dec 4 opening; strong adult themes (domestic violence), recommended 16+. UAA Fine Arts Building, 3700 Alumni Dr.",
+   "url": "https://www.ptalaska.org/wolf-at-the-door/"
   },
   {
    "id": "2026-12-04-providence-employee-bazaar",
@@ -1155,6 +1067,24 @@
    "ages": "Ages not listed",
    "start": "11:30",
    "url": "https://anchorage.librarycalendar.com/event/artist-trading-card-club-muldoon-20385"
+  },
+  {
+   "id": "2026-12-05-winter-wonder-fest",
+   "date": "2026-12-05",
+   "time": "12 PM",
+   "title": "Winter Wonder Fest",
+   "category": "Seasonal",
+   "venue": "Dena'ina Center, 600 W 7th Ave",
+   "town": "Anchorage",
+   "price": "$10 at the door, kids 12 and under free",
+   "ages": "All ages",
+   "extra_dates": [
+    "2026-12-06"
+   ],
+   "start": "12:00",
+   "end": "18:00",
+   "note": "First-year holiday festival from the Arctic Comic Con team: 134 vendors, a food truck carnival, Santa and Grinch photos, a holiday cosplay contest at 5 PM both days and live music from Soul Society of Alaska. Reindeer visit Sunday noon to 4 PM.",
+   "url": "https://winterwonderfestak.com/"
   },
   {
    "id": "2026-12-05-meet-the-hatter",
@@ -3470,5 +3400,5 @@
   }
  ],
  "through": "2027-01-16",
- "last_verified": "2026-12-02"
+ "last_verified": "2026-12-03"
 }
