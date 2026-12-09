@@ -2580,6 +2580,51 @@
    "start": "19:00",
    "note": "NAHL junior hockey, Fri and Sat at 7 PM.",
    "url": "https://tickets.anchoragewolverines.com/"
+  },
+  {
+   "id": "2027-01-02-yogassage-receive-the-art-of-being-supported",
+   "date": "2027-01-02",
+   "time": "5–7 PM",
+   "title": "Yogassage: RECEIVE, The Art of Being Supported",
+   "category": "Make & Taste",
+   "venue": "YogaOm Alaska, 960 S Check St",
+   "town": "Wasilla",
+   "price": "$60",
+   "ages": "Ages not listed",
+   "start": "17:00",
+   "end": "19:00",
+   "note": "Two-hour restorative yoga mini-retreat with gentle movement, breathwork, guided meditation, a seasonal ritual and a take-home gift. Limited to 8 people. Registration required. Optional Reiki and mindful touch are available and always consent-based. No yoga experience needed.",
+   "url": "https://momence.com/l/nmhjb2ag"
+  },
+  {
+   "id": "2027-02-06-yogassage-enough-the-freedom-to-do-less",
+   "date": "2027-02-06",
+   "time": "5–7 PM",
+   "title": "Yogassage: ENOUGH, The Freedom to Do Less",
+   "category": "Make & Taste",
+   "venue": "YogaOm Alaska, 960 S Check St",
+   "town": "Wasilla",
+   "price": "$60",
+   "ages": "Ages not listed",
+   "start": "17:00",
+   "end": "19:00",
+   "note": "Two-hour restorative yoga mini-retreat with gentle movement, breathwork, guided meditation, a seasonal ritual and a take-home gift. Limited to 8 people. Registration required. Optional Reiki and mindful touch are available and always consent-based. No yoga experience needed.",
+   "url": "https://momence.com/l/k8hK48qg"
+  },
+  {
+   "id": "2027-03-06-yogassage-appreciate-noticing-what-nourishes",
+   "date": "2027-03-06",
+   "time": "5–7 PM",
+   "title": "Yogassage: APPRECIATE, Noticing What Nourishes",
+   "category": "Make & Taste",
+   "venue": "YogaOm Alaska, 960 S Check St",
+   "town": "Wasilla",
+   "price": "$60",
+   "ages": "Ages not listed",
+   "start": "17:00",
+   "end": "19:00",
+   "note": "Two-hour restorative yoga mini-retreat with gentle movement, breathwork, guided meditation, a seasonal ritual and a take-home gift. Limited to 8 people. Registration required. Optional Reiki and mindful touch are available and always consent-based. No yoga experience needed.",
+   "url": "https://momence.com/l/XehAy2k0"
   }
  ],
  "running_label": "Running now",
@@ -2601,6 +2646,6 @@
    "town": "Downtown Anchorage"
   }
  ],
- "through": "2027-01-22",
+ "through": "2027-03-06",
  "last_verified": "2026-12-07"
 }
