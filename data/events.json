@@ -1,22 +1,8 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "timezone_note": "All times are Alaska time (AKDT through Sat Oct 31, AKST from Sun Nov 1).",
  "disclaimer": "Details can change. Check with the organizer before you go.",
  "events": [
-  {
-   "id": "2026-12-14-early-literacy-games-at-loussac",
-   "date": "2026-12-14",
-   "time": "10 AM",
-   "title": "Early Literacy Games at Loussac",
-   "category": "Family & Outdoors",
-   "venue": "Z.J. Loussac Library, 3600 Denali St",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "10:00",
-   "note": "Drop-in early literacy games in Youth Services.",
-   "url": "https://anchorage.librarycalendar.com/event/early-literacy-games-loussac-18421"
-  },
   {
    "id": "2026-12-11-alaskas-wild-icons-winter-tour-at-the-alaska-zoo",
    "date": "2026-12-14",
@@ -36,21 +22,6 @@
    "end": "14:00",
    "note": "Guided 60–75 minute outdoor tour to polar bears, muskox, wolves, moose and a big cat. Max 12 people; ends at the zoo coffee shop.",
    "url": "https://www.alaskazoo.org/event-calendar/2026/12/11/alaskas-wild-icons-winter-tour"
-  },
-  {
-   "id": "2026-12-14-kids-book-club-mystery-at-loussac",
-   "date": "2026-12-14",
-   "time": "3:30 PM",
-   "title": "Kids Book Club: Mystery at Loussac",
-   "category": "Family & Outdoors",
-   "venue": "Z.J. Loussac Library, 3600 Denali St",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "8+",
-   "start": "15:30",
-   "end": "16:30",
-   "note": "Kids-only monthly book club; read any mystery chapter book and come talk about it. Geared to ages 8+.",
-   "url": "https://anchorage.librarycalendar.com/event/kids-book-club-fantasy-loussac-21257"
   },
   {
    "id": "2026-12-04-bright-up-the-night-drive-through-lights",
@@ -99,7 +70,6 @@
    "price": "Free",
    "ages": "Ages not listed (brewery tasting room)",
    "extra_dates": [
-    "2026-12-21",
     "2026-12-28"
    ],
    "start": "18:00",
@@ -145,34 +115,6 @@
    "url": "https://akjazzworkshop.org/calendar/"
   },
   {
-   "id": "2026-12-14-uaa-womens-basketball-vs-embry-riddle",
-   "date": "2026-12-14",
-   "time": "7 PM",
-   "title": "UAA Women's Basketball vs. Embry-Riddle",
-   "category": "Sports",
-   "venue": "Alaska Airlines Center, 3550 Providence Dr",
-   "town": "Anchorage",
-   "price": "See ticket page; kids 12 & under free",
-   "ages": "All ages",
-   "start": "19:00",
-   "note": "Rematch Wed Dec 16, 6 PM.",
-   "url": "https://goseawolves.com/sports/womens-basketball/schedule"
-  },
-  {
-   "id": "2026-12-15-blink-story-time-in-the-gallery",
-   "date": "2026-12-15",
-   "time": "10:30 AM",
-   "title": "BLINK: Story Time in the Gallery",
-   "category": "Family & Outdoors",
-   "venue": "Anchorage Museum, 625 C St",
-   "town": "Anchorage",
-   "price": "Price not listed",
-   "ages": "All ages",
-   "start": "10:30",
-   "note": "Stories and exhibit exploration in Arctic Marine Science: Sikuliaq to Shore.",
-   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=ocnbiqoob5b85hok6boguulnk8"
-  },
-  {
    "id": "2026-12-01-free-play-mornings-at-gerrish-library",
    "date": "2026-12-15",
    "time": "10:30 AM",
@@ -182,50 +124,13 @@
    "town": "Girdwood",
    "price": "Free",
    "ages": "All ages",
+   "extra_dates": [
+    "2026-12-22",
+    "2026-12-29"
+   ],
    "start": "10:30",
    "note": "Drop-in play time for little ones at the Girdwood library.",
    "url": "https://anchorage.librarycalendar.com/event/free-play-mornings-gerrish-21276"
-  },
-  {
-   "id": "2026-12-15-uaa-gymnastics-green-and-gold-meet",
-   "date": "2026-12-15",
-   "time": "3 PM",
-   "title": "UAA Gymnastics Green & Gold Meet",
-   "category": "Sports",
-   "venue": "Alaska Airlines Center, 3550 Providence Dr",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "15:00",
-   "note": "Intrasquad exhibition meet; free admission.",
-   "url": "https://goseawolves.com/sports/womens-gymnastics/schedule"
-  },
-  {
-   "id": "2026-12-15-colab-orations-recycled-snowflake-ornaments",
-   "date": "2026-12-15",
-   "time": "5:30 PM",
-   "title": "CoLab-orations: Recycled Snowflake Ornaments",
-   "category": "Make & Taste",
-   "venue": "Anchorage Museum, 625 C St",
-   "town": "Anchorage",
-   "price": "$15 materials fee (includes museum admission; registration required)",
-   "ages": "Ages not listed",
-   "start": "17:30",
-   "end": "19:00",
-   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=37upqaen0divglvd69un30722s"
-  },
-  {
-   "id": "2026-12-15-pro-craft-inators-at-loussac",
-   "date": "2026-12-15",
-   "time": "6 PM",
-   "title": "Pro-CRAFT-inators at Loussac",
-   "category": "Make & Taste",
-   "venue": "Z.J. Loussac Library, 3600 Denali St",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "Ages not listed",
-   "start": "18:00",
-   "url": "https://anchorage.librarycalendar.com/event/pro-craft-inators-loussac-19087"
   },
   {
    "id": "2026-12-15-trivia-in-souths-coffeehouse",
@@ -246,35 +151,6 @@
    "url": "https://www.eventbrite.com/e/trivia-in-souths-coffeehouse-tickets-1997120810104"
   },
   {
-   "id": "2026-12-01-bear-tooth-tuesday-night-trivia",
-   "date": "2026-12-15",
-   "time": "7 PM",
-   "title": "Bear Tooth Tuesday Night Trivia",
-   "category": "Nightlife",
-   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
-   "town": "Anchorage",
-   "price": "Free to play",
-   "ages": "All ages",
-   "start": "19:00",
-   "end": "21:00",
-   "note": "Weekly Geeks Who Drink trivia through Dec 15. Teams of 2–6. Doors 6:30 PM.",
-   "url": "https://www.beartoothak.com/live-events"
-  },
-  {
-   "id": "2026-12-15-trail-tales-storytelling-night",
-   "date": "2026-12-15",
-   "time": "Doors 6:30 PM, stories 7 PM",
-   "title": "Trail Tales Storytelling Night",
-   "category": "Arts & Talks",
-   "venue": "Anchorage Museum, 625 C St",
-   "town": "Anchorage",
-   "price": "$20",
-   "ages": "Ages not listed",
-   "start": "19:00",
-   "note": "Seven-minute true stories about trails and adventures, presented by Alaska Trails. This night supports the youth bike group GRIT.",
-   "url": "https://www.alaska-trails.org/trail-tales"
-  },
-  {
    "id": "2026-12-02-family-storytime-at-gerrish-library",
    "date": "2026-12-16",
    "time": "10:30 AM",
@@ -284,6 +160,10 @@
    "town": "Girdwood",
    "price": "Free",
    "ages": "All ages",
+   "extra_dates": [
+    "2026-12-23",
+    "2026-12-30"
+   ],
    "start": "10:30",
    "end": "11:30",
    "url": "https://anchorage.librarycalendar.com/event/family-storytime-gerrish-21286"
@@ -361,7 +241,7 @@
   {
    "id": "2026-12-11-skate-with-santa-at-the-dimond-center-ice-chalet",
    "date": "2026-12-16",
-   "time": "Wed Dec 16 4–5 PM; Thu Dec 17 6–7 PM; Fri Dec 18 4–5 PM; Sat Dec 19 & Sun Dec 20 3–4 PM",
+   "time": "Wed Dec 16 4 PM; Thu Dec 17 6 PM; Fri Dec 18 4 PM; Sat–Sun Dec 19–20 3 PM (1 hour each)",
    "title": "Skate with Santa at the Dimond Center Ice Chalet",
    "category": "Family & Outdoors",
    "venue": "Ice Chalet at Dimond Center, 800 E Dimond Blvd",
@@ -378,20 +258,6 @@
    "end": "17:00",
    "note": "Santa joins public skate at the mall rink for an hour on select days.",
    "url": "https://dimondcenter.com/events/"
-  },
-  {
-   "id": "2026-12-16-santa-paws-sniffari-at-the-alaska-zoo",
-   "date": "2026-12-16",
-   "time": "5 PM",
-   "title": "Santa Paws Sniffari at the Alaska Zoo",
-   "category": "Seasonal",
-   "venue": "Alaska Zoo, 4731 O'Malley Rd",
-   "town": "Anchorage",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "start": "17:00",
-   "end": "20:00",
-   "url": "https://www.alaskazoo.org/event-calendar/2026/12/16/santa-paws-sniffari"
   },
   {
    "id": "2026-12-16-christmas-story-time-with-midnight-sun-theatre",
@@ -597,7 +463,7 @@
   {
    "id": "2026-12-17-holiday-film-its-a-wonderful-life-pg",
    "date": "2026-12-17",
-   "time": "Dec 17 6 PM; Dec 23 7 PM",
+   "time": "Thu Dec 17 6 PM; Wed Dec 23 7 PM",
    "title": "Holiday Film: It's a Wonderful Life (PG)",
    "category": "Family & Outdoors",
    "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
@@ -626,6 +492,28 @@
    "url": "https://www.rubberptarmigan.com/events/chris-porter-the-spur"
   },
   {
+   "id": "2026-12-18-free-photos-with-santa-at-midtown-mall",
+   "date": "2026-12-18",
+   "time": "Fri–Sat 10 AM–6 PM, Sun noon–5 PM, Mon–Thu Dec 21–24 10 AM–6 PM",
+   "title": "Free Photos with Santa at Midtown Mall",
+   "category": "Seasonal",
+   "venue": "Midtown Mall, 600 E Northern Lights Blvd",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "All ages",
+   "extra_dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
+   ],
+   "start": "10:00",
+   "note": "Real-bearded Santa with a professional photographer, free.",
+   "url": "https://midtownmall.com/alaskan-crafted-holiday-markets/"
+  },
+  {
    "id": "2026-12-18-planetarium-cartoons-in-the-dome-kiru-and-the-lost-moon",
    "date": "2026-12-18",
    "time": "11:30 AM",
@@ -650,6 +538,20 @@
    "start": "11:30",
    "note": "BLINK edition full-dome cartoon recommended for ages 2–5 and families. Runs museum-open days Dec 18–31 (closed Mondays and Dec 25).",
    "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=s9f8nv6g7shb4afedb9mg0q3o4_20261218T193000Z"
+  },
+  {
+   "id": "2026-12-18-holiday-film-the-nightmare-before-christmas-pg",
+   "date": "2026-12-18",
+   "time": "1 PM",
+   "title": "Holiday Film: The Nightmare Before Christmas (PG)",
+   "category": "Family & Outdoors",
+   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "All ages",
+   "start": "13:00",
+   "note": "Afternoon holiday screening. Under 21 must sit with a parent or guardian in the main theater.",
+   "url": "https://beartooththeatre.filmbot.com/movies/the-nightmare-before-christmas/"
   },
   {
    "id": "2026-12-18-planetarium-show-saturn-and-beyond",
@@ -677,6 +579,21 @@
    "end": "14:00",
    "note": "30-minute planetarium show exploring Saturn's rings. Runs museum-open days Dec 18–31 (closed Mondays and Dec 25).",
    "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=kj2h1kes02ga8u892ug35vpdhc_20261218T213000Z"
+  },
+  {
+   "id": "2026-12-18-crafternoon-at-chugiak-eagle-river-library",
+   "date": "2026-12-18",
+   "time": "2 PM",
+   "title": "Crafternoon at Chugiak-Eagle River Library",
+   "category": "Make & Taste",
+   "venue": "Chugiak-Eagle River Library, 12001 Business Blvd #176",
+   "town": "Eagle River",
+   "price": "Free",
+   "ages": "All ages",
+   "start": "14:00",
+   "end": "17:00",
+   "note": "Drop-in art making for kids and families.",
+   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21269"
   },
   {
    "id": "2026-12-18-open-sauna-session-on-cottonwood-lake",
@@ -805,6 +722,24 @@
    "url": "https://www.alaskabg.org/brighter-winter-nights"
   },
   {
+   "id": "2026-12-18-14th-annual-procrastinators-fair-in-homer",
+   "date": "2026-12-18",
+   "time": "Fri 5–8 PM; Sat 10 AM–6 PM (Santa Sat 2–5 PM)",
+   "title": "14th Annual Procrastinators Fair in Homer",
+   "category": "Seasonal",
+   "venue": "Christian Community Church, 3838 Bartlett St",
+   "town": "Homer",
+   "price": "Price not listed",
+   "ages": "All ages",
+   "extra_dates": [
+    "2026-12-19"
+   ],
+   "start": "17:00",
+   "worth_the_drive": true,
+   "note": "Last-minute local makers market with free crafts and cookie decorating on Saturday.",
+   "url": "https://onthekenai.com/events/14th-annual-procrastinators-fair/"
+  },
+  {
    "id": "2026-12-18-christmas-spectacular-at-mountain-city-church",
    "date": "2026-12-18",
    "time": "5–9 PM; shows 7 PM nightly and 8 PM Fri–Sat (free tickets required for shows)",
@@ -885,6 +820,20 @@
    "url": "https://www.alaskazoo.org/zoo-lights"
   },
   {
+   "id": "2026-12-18-jared-woods-live-at-bleeding-heart-brewery",
+   "date": "2026-12-18",
+   "time": "5:30 PM",
+   "title": "Jared Woods Live at Bleeding Heart Brewery",
+   "category": "Music",
+   "venue": "Bleeding Heart Brewery, 562 S Denali St",
+   "town": "Palmer",
+   "price": "Price not listed",
+   "ages": "Ages not listed (brewery tasting room)",
+   "start": "17:30",
+   "note": "Happy-hour live music, maybe a couple of Christmas songs.",
+   "url": "https://bleedingheartbrewery.com"
+  },
+  {
    "id": "2026-12-18-planetarium-space-and-time",
    "date": "2026-12-18",
    "time": "5:30 PM",
@@ -949,6 +898,7 @@
    ],
    "start": "19:00",
    "worth_the_drive": true,
+   "note": "Stand-up from the Last Comic Standing finalist.",
    "url": "https://www.rubberptarmigan.com/events/chris-porter-alaskaland-theater-fri"
   },
   {
@@ -990,15 +940,32 @@
    "id": "2026-12-18-frambwahaha-comedy-show-at-turnagain-brewing",
    "date": "2026-12-18",
    "time": "7 PM",
-   "title": "Frambwahaha Comedy Show at Turnagain Brewing",
+   "title": "Frambwahaha Comedy Show: Jake Armstrong, Andrea Feniger, Bryan Otten, Ben Peterson & more",
    "category": "Comedy",
    "venue": "Turnagain Brewing, 7920 King St",
    "town": "Anchorage",
    "price": "By donation ($10 suggested)",
    "ages": "Ages not listed (brewery tasting room)",
    "start": "19:00",
-   "note": "Stand-up with Jake Armstrong, Andrea Feniger, Bryan Otten, Ben Peterson and more.",
+   "note": "Stand-up comedy and a raspberry framboise at Turnagain Brewing.",
    "url": "https://www.rubberptarmigan.com/events/frambwahaha-comedy-show-turnagain-brewing-dec-2026"
+  },
+  {
+   "id": "2026-12-18-holiday-film-love-actually-r",
+   "date": "2026-12-18",
+   "time": "Fri Dec 18 7 PM; Sun Dec 27 4 PM",
+   "title": "Holiday Film: Love Actually (R)",
+   "category": "Other",
+   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "extra_dates": [
+    "2026-12-27"
+   ],
+   "start": "19:00",
+   "note": "Rated R holiday rom-com. Under 21 must sit with a parent or guardian in the main theater.",
+   "url": "https://beartooththeatre.filmbot.com/movies/love-actually/"
   },
   {
    "id": "2026-11-25-ken-ludwigs-twas-the-night-before-christmas",
@@ -1030,13 +997,75 @@
    "price": "Price not listed",
    "ages": "Ages not listed",
    "extra_dates": [
+    "2027-01-01",
     "2027-01-08",
-    "2027-01-15"
+    "2027-01-15",
+    "2027-01-22"
    ],
    "start": "19:00",
    "end": "21:00",
    "note": "Weekly Friday trivia, 7–9 PM. Bring your own team (no size limit).",
    "url": "https://captaincook.com/event/nerdvana-trivia-night-whales-tail/2026-12-18/"
+  },
+  {
+   "id": "2026-12-18-scared-scriptless-improv-charity-show",
+   "date": "2026-12-18",
+   "time": "8 PM",
+   "title": "Scared Scriptless Improv Charity Show",
+   "category": "Comedy",
+   "venue": "The Nave, 3502 Spenard Rd",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "20:00",
+   "end": "21:30",
+   "note": "Improv comedy with proceeds benefiting AWAIC. Adult themes likely; under 18 must come with an adult.",
+   "url": "https://www.thenavespenard.com/upcoming-events"
+  },
+  {
+   "id": "2026-12-18-the-lightning-will-at-vans-dive-bar",
+   "date": "2026-12-18",
+   "time": "9 PM",
+   "title": "The Lightning Will at Van's Dive Bar",
+   "category": "Music",
+   "venue": "Van's Dive Bar, 1027 E 5th Ave",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "21:00",
+   "note": "Live band night at the Mountain View dive bar.",
+   "url": "https://www.vansdivebaralaska.com/music-schedule"
+  },
+  {
+   "id": "2026-12-18-live-at-the-sitz-hope-social-club",
+   "date": "2026-12-18",
+   "time": "Fri & Sat: doors 9 PM, show 10 PM",
+   "title": "Live at the Sitz: Hope Social Club",
+   "category": "Music",
+   "venue": "Sitzmark Bar & Grill, 194 Olympic Mountain Loop",
+   "town": "Girdwood",
+   "price": "$20",
+   "ages": "21+",
+   "extra_dates": [
+    "2026-12-19"
+   ],
+   "start": "22:00",
+   "note": "Girdwood's hometown folk-rock band back at the Sitz for two nights. Tickets required.",
+   "url": "https://www.visitgirdwood.com/events/live-at-the-sitz-2-f6rs2-lkjef"
+  },
+  {
+   "id": "2026-12-19-alaska-railroad-aurora-winter-train",
+   "date": "2026-12-19",
+   "time": "Northbound Sat 8:30 AM from Anchorage; southbound Sun from Fairbanks",
+   "title": "Alaska Railroad Aurora Winter Train",
+   "category": "Other",
+   "venue": "Anchorage Depot, 411 W 1st Ave",
+   "town": "Anchorage",
+   "price": "From $104 one way to Talkeetna; $265 to Fairbanks",
+   "ages": "All ages",
+   "start": "08:30",
+   "note": "Weekend winter train to Wasilla, Talkeetna, the Hurricane flag stop area, Denali and Fairbanks. Returns Sunday.",
+   "url": "https://www.alaskarailroad.com/ride-a-train/schedules"
   },
   {
    "id": "2026-12-12-alaskan-crafted-holiday-markets-at-midtown-mall",
@@ -1059,6 +1088,21 @@
    "end": "17:00",
    "note": "Rotating Alaska makers each market: jewelry, decor, art, baked treats and gifts.",
    "url": "https://midtownmall.com/alaskan-crafted-holiday-markets/"
+  },
+  {
+   "id": "2026-12-19-christmas-market-and-family-festival-at-clear-water-church",
+   "date": "2026-12-19",
+   "time": "10 AM",
+   "title": "Christmas Market & Family Festival at Clear Water Church",
+   "category": "Seasonal",
+   "venue": "Clear Water Church, 10821 Totem Rd",
+   "town": "Anchorage",
+   "price": "Free admission",
+   "ages": "All ages",
+   "start": "10:00",
+   "end": "16:00",
+   "note": "Local vendors, bake sale, family games, crafts, Christmas photos, free hot cocoa and popcorn.",
+   "url": "https://www.fairsandfestivals.net/events/details/2026-anchorage-christmas-market-and-family-festival"
   },
   {
    "id": "2026-12-19-craft-time-at-loussac",
@@ -1124,6 +1168,39 @@
    "url": "https://www.thematsualaska.com/event/1st-saturday-vendor-market-2/"
   },
   {
+   "id": "2026-12-19-spot-the-grinch-at-the-alaska-wildlife-conservation-center",
+   "date": "2026-12-19",
+   "time": "10 AM",
+   "title": "Spot the Grinch at the Alaska Wildlife Conservation Center",
+   "category": "Family & Outdoors",
+   "venue": "Alaska Wildlife Conservation Center, Mile 79 Seward Hwy",
+   "town": "Portage",
+   "price": "Included with admission",
+   "ages": "All ages",
+   "start": "10:00",
+   "end": "15:00",
+   "worth_the_drive": true,
+   "note": "Find the Grinch on your drive-through visit to win prizes. No reservation needed.",
+   "url": "https://alaskawildlife.org/event/spot-the-grinch-3/"
+  },
+  {
+   "id": "2026-12-19-besh-cup-1-and-2-ski-races-at-kincaid",
+   "date": "2026-12-19",
+   "time": "Sat 10:30 AM sprint qualifiers; Sun classic races late morning",
+   "title": "Besh Cup 1 & 2 Ski Races at Kincaid",
+   "category": "Sports",
+   "venue": "Kincaid Park Chalet, 9401 W Raspberry Rd",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "extra_dates": [
+    "2026-12-20"
+   ],
+   "start": "10:30",
+   "note": "Season-opening statewide junior and adult Nordic races: Saturday skate sprints, Sunday classic interval start. Cheer from the stadium.",
+   "url": "https://anchoragenordicski.com/races/besh-cup/"
+  },
+  {
    "id": "2026-12-05-family-storytime-at-loussac",
    "date": "2026-12-19",
    "time": "11 AM",
@@ -1155,6 +1232,22 @@
    "start": "13:00",
    "note": "1 PM matinee on Dec 19, Dec 23 and Dec 26. Under 21 must sit with a parent or guardian in the main theater.",
    "url": "https://beartooththeatre.filmbot.com/movies/home-alone/"
+  },
+  {
+   "id": "2026-12-19-skate-with-santa-in-soldotna",
+   "date": "2026-12-19",
+   "time": "1 PM",
+   "title": "Skate with Santa in Soldotna",
+   "category": "Family & Outdoors",
+   "venue": "Soldotna Regional Sports Complex Ice Arena, Arena Ave",
+   "town": "Soldotna",
+   "price": "Free with two nonperishable food items; skate rental $3",
+   "ages": "All ages",
+   "start": "13:00",
+   "end": "15:00",
+   "worth_the_drive": true,
+   "note": "Holiday skate with Santa; bring two cans or boxes of food for free entry.",
+   "url": "https://onthekenai.com/events/skate-with-santa/"
   },
   {
    "id": "2026-12-19-snowflake-and-holiday-card-craft-at-gerrish",
@@ -1245,20 +1338,6 @@
    "url": "https://alaskamusic.live/shows/2026-12-19-posterchild-at-raw-market"
   },
   {
-   "id": "2026-12-19-rubber-ptarmigan-comedy-show-in-seward",
-   "date": "2026-12-19",
-   "time": "6 PM",
-   "title": "Rubber Ptarmigan Comedy Show in Seward",
-   "category": "Comedy",
-   "venue": "Flamingo Lounge, 208 4th Ave",
-   "town": "Seward",
-   "price": "$17.85 with fees",
-   "ages": "Ages not listed",
-   "start": "18:00",
-   "worth_the_drive": true,
-   "url": "https://www.eventbrite.com/e/rubber-ptarmigan-comedy-show-tickets-2005309015246"
-  },
-  {
    "id": "2026-12-19-the-forest-that-never-sleeps-holiday-party-with-kat-moore",
    "date": "2026-12-19",
    "time": "6 PM",
@@ -1273,6 +1352,81 @@
    "worth_the_drive": true,
    "note": "Holiday party; Christmas sweaters encouraged.",
    "url": "https://alaskamusic.live/shows/2026-12-19-the-forest-that-never-sleeps"
+  },
+  {
+   "id": "2026-12-19-big-lake-lions-10th-annual-parade-of-lights",
+   "date": "2026-12-19",
+   "time": "7 PM",
+   "title": "Big Lake Lions 10th Annual Parade of Lights",
+   "category": "Seasonal",
+   "venue": "Big Lake Lions Recreation Center, 2942 S Lions Cir",
+   "town": "Big Lake",
+   "price": "Price not listed",
+   "ages": "All ages",
+   "start": "19:00",
+   "worth_the_drive": true,
+   "note": "Lighted parade ending at the rec center, then family skate night 7:30–9 PM with cookies, cocoa and Santa photos.",
+   "url": "https://biglakelionsclub.com/parade-of-lights/"
+  },
+  {
+   "id": "2026-12-19-denali-destroyers-roller-derby-season-opener",
+   "date": "2026-12-19",
+   "time": "Doors 6 PM, first whistle 7 PM",
+   "title": "Denali Destroyers Roller Derby Season Opener",
+   "category": "Sports",
+   "venue": "Raven Hall, Alaska State Fairgrounds, 2075 S Glenn Hwy",
+   "town": "Palmer",
+   "price": "$10; $5 military, seniors & students; under 5 free (door only)",
+   "ages": "All ages",
+   "start": "19:00",
+   "note": "Mashup bout to open the roller derby season. Tickets at the door.",
+   "url": "https://www.facebook.com/DenaliDestroyers"
+  },
+  {
+   "id": "2026-12-19-holiday-film-die-hard-r",
+   "date": "2026-12-19",
+   "time": "Sat Dec 19 & Sat Dec 26, 7 PM",
+   "title": "Holiday Film: Die Hard (R)",
+   "category": "Other",
+   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "extra_dates": [
+    "2026-12-26"
+   ],
+   "start": "19:00",
+   "note": "Rated R. Under 21 must sit with a parent or guardian in the main theater.",
+   "url": "https://beartooththeatre.filmbot.com/movies/die-hard/"
+  },
+  {
+   "id": "2026-12-19-holiday-in-whoville-in-talkeetna",
+   "date": "2026-12-19",
+   "time": "Doors 6:30 PM, show 7 PM",
+   "title": "Holiday in Whoville in Talkeetna",
+   "category": "Family & Outdoors",
+   "venue": "Sheldon Community Arts Hangar, 13740 E 1st St",
+   "town": "Talkeetna",
+   "price": "$5–$12",
+   "ages": "All ages",
+   "start": "19:00",
+   "worth_the_drive": true,
+   "note": "Family-friendly interactive reading of Grinch holiday stories.",
+   "url": "https://denaliartscouncil.org/holiday-in-whoville/"
+  },
+  {
+   "id": "2026-12-19-rubber-ptarmigan-comedy-show-in-seward",
+   "date": "2026-12-19",
+   "time": "7 PM",
+   "title": "Rubber Ptarmigan Alaskan Comedy Show: Rudy Ascott, Charisty, Mike Comer, Karl Mechtenberg, Ben Peterson & Kass Smiley",
+   "category": "Comedy",
+   "venue": "Flamingo Lounge, 208 4th Ave",
+   "town": "Seward",
+   "price": "$15",
+   "ages": "Ages not listed",
+   "start": "19:00",
+   "worth_the_drive": true,
+   "url": "https://www.rubberptarmigan.com/events/rp-alaskan-comedy-show-the-flamingo-lounge-dec-2026"
   },
   {
    "id": "2026-12-19-the-grinch-stole-greatland-at-hotel-alyeska",
@@ -1304,6 +1458,37 @@
    "url": "https://alaskamusic.live/shows/2026-12-19-the-ugly-christmas-sweater-party"
   },
   {
+   "id": "2026-12-19-anchorage-chamber-music-festival-beethoven-the-immortal-belo",
+   "date": "2026-12-19",
+   "time": "7:30 PM",
+   "title": "Anchorage Chamber Music Festival: Beethoven, The Immortal Beloved (David Fung, Christine Harada Li & Nathaniel Pierce)",
+   "category": "Music",
+   "venue": "UAA Fine Arts Building Recital Hall, 3211 Providence Dr",
+   "town": "Anchorage",
+   "price": "Price not listed (regular and student tickets)",
+   "ages": "Ages not listed",
+   "start": "19:30",
+   "note": "Winter concert with guest pianist David Fung and festival artistic directors; general admission.",
+   "url": "https://events.humanitix.com/acmf-winter-concerts-2026"
+  },
+  {
+   "id": "2026-12-19-mat-su-concert-band-home-for-the-holidays",
+   "date": "2026-12-19",
+   "time": "Sat 7:30 PM; Sun 4 PM",
+   "title": "Mat-Su Concert Band: Home for the Holidays",
+   "category": "Music",
+   "venue": "The Glenn Massay Theater, 8295 E College Dr",
+   "town": "Palmer",
+   "price": "Price not listed (general, student and kids 5 & under tickets)",
+   "ages": "All ages",
+   "extra_dates": [
+    "2026-12-20"
+   ],
+   "start": "19:30",
+   "note": "Well-loved holiday melodies and carols from the community concert band.",
+   "url": "https://matsuconcertband.org/concerts/"
+  },
+  {
    "id": "2026-12-19-dj-cleo-dance-party-at-the-fairview-inn",
    "date": "2026-12-19",
    "time": "9 PM",
@@ -1316,6 +1501,26 @@
    "start": "21:00",
    "worth_the_drive": true,
    "url": "https://alaskamusic.live/shows/2026-12-19-dance-party"
+  },
+  {
+   "id": "2026-12-20-letters-to-santa-at-hotel-alyeska",
+   "date": "2026-12-20",
+   "time": "Daily 9 AM–4 PM through Thu Dec 24",
+   "title": "Letters to Santa at Hotel Alyeska",
+   "category": "Family & Outdoors",
+   "venue": "Hotel Alyeska front desk (2nd floor), 1000 Arlberg Ave",
+   "town": "Girdwood",
+   "price": "Price not listed",
+   "ages": "All ages",
+   "extra_dates": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
+   ],
+   "start": "09:00",
+   "note": "Write a wish list with Santa's helpers and send it to the North Pole.",
+   "url": "https://www.visitgirdwood.com/events/letters-to-santa-hotel-alyeska"
   },
   {
    "id": "2026-12-20-last-minute-christmas-vendor-show",
@@ -1332,6 +1537,20 @@
    ],
    "start": "11:00",
    "url": "https://alaskavendorshows.com/events/last-minute-christmas-2025/"
+  },
+  {
+   "id": "2026-12-20-holiday-film-a-christmas-story-pg",
+   "date": "2026-12-20",
+   "time": "1 PM",
+   "title": "Holiday Film: A Christmas Story (PG)",
+   "category": "Family & Outdoors",
+   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "All ages",
+   "start": "13:00",
+   "note": "Afternoon holiday screening. Under 21 must sit with a parent or guardian in the main theater.",
+   "url": "https://beartooththeatre.filmbot.com/movies/a-christmas-story/"
   },
   {
    "id": "2026-12-20-skate-with-santa-at-alyeska",
@@ -1403,6 +1622,23 @@
    "end": "21:00",
    "note": "Bring your own supplies and hang out in the coffeehouse.",
    "url": "https://www.eventbrite.com/e/byo-craft-night-tickets-2004038882244"
+  },
+  {
+   "id": "2026-12-20-holiday-film-national-lampoons-christmas-vacation-pg-13",
+   "date": "2026-12-20",
+   "time": "Sun Dec 20 7 PM; Tue Dec 22 4 PM",
+   "title": "Holiday Film: National Lampoon's Christmas Vacation (PG-13)",
+   "category": "Other",
+   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "extra_dates": [
+    "2026-12-22"
+   ],
+   "start": "19:00",
+   "note": "Rated PG-13. Under 21 must sit with a parent or guardian in the main theater.",
+   "url": "https://beartooththeatre.filmbot.com/movies/national-lampoons-christmas-vacation/"
   },
   {
    "id": "2026-12-21-alaska-native-heritage-center-holiday-sale",
@@ -1508,6 +1744,34 @@
    "url": "https://www.hilltopskiarea.org/events/winter-solstice-celebration"
   },
   {
+   "id": "2026-12-21-karaoke-with-santa-at-odd-man-rush",
+   "date": "2026-12-21",
+   "time": "6 PM",
+   "title": "Karaoke with Santa at Odd Man Rush",
+   "category": "Nightlife",
+   "venue": "Odd Man Rush Brewing, 10930 Mausel St",
+   "town": "Eagle River",
+   "price": "Free",
+   "ages": "Ages not listed (brewery tasting room)",
+   "start": "18:00",
+   "note": "Holiday karaoke night with Santa: carols, rock, country, anything goes.",
+   "url": "https://www.oddmanrushbrewing.com/events"
+  },
+  {
+   "id": "2026-12-21-hundreds-of-beavers-at-bear-tooth",
+   "date": "2026-12-21",
+   "time": "7 PM",
+   "title": "Hundreds of Beavers at Bear Tooth",
+   "category": "Other",
+   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "19:00",
+   "note": "Slapstick winter epic about a fur trapper versus hundreds of beavers. Not rated.",
+   "url": "https://beartooththeatre.filmbot.com/movies/hundreds-of-beavers/"
+  },
+  {
    "id": "2026-12-22-winter-break-camp-arctic-marine-science-ages-7-9",
    "date": "2026-12-22",
    "time": "9:30 AM",
@@ -1524,6 +1788,21 @@
    "end": "15:30",
    "note": "Two-day STEAM winter break camp for ages 7–9. Drop-off starts 8:30 AM, pickup until 4:30 PM. Registration required.",
    "url": "https://www.anchoragemuseum.org/programs/family-youth-homeschool/camps-workshops/"
+  },
+  {
+   "id": "2026-12-22-color-storytime-at-muldoon-library",
+   "date": "2026-12-22",
+   "time": "10:30 AM",
+   "title": "Color Storytime at Muldoon Library",
+   "category": "Family & Outdoors",
+   "venue": "Muldoon Library, 1251 Muldoon Rd",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "All ages",
+   "start": "10:30",
+   "end": "11:30",
+   "note": "Three stories celebrating color, for preschoolers and families.",
+   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21251"
   },
   {
    "id": "2026-12-22-holiday-film-the-polar-express-g",
@@ -1626,6 +1905,21 @@
    "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21268"
   },
   {
+   "id": "2026-12-23-trail-skate-grand-opening-at-centennial-park",
+   "date": "2026-12-23",
+   "time": "4 PM",
+   "title": "Trail Skate Grand Opening at Centennial Park",
+   "category": "Family & Outdoors",
+   "venue": "Centennial Park Campground, 8400 Starview Dr",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "All ages",
+   "start": "16:00",
+   "end": "20:00",
+   "note": "Skate Anchorage's new lighted quarter-mile forest ice loop, plus sledding, ski loop, music, fire pits and food trucks. Free kids' skates to borrow while supplies last.",
+   "url": "https://www.muni.org/departments/parks_and_recreation/trail_skate.php"
+  },
+  {
    "id": "2026-12-23-elf-tales-storybook-sessions-at-hotel-alyeska",
    "date": "2026-12-23",
    "time": "5 PM",
@@ -1637,6 +1931,21 @@
    "ages": "All ages",
    "start": "17:00",
    "url": "https://www.visitgirdwood.com/events/elf-tales-storybook-sessions-hotel-alyeska"
+  },
+  {
+   "id": "2026-12-23-907-alehouse-wednesday-unplugged-jared-woods",
+   "date": "2026-12-23",
+   "time": "6 PM",
+   "title": "907 Alehouse Wednesday Unplugged: Jared Woods",
+   "category": "Music",
+   "venue": "907 Alehouse & Grill, 8001 Old Seward Hwy",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "18:00",
+   "end": "21:00",
+   "note": "Acoustic set, 6–9 PM.",
+   "url": "https://www.907ale.com/"
   },
   {
    "id": "2026-12-23-santa-fire-truck-parade-in-girdwood",
@@ -1904,6 +2213,20 @@
    "start": "12:30",
    "note": "The Lion, the Witch and the Wardrobe screening. Under 21 must sit with a parent or guardian in the main theater.",
    "url": "https://beartooththeatre.filmbot.com/movies/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe/"
+  },
+  {
+   "id": "2026-12-27-citations-needed-three-unwise-men",
+   "date": "2026-12-27",
+   "time": "6:30 PM",
+   "title": "[Citations Needed]: Three Unwise Men",
+   "category": "Comedy",
+   "venue": "The Broken Blender, 535 W 3rd Ave (downstairs at 49th State)",
+   "town": "Anchorage",
+   "price": "By donation ($15 suggested)",
+   "ages": "21+",
+   "start": "18:30",
+   "note": "Slideshow comedy: presenters argue preposterous takes on the month's theme, part stand-up, part improv, part show and tell.",
+   "url": "https://www.rubberptarmigan.com/events"
   },
   {
    "id": "2026-12-28-early-literacy-games-at-loussac",
@@ -2310,6 +2633,36 @@
    "url": "https://anchorage.librarycalendar.com/event/dish-cookbook-club-20957"
   },
   {
+   "id": "2027-01-06-slow-craft-session-dorset-buttons",
+   "date": "2027-01-06",
+   "time": "6 PM",
+   "title": "Slow Craft Session: Dorset Buttons",
+   "category": "Make & Taste",
+   "venue": "Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "$10 materials fee (registration required)",
+   "ages": "Ages not listed",
+   "start": "18:00",
+   "end": "20:00",
+   "note": "Learn historic garment closures and make Dorset and Yorkshire buttons. Materials provided.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=85jn8eu04cr729avasqfoq9i6o"
+  },
+  {
+   "id": "2027-01-06-fairbanks-funny-festival-the-sklar-brothers-at-north-pole-al",
+   "date": "2027-01-06",
+   "time": "8 PM",
+   "title": "Fairbanks Funny Festival: The Sklar Brothers at North Pole Alehouse",
+   "category": "Comedy",
+   "venue": "North Pole Alehouse",
+   "town": "North Pole",
+   "price": "$39",
+   "ages": "21+",
+   "start": "20:00",
+   "worth_the_drive": true,
+   "note": "Twin comics Randy and Jason Sklar (Curb Your Enthusiasm, Better Call Saul, Cheap Seats).",
+   "url": "https://www.rubberptarmigan.com/events"
+  },
+  {
    "id": "2027-01-07-blink-storytime-in-the-dome",
    "date": "2027-01-07",
    "time": "10:30 AM",
@@ -2351,6 +2704,21 @@
    "start": "19:00",
    "note": "First-Thursday stand-up open mic presented by Rubber Ptarmigan.",
    "url": "https://captaincook.com/event/comedy-night-open-mic-presented-by-rubber-ptarmigan/2027-01-07/"
+  },
+  {
+   "id": "2027-01-07-fairbanks-funny-festival-the-sklar-brothers-at-the-spur",
+   "date": "2027-01-07",
+   "time": "8 PM",
+   "title": "Fairbanks Funny Festival: The Sklar Brothers at The Spur",
+   "category": "Comedy",
+   "venue": "The Spur",
+   "town": "Fairbanks",
+   "price": "$39",
+   "ages": "21+",
+   "start": "20:00",
+   "worth_the_drive": true,
+   "note": "Twin comics Randy and Jason Sklar on night two of their Interior run.",
+   "url": "https://www.rubberptarmigan.com/events"
   },
   {
    "id": "2027-01-08-planetarium-dimensions-once-upon-our-reality",
@@ -2400,6 +2768,41 @@
    "end": "21:00",
    "note": "Acoustic open mic in the coffeehouse. Same setup Fri Jan 22.",
    "url": "https://www.eventbrite.com/e/open-mic-night-tickets-2004045649485"
+  },
+  {
+   "id": "2027-01-08-fairbanks-funny-festival-the-sklar-brothers-at-alaskaland-th",
+   "date": "2027-01-08",
+   "time": "Fri & Sat 7 PM",
+   "title": "Fairbanks Funny Festival: The Sklar Brothers at Alaskaland Theater",
+   "category": "Comedy",
+   "venue": "Alaskaland Theater, Alaska Centennial Center for the Arts, Pioneer Park",
+   "town": "Fairbanks",
+   "price": "$39",
+   "ages": "Ages not listed",
+   "extra_dates": [
+    "2027-01-09"
+   ],
+   "start": "19:00",
+   "worth_the_drive": true,
+   "note": "Randy and Jason Sklar headline, with local Fairbanks Funny Festival comics opening.",
+   "url": "https://www.rubberptarmigan.com/events"
+  },
+  {
+   "id": "2027-01-08-chris-funk-redefining-wonder",
+   "date": "2027-01-08",
+   "time": "Fri Jan 8 7:30 PM; Sat Jan 9 2 PM",
+   "title": "Chris Funk: Redefining Wonder",
+   "category": "Theater",
+   "venue": "Discovery Theatre, Alaska Center for the Performing Arts, 621 W 6th Ave",
+   "town": "Anchorage",
+   "price": "From $53",
+   "ages": "6+",
+   "extra_dates": [
+    "2027-01-09"
+   ],
+   "start": "19:30",
+   "note": "Interactive magic show with live music from the America's Got Talent and Fool Us star.",
+   "url": "https://www.anchorageconcerts.org/show/chris-funk/"
   },
   {
    "id": "2026-12-12-lego-time-at-loussac",
@@ -2485,6 +2888,20 @@
    "url": "https://tickets.anchoragewolverines.com/"
   },
   {
+   "id": "2027-01-09-roland-roberts-band-album-release-with-hope-social-club",
+   "date": "2027-01-09",
+   "time": "7 PM",
+   "title": "Roland Roberts Band Album Release with Hope Social Club",
+   "category": "Music",
+   "venue": "Odd Man Rush Brewing, 10930 Mausel St",
+   "town": "Eagle River",
+   "price": "Price not listed (tickets)",
+   "ages": "Ages not listed (brewery tasting room)",
+   "start": "19:00",
+   "note": "Album release show for the Roland Roberts Band with friends Hope Social Club.",
+   "url": "https://www.oddmanrushbrewing.com/events"
+  },
+  {
    "id": "2027-01-09-anchorage-symphony-silent-film-night",
    "date": "2027-01-09",
    "time": "7:30 PM",
@@ -2497,6 +2914,21 @@
    "start": "19:30",
    "note": "Rick Benjamin leads the orchestra live under Chaplin, Keaton and Lloyd comedies.",
    "url": "https://centertix.com/events/anchorage-symphony-silent-film-night"
+  },
+  {
+   "id": "2027-01-10-sensory-friendly-and-access-morning-at-the-anchorage-museum",
+   "date": "2027-01-10",
+   "time": "11 AM",
+   "title": "Sensory-Friendly & Access Morning at the Anchorage Museum",
+   "category": "Family & Outdoors",
+   "venue": "Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "$5 per family or group (registration recommended)",
+   "ages": "All ages",
+   "start": "11:00",
+   "end": "12:00",
+   "note": "Quiet, self-directed drop-in hour in the atrium, first-floor galleries and Discovery Center. Under 18 with an adult.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=9sj6ev6oc89kpsp6307ot44bnc"
   },
   {
    "id": "2027-01-11-early-literacy-games-at-loussac",
@@ -2542,6 +2974,49 @@
    "end": "20:00",
    "note": "Make a zine with Rasmuson Individual Artist Award winner MK.",
    "url": "https://anchorage.librarycalendar.com/event/zine-workshop-21412"
+  },
+  {
+   "id": "2027-01-13-curator-tour-grandeur-and-grit-the-alaska-highway",
+   "date": "2027-01-13",
+   "time": "11 AM",
+   "title": "Curator Tour: Grandeur and Grit, The Alaska Highway",
+   "category": "Arts & Talks",
+   "venue": "Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "11:00",
+   "end": "12:00",
+   "note": "Curators walk through the new Alaska Highway exhibition.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=olafv0m70vtbv1fqri6oej6leo"
+  },
+  {
+   "id": "2027-01-13-camp-blank-tales-from-cascadia-hilltop-alpine-race-team-bene",
+   "date": "2027-01-13",
+   "time": "6 PM",
+   "title": "Camp Blank + Tales From Cascadia (Hilltop Alpine Race Team benefit)",
+   "category": "Other",
+   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "18:00",
+   "note": "Big-mountain ski film double bill presented by the Hilltop Alpine Race Team.",
+   "url": "https://beartooththeatre.filmbot.com/movies/camp-blank-tales-from-cascadia-presented-by-the-hilltop-alpine-race-team/"
+  },
+  {
+   "id": "2027-01-13-repair-and-reuse-repairing-base-layers",
+   "date": "2027-01-13",
+   "time": "Doors 6 PM; demo 6:30 PM",
+   "title": "Repair and Reuse: Repairing Base Layers",
+   "category": "Make & Taste",
+   "venue": "Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "Free (registration required)",
+   "ages": "Ages not listed",
+   "start": "18:30",
+   "note": "Bring holey knit base layers and learn to mend them.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=au8mmn2tm0hptdpar14lhhcru0"
   },
   {
    "id": "2027-01-14-shaka-senghor-keys-to-life",
@@ -2621,6 +3096,34 @@
    "url": "https://centertix.com/events/ibison-guitar-duo"
   },
   {
+   "id": "2027-01-17-matilda-1996-community-screening",
+   "date": "2027-01-17",
+   "time": "1 PM",
+   "title": "Matilda (1996) Community Screening",
+   "category": "Family & Outdoors",
+   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
+   "town": "Anchorage",
+   "price": "$12 GA",
+   "ages": "All ages",
+   "start": "13:00",
+   "note": "Family matinee; part of the proceeds benefit Best Beginnings.",
+   "url": "https://beartooththeatre.filmbot.com/movies/matilda-1996-presented-by-best-beginnings/"
+  },
+  {
+   "id": "2027-01-17-airplane-community-screening",
+   "date": "2027-01-17",
+   "time": "4 PM",
+   "title": "Airplane! Community Screening",
+   "category": "Other",
+   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "16:00",
+   "note": "The 1980 comedy classic, presented by North Paw K9 Search and Recovery.",
+   "url": "https://beartooththeatre.filmbot.com/movies/airplane-presented-by-north-paw-k9-search-and-recovery/"
+  },
+  {
    "id": "2027-01-19-winter-reading-challenge-book-club-at-loussac",
    "date": "2027-01-19",
    "time": "5 PM",
@@ -2677,6 +3180,21 @@
    "url": "https://goseawolves.com/sports/mens-basketball/schedule"
   },
   {
+   "id": "2027-01-21-faux-flora-a-workshop-in-collage",
+   "date": "2027-01-21",
+   "time": "5:30 PM",
+   "title": "Faux Flora: A Workshop in Collage",
+   "category": "Make & Taste",
+   "venue": "Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "$15 (registration required)",
+   "ages": "Ages not listed",
+   "start": "17:30",
+   "end": "19:00",
+   "note": "Collage imaginary flowering plants. Materials provided.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=nt8ac65hh200f6cqgk6qdoedko"
+  },
+  {
    "id": "2027-01-21-battle-of-the-slides-january",
    "date": "2027-01-21",
    "time": "6:30 PM",
@@ -2689,6 +3207,21 @@
    "start": "18:30",
    "note": "A competitive evening of learning and laughs.",
    "url": "https://www.eventbrite.com/e/battle-of-the-slides-tickets-2004933832063"
+  },
+  {
+   "id": "2027-01-21-billy-wayne-davis-at-the-porcupine-theater",
+   "date": "2027-01-21",
+   "time": "7 PM",
+   "title": "Billy Wayne Davis at the Porcupine Theater",
+   "category": "Comedy",
+   "venue": "Porcupine Theater, 106 W Pioneer Ave",
+   "town": "Homer",
+   "price": "$30",
+   "ages": "Ages not listed",
+   "start": "19:00",
+   "worth_the_drive": true,
+   "note": "Stand-up from the Conan and Last Comic Standing comic, presented by Jackalope Presents.",
+   "url": "https://porcupinetheater.com/special_events/billy-wayne-davis-live-comedy-2/"
   },
   {
    "id": "2027-01-22-planetarium-resolution-a-cinephonic-rhapsody-for-the-soul",
@@ -2707,6 +3240,23 @@
    "end": "18:30",
    "note": "Full-dome music and light show. Recommended for ages 16 and up.",
    "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=94nshgru70vufr8pu9075m1mmo_20270123T013000Z"
+  },
+  {
+   "id": "2027-01-22-uaa-gymnastics-vs-cornell",
+   "date": "2027-01-22",
+   "time": "Fri Jan 22 6 PM; Sun Jan 24 3 PM",
+   "title": "UAA Gymnastics vs. Cornell",
+   "category": "Sports",
+   "venue": "Alaska Airlines Center (aux gym), 3550 Providence Dr",
+   "town": "Anchorage",
+   "price": "See ticket page",
+   "ages": "All ages",
+   "extra_dates": [
+    "2027-01-24"
+   ],
+   "start": "18:00",
+   "note": "Seawolves gymnastics home meets.",
+   "url": "https://goseawolves.com/calendar"
   },
   {
    "id": "2027-01-22-vitamin-come-d-y-billy-wayne-davis",
@@ -2737,6 +3287,122 @@
    ],
    "start": "19:30",
    "url": "https://centertix.com/events/international-guitar-night"
+  },
+  {
+   "id": "2027-01-23-uaa-basketball-doubleheader-vs-montana-state-billings",
+   "date": "2027-01-23",
+   "time": "Women 5:15 PM; men 7:30 PM",
+   "title": "UAA Basketball Doubleheader vs. Montana State Billings",
+   "category": "Sports",
+   "venue": "Alaska Airlines Center, 3550 Providence Dr",
+   "town": "Anchorage",
+   "price": "See ticket page",
+   "ages": "All ages",
+   "start": "17:15",
+   "note": "Baby Races night at the Seawolves doubleheader.",
+   "url": "https://goseawolves.com/calendar"
+  },
+  {
+   "id": "2027-01-23-anchorage-symphony-shakespeare-sound-and-fury",
+   "date": "2027-01-23",
+   "time": "7:30 PM",
+   "title": "Anchorage Symphony: Shakespeare, Sound and Fury",
+   "category": "Music",
+   "venue": "Atwood Concert Hall, Alaska Center for the Performing Arts, 621 W 6th Ave",
+   "town": "Anchorage",
+   "price": "From $30",
+   "ages": "6+",
+   "start": "19:30",
+   "note": "Mendelssohn's Midsummer Night's Dream overture, Walton's Henry V, Anna Clyne's Sound and Fury and Prokofiev's Romeo and Juliet.",
+   "url": "https://centertix.com/events/anchorage-symphony-shakespeare-sound-and-fury"
+  },
+  {
+   "id": "2027-01-24-shared-waters-marine-science-culture-and-community-day",
+   "date": "2027-01-24",
+   "time": "12 PM",
+   "title": "Shared Waters: Marine Science, Culture and Community Day",
+   "category": "Family & Outdoors",
+   "venue": "Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "All ages",
+   "start": "12:00",
+   "end": "18:00",
+   "note": "Free community day with the CORaL Network tied to the Arctic Marine Science exhibition.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=6fk95djhpn9sad657jv6u9a7ro"
+  },
+  {
+   "id": "2027-01-24-cloudy-with-a-chance-of-meatballs-2-community-screening",
+   "date": "2027-01-24",
+   "time": "1 PM",
+   "title": "Cloudy with a Chance of Meatballs 2 Community Screening",
+   "category": "Family & Outdoors",
+   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "All ages",
+   "start": "13:00",
+   "note": "Family matinee presented by Rogers Park.",
+   "url": "https://beartooththeatre.filmbot.com/movies/cloudy-with-a-chance-of-meatballs-2-presented-by-rogers-park/"
+  },
+  {
+   "id": "2027-01-24-international-guitar-night-in-talkeetna",
+   "date": "2027-01-24",
+   "time": "7 PM",
+   "title": "International Guitar Night in Talkeetna",
+   "category": "Music",
+   "venue": "Sheldon Community Arts Hangar, 13740 E 1st St",
+   "town": "Talkeetna",
+   "price": "$30",
+   "ages": "Ages not listed",
+   "start": "19:00",
+   "worth_the_drive": true,
+   "note": "The touring guitar showcase plays the Hangar the night after its Anchorage run.",
+   "url": "https://denaliartscouncil.org/events/"
+  },
+  {
+   "id": "2027-01-27-panel-discussion-the-future-of-winter",
+   "date": "2027-01-27",
+   "time": "6:30 PM",
+   "title": "Panel Discussion: The Future of Winter",
+   "category": "Arts & Talks",
+   "venue": "Anchorage Museum, 625 C St (7th Ave entrance)",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "18:30",
+   "end": "20:30",
+   "note": "Writers talk about our changing relationship with the coldest season; book sales and reception follow.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=1l07j67q080341goipohrvn3qs"
+  },
+  {
+   "id": "2027-01-28-craft-in-america-a-crafty-screening",
+   "date": "2027-01-28",
+   "time": "5 PM",
+   "title": "Craft in America: A Crafty Screening",
+   "category": "Arts & Talks",
+   "venue": "Anchorage Museum, 625 C St (7th St entrance)",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "17:00",
+   "end": "19:00",
+   "note": "Slow Craft Week screening with Alaska Public Media. Bring your knitting or start something new.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=7b31nrhuf3j3ms9j3i5ari5nc8"
+  },
+  {
+   "id": "2027-01-28-comedy-up-north-sandy-danto",
+   "date": "2027-01-28",
+   "time": "7 PM",
+   "title": "Comedy Up North: Sandy Danto",
+   "category": "Comedy",
+   "venue": "Main Event, 1041 E 76th Ave #1A",
+   "town": "Anchorage",
+   "price": "$45",
+   "ages": "18+",
+   "start": "19:00",
+   "note": "Stand-up from Sandy Danto, hosted by Bradley Butcher, in the mental-health-awareness comedy series.",
+   "url": "https://www.rubberptarmigan.com/events"
   },
   {
    "id": "2027-02-06-yogassage-enough-the-freedom-to-do-less",
@@ -2789,5 +3455,5 @@
   }
  ],
  "through": "2027-03-06",
- "last_verified": "2026-12-14"
+ "last_verified": "2026-12-16"
 }
