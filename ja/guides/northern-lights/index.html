@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アンカレッジでオーロラは見える？時期・スポット・ツアー｜Today in AK</title>
+<meta name="description" content="アンカレッジでオーロラが見える時期、グレンアルプスやポイント・ウォロンゾフなどのスポット、UAFとNOAAの予報の見方、曇りの夜の代替プラン、ツアーの案内。時間はアラスカ時間です。">
+<meta name='impact-site-verification' value='296fdaff-3c85-4fa4-a2dd-ec15bf39f020'>
+<meta name="google-site-verification" content="R-UyxeZQOgapG3BMBy2vlycc2zH-wJ_AVFE5U5Wilqs">
+<meta name="google-site-verification" content="XUgCnjfqnmBOgDKfXt2SQeZYLD7qbN6veQSigK6uvdg">
+<meta name="theme-color" content="#0D1626" id="theme-color">
+<script>
+(function(){
+  var KEY="tia-theme";
+  var THEMES={aurora:"#0D1626",dark:"#0D1626",light:"#F3F6FB",bw:"#FFFFFF",fireweed:"#1A0B14",blush:"#FBF3F6",glacier:"#071820",sunset:"#1A0E0C"};
+  var NAMES={aurora:"Aurora",light:"Light",bw:"Black & White",fireweed:"Fireweed",blush:"Blush",glacier:"Glacier",sunset:"Sunset"};
+  function known(t){ if(!t) return null; if(t==="dark") return "aurora"; if(t==="pink") return "fireweed"; return THEMES[t] ? t : null; }
+  function preferred(){
+    try{ var s=known(localStorage.getItem(KEY)); if(s) return s; }catch(e){}
+    return (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) ? "bw" : "aurora";
+  }
+  function apply(theme){
+    theme=known(theme)||"aurora";
+    document.documentElement.setAttribute("data-theme", theme);
+    var meta=document.getElementById("theme-color");
+    if(meta) meta.setAttribute("content", THEMES[theme]);
+    var btn=document.getElementById("theme-menu");
+    if(btn) btn.setAttribute("aria-label", "Color theme, "+(NAMES[theme]||theme)+" selected. Open to change.");
+    var list=document.getElementById("theme-options");
+    if(list){
+      var opts=list.querySelectorAll("[data-theme-value]");
+      for(var i=0;i<opts.length;i++){
+        var on=opts[i].getAttribute("data-theme-value")===theme;
+        opts[i].setAttribute("aria-selected", on?"true":"false");
+        opts[i].tabIndex=on?0:-1;
+      }
+    }
+  }
+  function save(theme){ try{ localStorage.setItem(KEY, theme); }catch(e){} apply(theme); }
+  apply(preferred());
+  function closeMenu(){
+    var list=document.getElementById("theme-options"), btn=document.getElementById("theme-menu");
+    if(!list||!btn) return;
+    list.hidden=true;
+    btn.setAttribute("aria-expanded","false");
+  }
+  function openMenu(){
+    var list=document.getElementById("theme-options"), btn=document.getElementById("theme-menu");
+    if(!list||!btn) return;
+    list.hidden=false;
+    btn.setAttribute("aria-expanded","true");
+    var sel=list.querySelector('[aria-selected="true"]')||list.querySelector("[data-theme-value]");
+    if(sel) sel.focus();
+  }
+  function wire(){
+    apply(preferred());
+    var root=document.getElementById("theme-picker"), btn=document.getElementById("theme-menu"), list=document.getElementById("theme-options");
+    if(!root||!btn||!list) return;
+    btn.addEventListener("click", function(ev){ ev.stopPropagation(); if(list.hidden) openMenu(); else closeMenu(); });
+    list.addEventListener("click", function(ev){
+      var t=ev.target.closest("[data-theme-value]");
+      if(!t) return;
+      ev.preventDefault();
+      save(t.getAttribute("data-theme-value"));
+      closeMenu();
+      btn.focus();
+    });
+    document.addEventListener("click", function(ev){ if(!root.contains(ev.target)) closeMenu(); });
+    document.addEventListener("keydown", function(ev){
+      if(list.hidden) return;
+      var opts=[].slice.call(list.querySelectorAll("[data-theme-value]"));
+      var i=opts.indexOf(document.activeElement);
+      if(ev.key==="Escape"){ ev.preventDefault(); closeMenu(); btn.focus(); return; }
+      if(ev.key==="ArrowRight"||ev.key==="ArrowDown"){ ev.preventDefault(); opts[(i+1+opts.length)%opts.length].focus(); }
+      if(ev.key==="ArrowLeft"||ev.key==="ArrowUp"){ ev.preventDefault(); opts[(i-1+opts.length)%opts.length].focus(); }
+      if(ev.key==="Home"){ ev.preventDefault(); opts[0].focus(); }
+      if(ev.key==="End"){ ev.preventDefault(); opts[opts.length-1].focus(); }
+    });
+  }
+  document.addEventListener("DOMContentLoaded", wire);
+})();
+</script>
+
+<link rel="canonical" href="https://todayinak.com/ja/guides/northern-lights/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Today in AK">
+<meta property="og:title" content="アンカレッジでオーロラは見える？時期・スポット・ツアー｜Today in AK">
+<meta property="og:description" content="アンカレッジでオーロラが見える時期、グレンアルプスやポイント・ウォロンゾフなどのスポット、UAFとNOAAの予報の見方、曇りの夜の代替プラン、ツアーの案内。時間はアラスカ時間です。">
+<meta property="og:url" content="https://todayinak.com/ja/guides/northern-lights/">
+<meta property="og:image" content="https://todayinak.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="アンカレッジ周辺でオーロラを見るには">
+<meta property="og:locale" content="ja_JP">
+<link rel="alternate" hreflang="en" href="https://todayinak.com/guides/northern-lights/">
+<link rel="alternate" hreflang="ja" href="https://todayinak.com/ja/guides/northern-lights/">
+<link rel="alternate" hreflang="x-default" href="https://todayinak.com/guides/northern-lights/">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="アンカレッジでオーロラは見える？時期・スポット・ツアー｜Today in AK">
+<meta name="twitter:description" content="アンカレッジでオーロラが見える時期、グレンアルプスやポイント・ウォロンゾフなどのスポット、UAFとNOAAの予報の見方、曇りの夜の代替プラン、ツアーの案内。時間はアラスカ時間です。">
+<meta name="twitter:image" content="https://todayinak.com/assets/og-image.png">
+<!-- Generated by tools/guides_pages.py. Do not hand-edit; edit that file and re-run tools/render.py. -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","inLanguage":"ja","name":"アンカレッジ周辺でオーロラを見るには","description":"アンカレッジ周辺でオーロラを見るためのガイド。スポットと車での所要時間、UAFとNOAAの予報の見方、見える時期と時間帯、曇りの夜の代替プラン。","url":"https://todayinak.com/ja/guides/northern-lights/","dateModified":"2026-12-18","isPartOf":{"@type":"WebSite","name":"Today in AK","url":"https://todayinak.com/"},"about":"アンカレッジ周辺のオーロラ"},{"@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"アンカレッジでオーロラは見えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。街の明るい中心部ではなく、郊外や少し北へ行った暗い場所からなら見られることがあります。フェアバンクスより南に位置するため、同じ夜でも活動がもう少し強い方が見やすいです。出現は保証できません。複数の夜を確保し、出かける前に公式予報と雲の様子を確認してください。"}},{"@type":"Question","name":"ダウンタウンのホテルから見えますか？","acceptedAnswer":{"@type":"Answer","text":"はっきり見えることはほとんどありません。街灯や街全体の明かりで、弱いオーロラは見えなくなってしまいます。少なくとも、ポイント・ウォロンゾフやグレンアルプスなど、北が開けた暗い場所まで短く移動してください。"}},{"@type":"Question","name":"オーロラが見える時期はいつですか？","acceptedAnswer":{"@type":"Answer","text":"アンカレッジでは、空が十分に暗くなるのはおおよそ8月中旬から4月中旬です。いちばん安定しているのは9月から3月です。9月の秋分や3月の春分のころは地磁気の活動が活発になりやすく、12月と1月は夜が長い分、観察できる時間が増えます。"}},{"@type":"Question","name":"何時ごろが見やすいですか？","acceptedAnswer":{"@type":"Answer","text":"暗くなってからいつ現れてもおかしくありませんが、よく見られるのはアラスカ時間の午後10時から午前3時ごろで、真夜中前後にまとまることが多いです。明るい月は弱いオーロラを見えにくくします。"}},{"@type":"Question","name":"アンカレッジ周辺のオーロラスポットはどこですか？","acceptedAnswer":{"@type":"Answer","text":"いちばん近いのはポイント・ウォロンゾフ（ダウンタウンから約15分、約10キロ）です。グレンアルプスは市内を見下ろす高台で、約25〜30分です。より暗い空と、低い位置のオーロラまで見渡せる北の地平線を探すなら、エクルトナ・テイルレースとクニック川流域（約45分）やイーグルリバー・ネイチャーセンター（約40分）が候補です。ハッチャーパスはさらに暗いですが、冬の道路状況に注意が必要です。"}},{"@type":"Question","name":"曇っていたらどうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"アンカレッジでは、太陽活動が弱いことより、雲で見られなくなる夜の方が多いです。街が曇っていても、マタヌスカ・スシトナやクニック川方面が晴れていることはあります。その逆もあります。一帯が厚い雲に覆われているなら、無理に丘で待たず、屋内や街の予定に切り替えて、空が開ける夜に備えてください。"}},{"@type":"Question","name":"オーロラツアーは必要ですか？","acceptedAnswer":{"@type":"Answer","text":"冬の運転に慣れていて、車と防寒具があるなら、自分で行くこともできます。夜間の凍結路を運転したくない、車がない、雲の切れ間を追って移動してほしい、という場合はツアーが向いています。ツアーでも出現は保証されません。日本語対応の有無は、予約前に各社へご確認ください。"}}]}]}</script>
+<link rel="preload" href="/assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=ad816185">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3737202766158746" crossorigin="anonymous"></script>
+<script>
+(function (s, t, a, y, twenty, two) {
+s.Stay22 = s.Stay22 || {};
+s.Stay22.params = { lmaID: '6b25950e3af9d259557f386f' };
+twenty = t.createElement(a);
+two = t.getElementsByTagName(a)[0];
+twenty.async = 1;
+twenty.src = y;
+two.parentNode.insertBefore(twenty, two);
+})(window, document, 'script', 'https://lma.stay22.com/letmeallez.js');
+</script>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brandrow"><span class="mark"><i></i>TODAY IN AK</span><div class="brandactions"><div class="theme-picker" id="theme-picker"><button type="button" class="theme-toggle" id="theme-menu" aria-label="Color theme, Aurora selected. Open to change." aria-haspopup="listbox" aria-expanded="false" aria-controls="theme-options"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 2.2 17.7c.7-.2 1-1 .6-1.6-.3-.5-.5-1.1-.5-1.7a2.4 2.4 0 0 1 2.4-2.4h1.2A4.1 4.1 0 0 0 21 11.1 9 9 0 0 0 12 3z"/><circle class="dot" cx="8" cy="10" r="1.15"/><circle class="dot" cx="12" cy="7.4" r="1.15"/><circle class="dot" cx="16.2" cy="9.2" r="1.15"/><circle class="dot" cx="9.6" cy="14.2" r="1.15"/></svg></button><div class="theme-menu" id="theme-options" role="listbox" aria-label="Color theme" hidden><p class="theme-menu-label" id="theme-menu-label">Color theme</p><button type="button" role="option" class="theme-swatch" data-theme-value="aurora" aria-label="Aurora" aria-selected="true"><i style="--swatch:#5EF2B5;--swatch-bg:#0D1626"></i><span>Aurora</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="light" aria-label="Light" aria-selected="false" tabindex="-1"><i style="--swatch:#0B6B4C;--swatch-bg:#F3F6FB"></i><span>Light</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="bw" aria-label="Black &amp; White" aria-selected="false" tabindex="-1"><i style="--swatch:#111111;--swatch-bg:#FFFFFF"></i><span>Black &amp; White</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="fireweed" aria-label="Fireweed" aria-selected="false" tabindex="-1"><i style="--swatch:#FF6BA8;--swatch-bg:#1A0B14"></i><span>Fireweed</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="blush" aria-label="Blush" aria-selected="false" tabindex="-1"><i style="--swatch:#A81B58;--swatch-bg:#FBF3F6"></i><span>Blush</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="glacier" aria-label="Glacier" aria-selected="false" tabindex="-1"><i style="--swatch:#7EE0F2;--swatch-bg:#071820"></i><span>Glacier</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="sunset" aria-label="Sunset" aria-selected="false" tabindex="-1"><i style="--swatch:#FF8A5B;--swatch-bg:#1A0E0C"></i><span>Sunset</span></button></div></div><a class="handle" href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">@todayinak</a></div></div>
+    <p class="kicker">オーロラガイド</p>
+    <h1>アンカレッジ周辺でオーロラを見るには</h1>
+    
+    <p class="range">スポット、予報、曇りの夜の計画</p>
+    <nav class="chips" aria-label="サイト内のページ"><a href="/">今週の予定（英語）</a><a href="/this-weekend/">今週末（英語）</a><a href="/holiday-events/">ホリデーイベント（英語）</a><a href="/december/">12月（英語）</a><a href="/ja/guides/">ガイド</a><a href="/submit/">イベントを投稿（英語）</a></nav>
+    <p class="updated">更新：2026年12月18日（金）· アラスカ時間</p>
+  </div>
+</header>
+
+<main>
+<section class="sec wrap guide">
+<nav class="chips catnav" aria-label="このページ内"><a href="#forecast">予報</a><a href="#when">時期</a><a href="#spots">スポット</a><a href="#dark">暗い空</a><a href="#cloudy">曇りの夜</a><a href="#wear">服装</a><a href="#photos">写真</a><a href="#tours">ツアー</a><a href="#faq">質問</a></nav>
+  <p class="langswitch" lang="en"><a href="/guides/northern-lights/" hreflang="en">English</a> · <span aria-current="page" lang="ja">日本語</span></p>
+  <p class="crumbs"><a href="/ja/guides/">ガイド</a> · オーロラ</p>
+  <p class="lede">はい。アンカレッジ周辺でもオーロラは見られます。ただし、明かりの多いダウンタウンの通りから、はっきり見えることはほとんどありません。街の明かりを離れ、北を向き、暗く澄んだ空を確保してください。出現は保証できません。できれば複数の夜を確保し、出かける前に必ず最新の予報を確認しましょう。</p>
+  <p>このガイドは、すでにアンカレッジやサウスセントラルにいる人向けです。フェアバンクスへ行く計画ではありません。フェアバンクスはオーロラ帯（オーバル）に近く、見える可能性は高いことが多いです。こちらでも、活動が強く、空が澄んでいる夜には、北が開けた暗い駐車場から十分に狙えます。見えなかった夜の予定は、<a href="/this-weekend/">今週末のイベント一覧</a>（英語）、<a href="/holiday-events/">クリスマスとホリデーイベント</a>（英語）、<a href="/december/">12月にできること</a>（英語）も参考にしてください。</p>
+
+  <h2 id="forecast">予報の見方</h2>
+  <p>公式の予報は主に2つで、役割が違います。</p>
+  <ul>
+    <li><a href="https://www.gi.alaska.edu/monitors/aurora-forecast" rel="noopener" target="_blank">アラスカ大学フェアバンクス校（UAF）地球物理学研究所のオーロラ予報</a>（英語） — 数日先までの活動の目安と、オーロラ帯がアラスカのどこにあるかを見るための地図です。</li>
+    <li><a href="https://www.swpc.noaa.gov/products/aurora-30-minute-forecast" rel="noopener" target="_blank">NOAAの30分オーロラ予報</a>（英語） — より短い時間のオーバル地図で、出発前の数時間に向いています。</li>
+  </ul>
+  <p>サウスセントラルでは、オーロラ予報が良くても、それだけでは足りません。雲に覆われる夜の方が、太陽活動が静かな夜と同じくらい、見損ねの原因になります。<a href="https://www.weather.gov/afc/" rel="noopener" target="_blank">アメリカ国立気象局（NWS）アンカレッジ</a>（英語）で雲量を確認し、出発直前にもう一度見てください。オーバルも雲も、短時間で変わります。</p>
+  <p>Kpや活動度の数字を見たら、「数字が大きいほど、オーバルが南へ下がりやすい」と考えてください。これはフェアバンクスより、アンカレッジの方が影響を受けます。活動が控えめでも、空が暗く澄んでいれば見えることがあります。逆に、活動が強くても厚い雲の下では見えません。</p>
+
+  <h2 id="when">見える時期と時間帯</h2>
+  <p>アンカレッジで空が十分に暗くなるのは、おおよそ8月中旬から4月中旬です。いちばん安定しているのは、夜が長い9月から3月です。9月の秋分や3月の春分のころは、地磁気の活動が活発になりやすいです。12月と1月は、寒さ対策は必要でも、暗い時間がいちばん長くなります。</p>
+  <p>暗くなってからいつ現れてもおかしくありませんが、よく見られるのはアラスカ時間の午後10時から午前3時ごろで、強い出現は真夜中前後にまとまることが多いです。明るい月は弱いオーロラを洗い流します。新月の方が目にはやさしいですが、月明かりのある雪景色も、オーロラが強ければ美しいことがあります。</p>
+  <p>夏は明るすぎます。6月や7月に滞在する場合は、夜の丘よりプラネタリウムの方が現実的です。</p>
+
+  <h2 id="spots">アンカレッジ周辺のスポット</h2>
+  <p>以下の所要時間は、天候が良いときのダウンタウン発の目安です。凍結・降雪・週末の渋滞では余分に見てください。停めるのは正式な駐車場だけにし、ハイウェイの路肩には停めないでください。</p>
+  <ul class="spots">
+    <li><b>ポイント・ウォロンゾフ（Point Woronzof）</b><small>西アンカレッジ、空港の近く · 約15分（6マイル / 約10キロ）</small><span>街の西の外れ、空港のそばにある海岸の公園で、クック湾の向こうに北の空が開けています。長い運転をしたくないときの、いちばん近い本格的な候補です。風が非常に強いことがあり、空港の飛行機が近くを通ります。掲示されている公園の開園時間を確認し、予想より暖かく着てください。</span></li>
+<li><b>グレンアルプス（Glen Alps）</b><small>アンカレッジのヒルサイド、チュガッチ州立公園 · 約25〜30分（15マイル / 約24キロ）</small><span>市内から行く定番の展望地です。駐車場は盆地の上にあり、短い歩きで、街の北側を見渡す展望台に出ます。坂道と駐車場は凍っていることがあります。アラスカ州立公園の駐車料金は1日5ドルで、午前0時を過ぎると翌日分がかかる場合があります。トイレはトレイルヘッドにあります。行き方は<a href="https://dnr.alaska.gov/parks/aspunits/chugach/glenalps.htm" rel="noopener" target="_blank">グレンアルプスの公式ページ</a>（英語）をご覧ください。</span></li>
+<li><b>イーグルリバー・ネイチャーセンター（Eagle River Nature Center）</b><small>イーグルリバー・ロードの突き当たり、チュガッチ州立公園 · 約40分（26マイル / 約42キロ）</small><span>思っていたよりずっと静かな谷です。トレイルは終日利用できます。ビジターセンターの建物は、10月から4月は通常、金曜〜日曜の午前10時〜午後5時に開いています。駐車は1台24時間5ドルで、入口横の料金所で支払います（州立公園の年間パスはここでは使えません）。最新のトレイル情報は<a href="https://www.ernc.org/" rel="noopener" target="_blank">ernc.org</a>（英語）で確認してください。「駐車禁止」の掲示があるイーグルリバー・ロード沿いには停めないでください。携帯電話はつながりにくいことがあります。</span></li>
+<li><b>エクルトナ・テイルレースとクニック川流域</b><small>グレン・ハイウェイを北へ · 約45分（34マイル / 約55キロ）</small><span>空がより暗く、北の地平線が広く開けていて、低い位置のオーロラを山が遮りにくい場所です。オーロラが低いときや、アンカレッジの街明かりが邪魔なときに、よく候補になります。郊外で暗く、気温も下がります。ライトと防寒具を持って、ハイウェイの路肩ではなく正式な駐車場を使ってください。同じ水系の少し先にエクルトナ・レイクがあり、ダウンタウンから約1時間です。そちらの駐車場も州立公園の1日5ドルです。</span></li>
+<li><b>ガードウッド（Girdwood）</b><small>南へ約1時間（42マイル / 約68キロ）</small><span>山がアンカレッジの明かりを遮るため、町自体は暗めです。その同じ山が、低い北のオーロラを隠すこともあります。アリエスカ・リゾートは、宿泊客向けにオーロラのモーニングコール（起きてほしい時間に起こすサービス）を出しています。すでにガードウッドに泊まる予定があるなら検討の余地がありますが、ダウンタウンから最初に向かう場所としては優先度は低めです。</span></li>
+<li><b>ハッチャーパス（パーマー側）</b><small>約1時間15〜30分（約60マイル / 約97キロ）</small><span>街よりずっと暗く、谷を上がると視界が開けます。冬はパーマー・フィッシュフック側から入ってください。ウィロー方面へ越える峠の道路は除雪されず、インディペンデンス・マインまでの最後の区間は降雪後に閉鎖されることがよくあります。行く前に<a href="https://511.alaska.gov/" rel="noopener" target="_blank">Alaska 511</a>（英語）で道路状況を確認し、凍結に備えてください。秋から春にかけては、四輪駆動車を使う人が多いです。</span></li>
+  </ul>
+
+  <h2 id="dark">暗い空と雲</h2>
+  <p>北を向き、いちばん明るい明かりは後ろか下に置いてください。弱いオーロラも、目が10〜15分慣れると見えやすくなります。できれば、明るいスマホ画面は控えてください。赤い光のヘッドランプがあると、歩くときに目の順応を壊しにくいです。</p>
+  <p>ここでは、沿岸の雲がよく邪魔をします。アンカレッジが厚い雲でも、北へ約40分のマタヌスカ・スシトナが晴れていることはあります。その逆もあります。予報がばらつくときは、一か所で待ち続けるより、第二候補を確認した方がよいことがあります。一帯が完全に覆われているなら、帰宅してガソリンを節約してください。</p>
+  <p>明るい月、新しい雪、濡れた路面は、いずれも反射を増やします。強い出現まで消すわけではありませんが、淡いオーロラは見えにくくなります。オーロラが旅の目的なら、1夜だけに頼らないでください。</p>
+
+  <h2 id="cloudy">曇りの夜の過ごし方</h2>
+  <p>厚い雲の夜に、寒い丘で無理に待ち続ける必要はありません。屋内や街の予定に切り替えて、予報が開ける夜に再挑戦してください。</p>
+  <p>代わりの予定は、<a href="/this-weekend/">今週末のイベント一覧</a>（英語）、<a href="/holiday-events/">クリスマスとホリデーイベント</a>（英語）、<a href="/december/">12月にできること</a>（英語）が役立ちます。アンカレッジ博物館のトーマス・プラネタリウムと、アラスカ大学アンカレッジ（UAA）のプラネタリウムでは、本物の空が協力してくれないときに、オーロラをテーマにした上映があることがあります。タウン・スクエア・パークは2026年を通して改修で囲われているため、かつてのダウンタウンのリンクや花壇は当てにしないでください。</p>
+
+  <h2 id="wear">服装</h2>
+  <p>長時間、その場で立ち続けることになります。風もあることが多いです。公式の気温より寒く見積もってください。とくにポイント・ウォロンゾフは湾に面しています。</p>
+  <ul>
+    <li>断熱ブーツとウールの靴下。雪の駐車場でスニーカーはすぐに辛くなります。</li>
+    <li>耳まで覆う帽子と、ネックゲイターやマフラー。</li>
+    <li>重ね着。ベースレイヤー、フリースやウールの中間着、風を通さないパーカーやスノージャケット。</li>
+    <li>実際に付けていられる手袋。カメラを使うなら、薄い手袋も一組。</li>
+    <li>カイロ（手・足）と水筒。カメラの予備バッテリーは内側のポケットへ。寒さで早く消耗します。</li>
+  </ul>
+
+  <h2 id="photos">写真のコツ</h2>
+  <p>最近のスマートフォンのナイトモードでも、手すりや小さな三脚、ビーズクッションなどで固定すれば、弧を写せることがあります。フラッシュは切って、撮影が終わるまで待ってください。ヘッドライトや明るい画面は下向きに。自分の目も、周りで見ている人の景色も、光で台無しになりやすいです。</p>
+  <p>カメラがあるなら、まずはシンプルに。広角、マニュアルフォーカスは遠い明かりか無限遠、露出の試しはISO 1600で5〜15秒前後。明るすぎたらシャッターを短くするかISOを下げ、暗すぎたら逆です。三脚は、高級なレンズより役に立つことが多いです。何枚か撮ったら、目でも見てください。いちばんの見ものは、自分の目で見る空です。</p>
+
+  <p class="guide-plug" id="printable-guide"><a href="https://buy.stripe.com/9B66oH8ukfQa80F0uAgfu07" rel="noopener" target="_blank">印刷できるオーロラガイド（日本語PDF）· $7</a><span class="fine" id="printable-guide-note"> 全33ページ。今夜の判断手順、名前のあるスポット、行く・行かないの判断カード、曇りの夜の代替プランをまとめています。英語版もあります。</span></p>
+
+  <h2 id="tours">運転したくないとき</h2>
+  <p>車と防寒具があり、少し待てるなら、ツアーは必須ではありません。夜間の凍結路を運転したくない、車がない、雲の切れ間を追って移動してほしい、という場合にツアーは向いています。出現は、ツアーでも保証されません。丁寧な事業者は、そのことを先に説明します。冬のアラスカの運転に慣れていないと、レンタカーでの移動は負担が大きいので、滞在が短い旅行者にはツアーの方が無難なことが多いです。</p>
+  <aside class="bookcard" aria-label="ツアーまたは宿泊の予約">
+    <p class="fchead">オーロラツアーを予約する、または暗い空の下に泊まる</p>
+    <p>少人数のツアーには、アンカレッジ発でホテル送迎付きのものがあります。数泊するなら、街の明るい明かりから離れたパーマーやクニック川沿いに泊まるのも選択肢です。</p>
+    <p class="booklinks">
+      <a href="https://www.viator.com/tours/Anchorage/Anchorage-Aurora-Quest-Northern-Lights-Photo-Tour/d4152-9299P8?pid=P00331912&amp;mcid=42383&amp;medium=link" rel="sponsored noopener" target="_blank">オーロラ写真ツアーを予約する</a>
+      <a href="https://www.getyourguide.com/anchorage-l978/anchorage-northern-lights-tour-t544614/?partner_id=OXJORSW" rel="sponsored noopener" target="_blank">夜のオーロラツアーを予約する</a>
+      <a href="https://www.stay22.com/allez/roam?aid=todayinak&amp;address=Palmer%2C%20Alaska&amp;campaign=northern-lights-guide" rel="sponsored noopener" target="_blank">街の明かりから離れた宿を探す</a>
+    </p>
+    <p class="affil-note">一部のリンクから、Today in AKに紹介料が入ることがあります。料金は変わりません。</p><p class="affil-note"><a href="/affiliate-disclosure/">アフィリエイトについての説明</a>（英語）もご覧ください。</p>
+  </aside>
+  <p>滞在中の昼間の予定は、<a href="/">週間カレンダー</a>（英語）もご覧ください。</p>
+
+  <h2 id="faq">よくある質問</h2>
+  <div class="guidefaq">
+  <h3>アンカレッジでオーロラは見えますか？</h3>
+  <p>はい。街の明るい中心部ではなく、郊外や少し北へ行った暗い場所からなら見られることがあります。フェアバンクスより南に位置するため、同じ夜でも活動がもう少し強い方が見やすいです。出現は保証できません。複数の夜を確保し、出かける前に公式予報と雲の様子を確認してください。</p>
+  <h3>ダウンタウンのホテルから見えますか？</h3>
+  <p>はっきり見えることはほとんどありません。街灯や街全体の明かりで、弱いオーロラは見えなくなってしまいます。少なくとも、ポイント・ウォロンゾフやグレンアルプスなど、北が開けた暗い場所まで短く移動してください。</p>
+  <h3>オーロラが見える時期はいつですか？</h3>
+  <p>アンカレッジでは、空が十分に暗くなるのはおおよそ8月中旬から4月中旬です。いちばん安定しているのは9月から3月です。9月の秋分や3月の春分のころは地磁気の活動が活発になりやすく、12月と1月は夜が長い分、観察できる時間が増えます。</p>
+  <h3>何時ごろが見やすいですか？</h3>
+  <p>暗くなってからいつ現れてもおかしくありませんが、よく見られるのはアラスカ時間の午後10時から午前3時ごろで、真夜中前後にまとまることが多いです。明るい月は弱いオーロラを見えにくくします。</p>
+  <h3>アンカレッジ周辺のオーロラスポットはどこですか？</h3>
+  <p>いちばん近いのはポイント・ウォロンゾフ（ダウンタウンから約15分、約10キロ）です。グレンアルプスは市内を見下ろす高台で、約25〜30分です。より暗い空と、低い位置のオーロラまで見渡せる北の地平線を探すなら、エクルトナ・テイルレースとクニック川流域（約45分）やイーグルリバー・ネイチャーセンター（約40分）が候補です。ハッチャーパスはさらに暗いですが、冬の道路状況に注意が必要です。</p>
+  <h3>曇っていたらどうすればいいですか？</h3>
+  <p>アンカレッジでは、太陽活動が弱いことより、雲で見られなくなる夜の方が多いです。街が曇っていても、マタヌスカ・スシトナやクニック川方面が晴れていることはあります。その逆もあります。一帯が厚い雲に覆われているなら、無理に丘で待たず、屋内や街の予定に切り替えて、空が開ける夜に備えてください。</p>
+  <h3>オーロラツアーは必要ですか？</h3>
+  <p>冬の運転に慣れていて、車と防寒具があるなら、自分で行くこともできます。夜間の凍結路を運転したくない、車がない、雲の切れ間を追って移動してほしい、という場合はツアーが向いています。ツアーでも出現は保証されません。日本語対応の有無は、予約前に各社へご確認ください。</p>
+  </div>
+
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="mark"><i></i>TODAY IN AK</span>
+    <p>Alaska events, all in one place.</p>
+    <div class="footsignup" id="weekmail"><p class="eyebrow">This weekend in AK</p><p>金〜日の予定を、週1回の無料メールでお届けします（英語）。</p><!-- Newsletter embed is the Beehiiv v3 loader. Form id comes from beehiiv_form_id in data/site.json. -->
+    <div class="signupembed" id="footsignup">
+      <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="2e680f3e-5587-47b9-ac3c-01aea594638c"></script>
+      <noscript><p class="fine">Get the email at <a href="https://todays-newsletter-29fbf8.beehiiv.com" rel="noopener" target="_blank">todays-newsletter-29fbf8.beehiiv.com</a>.</p></noscript>
+    </div></div>
+    <p class="links"><a href="/">今週の予定（英語）</a><a href="/this-weekend/">今週末（英語）</a><a href="/ja/guides/">ガイド</a><a href="/holiday-events/">ホリデーイベント（英語）</a><a href="/december/">12月（英語）</a><a href="/submit/">イベントを投稿（英語）</a><a href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">Instagram · @todayinak</a><a href="https://www.facebook.com/profile.php?id=61595774151541" rel="noopener" target="_blank">Facebook</a><a href="/text-alerts/">Text-alert waitlist</a><a href="/advertise/">Advertise</a><a href="/privacy/">Privacy</a><a href="/affiliate-disclosure/">Affiliate disclosure</a></p>
+    <p><b>イベントを掲載したい方へ。</b><a href="/submit/">こちらから投稿</a>（英語のフォーム）するか、<a href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">Instagramの @todayinak へのDM</a>でご連絡ください。</p>
+    <p class="fine">掲載の多くは無料です。有料掲載は Featured と表示されます。内容・メニュー・営業時間は変わることがあります。出かける前に、会場・主催者・店舗に直接ご確認ください。</p>
+    
+  </div>
+</footer>
+<script data-goatcounter="https://todayinak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  var skip = /(?:^|\.)(instagram\.com|facebook\.com|todayinak\.com)$/i;
+  document.addEventListener("click", function(ev){
+    var a = ev.target.closest && ev.target.closest("a[href]");
+    if (!a || !window.goatcounter || !goatcounter.count) return;
+    var href = a.getAttribute("href") || "";
+    if (href.charAt(0) === "#" || href.indexOf("mailto:") === 0) return;
+    var host = "";
+    try { host = a.hostname || ""; } catch (err) { return; }
+    if (!host || host === location.hostname) return;
+    if (skip.test(host)) return;
+    var rel = a.getAttribute("rel") || "";
+    var name = a.getAttribute("data-count");
+    if (!name) {
+      name = (/\bsponsored\b/.test(rel) ? "affiliate-" : "out-") + host.replace(/^www\./, "");
+    }
+    goatcounter.count({
+      path: "/click/" + name,
+      title: (a.textContent || "").replace(/\s+/g, " ").trim().slice(0, 80),
+      event: true
+    });
+  }, true);
+})();
+</script>
+</body>
+</html>

@@ -3,7 +3,6 @@ Allow: /
 Disallow: /review/
 Disallow: /preview/
 Disallow: /previews/
-Disallow: /ja/
 Disallow: /lights-preview-
 Disallow: /dl/
 
