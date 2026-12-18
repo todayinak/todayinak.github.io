@@ -874,17 +874,63 @@
       slot.hidden = false;
     }
   }
+  // Top-page monetization pair (tours/stays card + featured-event banner), only on pages that include it.
+  // The day list rebuild moves cards out of the static sections, so the pair is parked first and then
+  // placed after the 6th visible card (after the last one if fewer are shown), like the mid-page signup.
+  var MONETIZE_AFTER = 6;
+  function monetizePair() { return document.querySelector('.monetize-pair'); }
+  function parkMonetize() {
+    var slot = monetizePair();
+    var ev = document.getElementById('events');
+    if (!slot || !ev) return;
+    var park = document.getElementById('monetize-park');
+    if (!park) {
+      park = document.createElement('div');
+      park.id = 'monetize-park';
+      park.hidden = true;
+      ev.appendChild(park);
+    }
+    park.appendChild(slot);
+  }
+  function placeMonetize(root) {
+    var slot = monetizePair();
+    if (!slot || !root) return;
+    var visible = root.querySelectorAll('.card.ev:not([hidden])');
+    var cards = visible.length ? visible : root.querySelectorAll('.card.ev');
+    if (!cards.length) { parkMonetize(); return; }
+    var target = cards[Math.min(MONETIZE_AFTER, cards.length) - 1];
+    var grid = target.parentNode;
+    if (grid && grid.classList && grid.classList.contains('evgrid')) {
+      var rest = [];
+      while (target.nextSibling) rest.push(grid.removeChild(target.nextSibling));
+      if (grid.nextSibling) grid.parentNode.insertBefore(slot, grid.nextSibling);
+      else grid.parentNode.appendChild(slot);
+      slot.hidden = false;
+      if (rest.length) {
+        var grid2 = document.createElement('div');
+        grid2.className = 'evgrid';
+        rest.forEach(function (n) { grid2.appendChild(n); });
+        if (slot.nextSibling) slot.parentNode.insertBefore(grid2, slot.nextSibling);
+        else slot.parentNode.appendChild(grid2);
+      }
+    } else if (target.parentNode) {
+      target.parentNode.insertBefore(slot, target.nextSibling);
+      slot.hidden = false;
+    }
+  }
   function paintDayList() {
     if (document.body.classList.contains('n21-page')) return;   // 21+ Nights pages keep their static, crawlable day sections
     if (calView) {
       if (dayRoot) dayRoot.hidden = true;
       parkHomeSignup();
+      parkMonetize();
       return;
     }
     var root = ensureDayRoot();
     if (!root || !cards.length) return;
     restoreHomes();
     parkHomeSignup();
+    parkMonetize();
     root.hidden = false;
     root.innerHTML = '';
     var byDay = {}, order = [];
@@ -1066,6 +1112,7 @@
         var c = s.querySelector('.sech .n'); if (c) c.textContent = n;
       });
       placeHomeSignupAfterFirstCard(dayRoot);
+      placeMonetize(dayRoot);
     } else {
       secs.forEach(function (s) {
         var n = s.querySelectorAll('.card.ev:not([hidden])').length;
@@ -1073,6 +1120,7 @@
         var c = s.querySelector('.sech .n'); if (c) c.textContent = n;
       });
       placeHomeSignupAfterFirstCard(document.getElementById('events'));
+      placeMonetize(document.getElementById('events'));
     }
     if (running) running.hidden = !running.querySelector('li.run:not([hidden])');
     paintRegionUI();
