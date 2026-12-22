@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "timezone_note": "All times are Alaska time (AKDT through Sat Oct 31, AKST from Sun Nov 1).",
  "disclaimer": "Details can change. Check with the organizer before you go.",
  "events": [
@@ -95,24 +95,6 @@
    "worth_the_drive": true,
    "note": "Year-round Monday family fun run/walk in Palmer (strollers welcome). Headlamps and reflective gear required in winter; 7 PM raffle.",
    "url": "https://www.thematsualaska.com/event/happy-run-2/"
-  },
-  {
-   "id": "2026-11-30-monday-jazz-jam-at-fire-island",
-   "date": "2026-12-14",
-   "time": "6:30–9:30 PM",
-   "title": "Monday Jazz Jam at Fire Island",
-   "category": "Music",
-   "venue": "Fire Island Rustic Bakeshop, K Street Market, 718 K St",
-   "town": "Anchorage",
-   "price": "Free; $5 suggested donation",
-   "ages": "Ages not listed",
-   "extra_dates": [
-    "2026-12-21"
-   ],
-   "start": "18:30",
-   "end": "21:30",
-   "note": "Weekly community jazz session hosted by the Alaska Jazz Workshop. Musicians can bring an instrument and sit in.",
-   "url": "https://akjazzworkshop.org/calendar/"
   },
   {
    "id": "2026-12-01-free-play-mornings-at-gerrish-library",
@@ -633,22 +615,6 @@
    "url": "https://www.visitgirdwood.com/events/letters-to-santa-hotel-alyeska"
   },
   {
-   "id": "2026-12-20-last-minute-christmas-vendor-show",
-   "date": "2026-12-20",
-   "time": "Sun 11 AM–5 PM; Mon 10 AM–6 PM",
-   "title": "Last Minute Christmas Vendor Show",
-   "category": "Seasonal",
-   "venue": "Palmer Train Depot, 610 S Valley Way",
-   "town": "Palmer",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "extra_dates": [
-    "2026-12-21"
-   ],
-   "start": "11:00",
-   "url": "https://alaskavendorshows.com/events/last-minute-christmas-2025/"
-  },
-  {
    "id": "2026-12-20-holiday-film-national-lampoons-christmas-vacation-pg-13",
    "date": "2026-12-20",
    "time": "Tue Dec 22 4 PM",
@@ -725,78 +691,6 @@
    "url": "https://www.cityofwasilla.gov/Facilities/Facility/Details/Ice-Arena-1"
   },
   {
-   "id": "2026-12-21-craft-club-gingerbread-man-paper-garland",
-   "date": "2026-12-21",
-   "time": "3 PM",
-   "title": "Craft Club: Gingerbread Man Paper Garland",
-   "category": "Make & Taste",
-   "venue": "Z.J. Loussac Library, 3600 Denali St",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "15:00",
-   "end": "17:00",
-   "note": "Decorate paper gingerbread figures and string garlands in Youth Services.",
-   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21256"
-  },
-  {
-   "id": "2026-12-21-holiday-film-miracle-on-34th-street-1947",
-   "date": "2026-12-21",
-   "time": "4 PM",
-   "title": "Holiday Film: Miracle on 34th Street (1947)",
-   "category": "Family & Outdoors",
-   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
-   "town": "Anchorage",
-   "price": "$8 general; $7 ages 12 & under, seniors 65+, students",
-   "ages": "All ages",
-   "start": "16:00",
-   "note": "Classic 1947 screening. Under 21 must sit with a parent or guardian in the main theater.",
-   "url": "https://beartooththeatre.filmbot.com/movies/miracle-on-34th-street/"
-  },
-  {
-   "id": "2026-12-21-alaska-airlines-winter-solstice-celebration-at-hilltop",
-   "date": "2026-12-21",
-   "time": "6 PM",
-   "title": "Alaska Airlines Winter Solstice Celebration at Hilltop",
-   "category": "Seasonal",
-   "venue": "Hilltop Ski Area, 7015 Abbott Rd",
-   "town": "Anchorage",
-   "price": "Price not listed",
-   "ages": "All ages",
-   "start": "18:00",
-   "end": "20:00",
-   "note": "Santa and his reindeer, food trucks, a photo booth, skiing and snowboarding. Shuttle available from Service High School. Fireworks at 8 PM.",
-   "url": "https://www.hilltopskiarea.org/events/winter-solstice-celebration"
-  },
-  {
-   "id": "2026-12-21-karaoke-with-santa-at-odd-man-rush",
-   "date": "2026-12-21",
-   "time": "6 PM",
-   "title": "Karaoke with Santa at Odd Man Rush",
-   "category": "Nightlife",
-   "venue": "Odd Man Rush Brewing, 10930 Mausel St",
-   "town": "Eagle River",
-   "price": "Free",
-   "ages": "Ages not listed (brewery tasting room)",
-   "start": "18:00",
-   "note": "Holiday karaoke night with Santa: carols, rock, country, anything goes.",
-   "url": "https://www.oddmanrushbrewing.com/events"
-  },
-  {
-   "id": "2026-12-21-hundreds-of-beavers-at-bear-tooth",
-   "date": "2026-12-21",
-   "time": "7 PM",
-   "title": "Hundreds of Beavers at Bear Tooth",
-   "category": "Other",
-   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
-   "town": "Anchorage",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "start": "19:00",
-   "note": "Slapstick winter epic about a fur trapper versus hundreds of beavers. Not rated.",
-   "url": "https://beartooththeatre.filmbot.com/movies/hundreds-of-beavers/"
-  },
-  {
    "id": "2026-12-22-winter-break-camp-arctic-marine-science-ages-7-9",
    "date": "2026-12-22",
    "time": "9:30 AM",
@@ -842,6 +736,21 @@
    "start": "13:00",
    "note": "Afternoon family screening. Under 21 must sit with a parent or guardian in the main theater.",
    "url": "https://beartooththeatre.filmbot.com/movies/the-polar-express/"
+  },
+  {
+   "id": "2026-12-22-puppet-show-the-north-star-express",
+   "date": "2026-12-22",
+   "time": "2 PM & 4 PM shows",
+   "title": "Puppet Show: The North Star Express",
+   "category": "Family & Outdoors",
+   "venue": "Wasilla Public Library, 500 N. Crusey St.",
+   "town": "Wasilla",
+   "price": "Free (tickets required at Children's Desk)",
+   "ages": "All ages",
+   "start": "14:00",
+   "end": "17:00",
+   "note": "Krambambuli Puppet Theatre holiday marionette show; two performances at 2 PM and 4 PM. Free tickets required at the Children's Desk.",
+   "url": "https://www.cityofwasilla.gov/Calendar.aspx?EID=1289"
   },
   {
    "id": "2026-12-22-teen-crafternoon-gingerbread-man-paper-garland-at-loussac",
