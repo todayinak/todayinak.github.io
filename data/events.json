@@ -1334,7 +1334,7 @@
    "price": "See ticket page",
    "ages": "All ages",
    "start": "18:00",
-   "note": "New Year's Eve game; military appreciation night.",
+   "note": "New Year's Eve game and military appreciation night. Kids 18 and under get in free with an adult, with glow giveaways and a New Year's countdown during the second intermission. Kids still need a free ticket through the regular ticket link.",
    "url": "https://goseawolves.com/sports/mens-ice-hockey/schedule"
   },
   {
@@ -1419,8 +1419,9 @@
    "venue": "Sullivan Arena, 1600 Gambell St",
    "town": "Anchorage",
    "price": "Price not listed",
-   "ages": "Ages not listed",
+   "ages": "All ages",
    "start": "15:00",
+   "note": "First Responder Appreciation Night. Kids 18 and under get in free with an adult, but still need a free ticket through the regular ticket link.",
    "url": "https://goseawolves.com/sports/mens-ice-hockey/schedule"
   },
   {
@@ -1777,9 +1778,10 @@
    "category": "Sports",
    "venue": "Avis Alaska Sports Complex",
    "town": "Anchorage",
-   "price": "See ticket page",
-   "ages": "Ages not listed",
+   "price": "Free",
+   "ages": "All ages",
    "start": "18:00",
+   "note": "Exhibition game; admission is free.",
    "url": "https://goseawolves.com/sports/mens-ice-hockey/schedule"
   },
   {
@@ -2539,5 +2541,5 @@
   }
  ],
  "through": "2027-03-06",
- "last_verified": "2026-12-21"
+ "last_verified": "2026-12-22"
 }
