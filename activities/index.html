@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anchorage Activities for Any Day: Indoor &amp; Outdoor · Today in AK</title>
+<meta name="description" content="Anchorage activities for any day, not just events: trails, museums, wildlife, skiing, indoor picks, plus Eagle River, Girdwood and Mat-Su. Filter by area, season or free.">
+<meta name='impact-site-verification' value='296fdaff-3c85-4fa4-a2dd-ec15bf39f020'>
+<meta name="google-site-verification" content="R-UyxeZQOgapG3BMBy2vlycc2zH-wJ_AVFE5U5Wilqs">
+<meta name="google-site-verification" content="XUgCnjfqnmBOgDKfXt2SQeZYLD7qbN6veQSigK6uvdg">
+<meta name="theme-color" content="#0D1626" id="theme-color">
+<script>
+(function(){
+  var KEY="tia-theme";
+  var THEMES={aurora:"#0D1626",dark:"#0D1626",light:"#F3F6FB",bw:"#FFFFFF",fireweed:"#1A0B14",blush:"#FBF3F6",glacier:"#071820",sunset:"#1A0E0C"};
+  var NAMES={aurora:"Aurora",light:"Light",bw:"Black & White",fireweed:"Fireweed",blush:"Blush",glacier:"Glacier",sunset:"Sunset"};
+  function known(t){ if(!t) return null; if(t==="dark") return "aurora"; if(t==="pink") return "fireweed"; return THEMES[t] ? t : null; }
+  function preferred(){
+    try{ var s=known(localStorage.getItem(KEY)); if(s) return s; }catch(e){}
+    return (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) ? "bw" : "aurora";
+  }
+  function apply(theme){
+    theme=known(theme)||"aurora";
+    document.documentElement.setAttribute("data-theme", theme);
+    var meta=document.getElementById("theme-color");
+    if(meta) meta.setAttribute("content", THEMES[theme]);
+    var btn=document.getElementById("theme-menu");
+    if(btn) btn.setAttribute("aria-label", "Color theme, "+(NAMES[theme]||theme)+" selected. Open to change.");
+    var list=document.getElementById("theme-options");
+    if(list){
+      var opts=list.querySelectorAll("[data-theme-value]");
+      for(var i=0;i<opts.length;i++){
+        var on=opts[i].getAttribute("data-theme-value")===theme;
+        opts[i].setAttribute("aria-selected", on?"true":"false");
+        opts[i].tabIndex=on?0:-1;
+      }
+    }
+  }
+  function save(theme){ try{ localStorage.setItem(KEY, theme); }catch(e){} apply(theme); }
+  apply(preferred());
+  function closeMenu(){
+    var list=document.getElementById("theme-options"), btn=document.getElementById("theme-menu");
+    if(!list||!btn) return;
+    list.hidden=true;
+    btn.setAttribute("aria-expanded","false");
+  }
+  function openMenu(){
+    var list=document.getElementById("theme-options"), btn=document.getElementById("theme-menu");
+    if(!list||!btn) return;
+    list.hidden=false;
+    btn.setAttribute("aria-expanded","true");
+    var sel=list.querySelector('[aria-selected="true"]')||list.querySelector("[data-theme-value]");
+    if(sel) sel.focus();
+  }
+  function wire(){
+    apply(preferred());
+    var root=document.getElementById("theme-picker"), btn=document.getElementById("theme-menu"), list=document.getElementById("theme-options");
+    if(!root||!btn||!list) return;
+    btn.addEventListener("click", function(ev){ ev.stopPropagation(); if(list.hidden) openMenu(); else closeMenu(); });
+    list.addEventListener("click", function(ev){
+      var t=ev.target.closest("[data-theme-value]");
+      if(!t) return;
+      ev.preventDefault();
+      save(t.getAttribute("data-theme-value"));
+      closeMenu();
+      btn.focus();
+    });
+    document.addEventListener("click", function(ev){ if(!root.contains(ev.target)) closeMenu(); });
+    document.addEventListener("keydown", function(ev){
+      if(list.hidden) return;
+      var opts=[].slice.call(list.querySelectorAll("[data-theme-value]"));
+      var i=opts.indexOf(document.activeElement);
+      if(ev.key==="Escape"){ ev.preventDefault(); closeMenu(); btn.focus(); return; }
+      if(ev.key==="ArrowRight"||ev.key==="ArrowDown"){ ev.preventDefault(); opts[(i+1+opts.length)%opts.length].focus(); }
+      if(ev.key==="ArrowLeft"||ev.key==="ArrowUp"){ ev.preventDefault(); opts[(i-1+opts.length)%opts.length].focus(); }
+      if(ev.key==="Home"){ ev.preventDefault(); opts[0].focus(); }
+      if(ev.key==="End"){ ev.preventDefault(); opts[opts.length-1].focus(); }
+    });
+  }
+  document.addEventListener("DOMContentLoaded", wire);
+})();
+</script>
+
+<link rel="canonical" href="https://todayinak.com/activities/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Today in AK">
+<meta property="og:title" content="Anchorage Activities for Any Day: Indoor &amp; Outdoor · Today in AK">
+<meta property="og:description" content="Anchorage activities for any day, not just events: trails, museums, wildlife, skiing, indoor picks, plus Eagle River, Girdwood and Mat-Su. Filter by area, season or free.">
+<meta property="og:url" content="https://todayinak.com/activities/">
+<meta property="og:image" content="https://todayinak.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Anchorage Activities for Any Day: Indoor &amp; Outdoor">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anchorage Activities for Any Day: Indoor &amp; Outdoor · Today in AK">
+<meta name="twitter:description" content="Anchorage activities for any day, not just events: trails, museums, wildlife, skiing, indoor picks, plus Eagle River, Girdwood and Mat-Su. Filter by area, season or free.">
+<meta name="twitter:image" content="https://todayinak.com/assets/og-image.png">
+<link rel="preload" href="/assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=ad816185">
+<link rel="stylesheet" href="/assets/activities.css?v=1e2a249b">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3737202766158746" crossorigin="anonymous"></script>
+<script>
+(function (s, t, a, y, twenty, two) {
+s.Stay22 = s.Stay22 || {};
+s.Stay22.params = { lmaID: '6b25950e3af9d259557f386f' };
+twenty = t.createElement(a);
+two = t.getElementsByTagName(a)[0];
+twenty.async = 1;
+twenty.src = y;
+two.parentNode.insertBefore(twenty, two);
+})(window, document, 'script', 'https://lma.stay22.com/letmeallez.js');
+</script>
+<!-- Generated by tools/activities_pages.py from data/activities.json. -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Anchorage activities for any day","description":"Anchorage activities for any day, not just events: trails, museums, wildlife, skiing, indoor picks, plus Eagle River, Girdwood and Mat-Su. Filter by area, season or free.","url":"https://todayinak.com/activities/","dateModified":"2026-12-23","isPartOf":{"@type":"WebSite","name":"Today in AK","url":"https://todayinak.com/"},"about":"Activities in Anchorage, Eagle River, Girdwood and the Mat-Su Valley, Alaska"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://todayinak.com/"},{"@type":"ListItem","position":2,"name":"Things to do in Anchorage","item":"https://todayinak.com/things-to-do-in-anchorage/"},{"@type":"ListItem","position":3,"name":"Activities","item":"https://todayinak.com/activities/"}]},{"@type":"ItemList","name":"Anchorage area activities","numberOfItems":46,"itemListElement":[{"@type":"ListItem","position":1,"name":"Anchorage Museum","url":"https://www.anchoragemuseum.org/visit/"},{"@type":"ListItem","position":2,"name":"Alaska Native Heritage Center","url":"https://todayinak.com/activities/alaska-native-heritage-center/"},{"@type":"ListItem","position":3,"name":"The Alaska Zoo","url":"https://www.alaskazoo.org/rates"},{"@type":"ListItem","position":4,"name":"Alaska Aviation Museum","url":"https://todayinak.com/activities/alaska-aviation-museum/"},{"@type":"ListItem","position":5,"name":"Alaska Public Lands Information Center","url":"https://www.nps.gov/anch/planyourvisit/anchorage-alaska-public-lands-information-center-aaplic.htm"},{"@type":"ListItem","position":6,"name":"Z. J. Loussac Library","url":"https://www.anchoragelibrary.org/about/using-the-library/hours-locations/"},{"@type":"ListItem","position":7,"name":"Alaska Botanical Garden","url":"https://www.alaskabg.org/hours"},{"@type":"ListItem","position":8,"name":"Campbell Creek Science Center & Campbell Tract","url":"https://www.blm.gov/learn/interpretive-centers/campbell-creek-science-center"},{"@type":"ListItem","position":9,"name":"Tony Knowles Coastal Trail","url":"https://anchoragecoastaltrail.com/"},{"@type":"ListItem","position":10,"name":"Westchester Lagoon","url":"https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php"},{"@type":"ListItem","position":11,"name":"Kincaid Park","url":"https://anchoragenordicski.com/trails/"},{"@type":"ListItem","position":12,"name":"Point Woronzof","url":"https://www.adfg.alaska.gov/index.cfm?adfg=viewinglocations.pointworonzof"},{"@type":"ListItem","position":13,"name":"Kincaid Park to Point Campbell trail","url":"https://www.adfg.alaska.gov/index.cfm?adfg=viewinglocations.trailtopointcampbell"},{"@type":"ListItem","position":14,"name":"Ship Creek & the William Jack Hernandez Hatchery","url":"https://www.adfg.alaska.gov/index.cfm?adfg=viewinglocations.shipcreek"},{"@type":"ListItem","position":15,"name":"Flattop Mountain","url":"https://dnr.alaska.gov/parks/aspunits/chugach/recops.htm"},{"@type":"ListItem","position":16,"name":"Glen Alps overlook trail","url":"https://dnr.alaska.gov/parks/aspunits/chugach/recops.htm"},{"@type":"ListItem","position":17,"name":"Potter Marsh boardwalk","url":"https://todayinak.com/activities/potter-marsh/"},{"@type":"ListItem","position":18,"name":"Neighborhood sledding hills","url":"https://www.anchorage.net/blog/post/top-spots-for-sledding-in-anchorage/"},{"@type":"ListItem","position":19,"name":"Hilltop Ski Area","url":"https://www.hilltopskiarea.org/"},{"@type":"ListItem","position":20,"name":"Arctic Valley tube park","url":"https://todayinak.com/activities/arctic-valley-tubing/"},{"@type":"ListItem","position":21,"name":"Arctic Valley skiing & snowboarding","url":"https://arcticvalley.org/winter/lift-rates-hours/"},{"@type":"ListItem","position":22,"name":"Groomed cross-country ski trails","url":"https://anchoragenordicski.com/trails/"},{"@type":"ListItem","position":23,"name":"Indoor ice skating at city arenas"},{"@type":"ListItem","position":24,"name":"Alaska Rock Gym","url":"https://www.alaskarockgym.com/"},{"@type":"ListItem","position":25,"name":"Center Bowl","url":"https://centerbowl.com/bowling/open-bowling/"},{"@type":"ListItem","position":26,"name":"Jewel Lake Bowl","url":"https://www.jewellakebowl.com/"},{"@type":"ListItem","position":27,"name":"Fly Trampoline Park (Anchorage South)","url":"https://flytrampolinepark.com/anchorage-south/"},{"@type":"ListItem","position":28,"name":"Dimond Pool","url":"https://anc.apm.activecommunities.com/municipalityanchorage/calendars?onlineSiteId=0&locale=en-US"},{"@type":"ListItem","position":29,"name":"Alaska Railroad Aurora Winter Train","url":"https://www.alaskarailroad.com/ride-a-train/schedules"},{"@type":"ListItem","position":30,"name":"Eagle River Nature Center","url":"https://todayinak.com/activities/eagle-river-nature-center/"},{"@type":"ListItem","position":31,"name":"Thunderbird Falls Trail","url":"https://dnr.alaska.gov/parks/aspunits/chugach/recops.htm"},{"@type":"ListItem","position":32,"name":"Eklutna Lake","url":"https://dnr.alaska.gov/parks/aspunits/chugach/recops.htm"},{"@type":"ListItem","position":33,"name":"Beach Lake ski trails","url":"https://anchoragenordicski.com/trails/"},{"@type":"ListItem","position":34,"name":"Alyeska Aerial Tram","url":"https://todayinak.com/activities/alyeska-aerial-tram/"},{"@type":"ListItem","position":35,"name":"Winner Creek Trail & gorge","url":"https://www.fs.usda.gov/r10/chugach/recreation/winner-creek-gorge-inht"},{"@type":"ListItem","position":36,"name":"Girdwood groomed trails","url":"https://www.visitgirdwood.com/explore/nordic-skiing-in-girdwood"},{"@type":"ListItem","position":37,"name":"Alaska Wildlife Conservation Center","url":"https://todayinak.com/activities/alaska-wildlife-conservation-center/"},{"@type":"ListItem","position":38,"name":"Beluga Point","url":"https://todayinak.com/activities/beluga-point/"},{"@type":"ListItem","position":39,"name":"Windy Corner Dall sheep","url":"https://todayinak.com/activities/windy-corner/"},{"@type":"ListItem","position":40,"name":"Seward Highway along Turnagain Arm","url":"https://www.adfg.alaska.gov/index.cfm?adfg=viewinglocations.windycorner"},{"@type":"ListItem","position":41,"name":"Begich, Boggs Visitor Center","url":"https://www.fs.usda.gov/r10/chugach/recreation/begich-boggs-visitor-center"},{"@type":"ListItem","position":42,"name":"Portage Glacier cruise","url":"https://portageglaciercruises.com/"},{"@type":"ListItem","position":43,"name":"Musk Ox Farm","url":"https://todayinak.com/activities/musk-ox-farm/"},{"@type":"ListItem","position":44,"name":"Independence Mine State Historical Park","url":"https://todayinak.com/activities/independence-mine/"},{"@type":"ListItem","position":45,"name":"Hatcher Pass","url":"https://dnr.alaska.gov/parks/aspunits/matsu/hatcherpassema.htm"},{"@type":"ListItem","position":46,"name":"Palmer Hay Flats & Reflections Lake tower","url":"https://www.adfg.alaska.gov/index.cfm?adfg=viewinglocations.palmerhayflats"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are some indoor activities in Anchorage?","acceptedAnswer":{"@type":"Answer","text":"Indoor picks on this list include the Anchorage Museum and its Discovery Center, the Alaska Aviation Museum, the Alaska Public Lands Information Center, the Loussac Library, Alaska Rock Gym, Center Bowl, Jewel Lake Bowl, Fly Trampoline Park and indoor ice arenas. In winter, the Alaska Native Heritage Center is open Monday through Friday."}},{"@type":"Question","name":"What can I do in Anchorage in winter without a dated event?","acceptedAnswer":{"@type":"Answer","text":"Winter options that don't depend on an event include groomed cross-country ski trails, neighborhood sledding hills, snow tubing at Arctic Valley, skiing at Hilltop and Arctic Valley, winter walks on trails such as the Eagle River Nature Center loops, wildlife stops along Turnagain Arm, and museums downtown. Outdoor ice skating depends on city ice conditions."}},{"@type":"Question","name":"Are there free activities in Anchorage?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free picks on this list include the Alaska Public Lands Information Center, the Loussac Library and neighborhood sledding hills, where you bring your own sled. Some places ask for a suggested donation, such as the Alaska Native Heritage Center in winter and the Alaska Botanical Garden's winter daytime visits."}},{"@type":"Question","name":"Where can I go near Anchorage for a day trip?","acceptedAnswer":{"@type":"Answer","text":"Nearby day trips on this list include the Eagle River Nature Center, Thunderbird Falls and Eklutna Lake toward Eagle River and Chugiak; the Alyeska Aerial Tram, Beluga Point, Windy Corner and the Alaska Wildlife Conservation Center along Turnagain Arm; and the Musk Ox Farm, Independence Mine, Hatcher Pass and Palmer Hay Flats in the Mat-Su Valley."}}]}]}</script>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brandrow"><span class="mark"><i></i>TODAY IN AK</span><div class="brandactions"><a class="nav21" href="/21-plus/">21+ Nights</a><div class="theme-picker" id="theme-picker"><button type="button" class="theme-toggle" id="theme-menu" aria-label="Color theme, Aurora selected. Open to change." aria-haspopup="listbox" aria-expanded="false" aria-controls="theme-options"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 2.2 17.7c.7-.2 1-1 .6-1.6-.3-.5-.5-1.1-.5-1.7a2.4 2.4 0 0 1 2.4-2.4h1.2A4.1 4.1 0 0 0 21 11.1 9 9 0 0 0 12 3z"/><circle class="dot" cx="8" cy="10" r="1.15"/><circle class="dot" cx="12" cy="7.4" r="1.15"/><circle class="dot" cx="16.2" cy="9.2" r="1.15"/><circle class="dot" cx="9.6" cy="14.2" r="1.15"/></svg></button><div class="theme-menu" id="theme-options" role="listbox" aria-label="Color theme" hidden><p class="theme-menu-label" id="theme-menu-label">Color theme</p><button type="button" role="option" class="theme-swatch" data-theme-value="aurora" aria-label="Aurora" aria-selected="true"><i style="--swatch:#5EF2B5;--swatch-bg:#0D1626"></i><span>Aurora</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="light" aria-label="Light" aria-selected="false" tabindex="-1"><i style="--swatch:#0B6B4C;--swatch-bg:#F3F6FB"></i><span>Light</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="bw" aria-label="Black &amp; White" aria-selected="false" tabindex="-1"><i style="--swatch:#111111;--swatch-bg:#FFFFFF"></i><span>Black &amp; White</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="fireweed" aria-label="Fireweed" aria-selected="false" tabindex="-1"><i style="--swatch:#FF6BA8;--swatch-bg:#1A0B14"></i><span>Fireweed</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="blush" aria-label="Blush" aria-selected="false" tabindex="-1"><i style="--swatch:#A81B58;--swatch-bg:#FBF3F6"></i><span>Blush</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="glacier" aria-label="Glacier" aria-selected="false" tabindex="-1"><i style="--swatch:#7EE0F2;--swatch-bg:#071820"></i><span>Glacier</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="sunset" aria-label="Sunset" aria-selected="false" tabindex="-1"><i style="--swatch:#FF8A5B;--swatch-bg:#1A0E0C"></i><span>Sunset</span></button></div></div><a class="handle" href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">@todayinak</a></div></div>
+    <p class="kicker">Activities guide</p>
+    <h1>Anchorage activities for any day</h1>
+    <p class="hero-q">What can you do in Anchorage on an ordinary day?</p>
+    <p class="range">Trails, museums, wildlife, winter sports and indoor picks in Anchorage, Eagle River, Girdwood and the Mat-Su</p>
+    <nav class="chips" aria-label="Sections"><a href="/">This week</a><a href="/things-to-do-in-anchorage/">Things to do</a><a href="/this-weekend/">This weekend</a><a href="/holiday-events/">Holiday events</a><a href="/holiday-lights/">Holiday lights map</a><a href="/december/">December</a><a href="/activities/">Activities</a><a href="/guides/">Guides</a><a href="/submit/">Submit your event</a></nav>
+    <p class="updated">Updated Wed Dec 23, 2026 · Sources checked Wed Dec 23, 2026 · Alaska time</p>
+  </div>
+</header>
+
+<main>
+<section class="sec wrap guide">
+<p class="crumbs"><a href="/">Home</a> · <a href="/things-to-do-in-anchorage/">Things to do in Anchorage</a> · Activities</p>
+<p class="lede">This is a list of activities you can do on an ordinary day, without waiting for a dated event: trails and parks, wildlife stops, museums, skiing and sledding, scenic drives, and indoor picks for cold or wet days. It covers Anchorage, Eagle River and Chugiak, Girdwood and Turnagain Arm, and the Mat-Su Valley, for locals and visitors alike. For dated events, use the <a href="/">weekly calendar</a>.</p>
+<p>The list starts with what is doable now, in winter. Summer-only places stay on the page, marked with their season. Hours, prices and conditions change, so check the official page before you go.</p>
+<h2 id="places">Places worth a closer look</h2>
+<p>Short guides to distinctive spots, with the story behind each place and what to know before you go.</p>
+<ul class="place-grid"><li><a href="/activities/alaska-native-heritage-center/">Alaska Native Heritage Center</a><small>Anchorage</small></li><li><a href="/activities/alaska-wildlife-conservation-center/">Alaska Wildlife Conservation Center</a><small>Girdwood &amp; Turnagain Arm</small></li><li><a href="/activities/alyeska-aerial-tram/">Alyeska Aerial Tram</a><small>Girdwood &amp; Turnagain Arm</small></li><li><a href="/activities/potter-marsh/">Potter Marsh boardwalk</a><small>Anchorage</small></li><li><a href="/activities/independence-mine/">Independence Mine State Historical Park</a><small>Mat-Su Valley</small></li><li><a href="/activities/musk-ox-farm/">Musk Ox Farm</a><small>Mat-Su Valley</small></li><li><a href="/activities/alaska-aviation-museum/">Alaska Aviation Museum</a><small>Anchorage</small></li><li><a href="/activities/beluga-point/">Beluga Point</a><small>Girdwood &amp; Turnagain Arm</small></li><li><a href="/activities/windy-corner/">Windy Corner Dall sheep</a><small>Girdwood &amp; Turnagain Arm</small></li><li><a href="/activities/eagle-river-nature-center/">Eagle River Nature Center</a><small>Eagle River &amp; Chugiak</small></li><li><a href="/activities/arctic-valley-tubing/">Arctic Valley tube park</a><small>Anchorage</small></li></ul>
+<h2 id="list">All activities</h2>
+<div class="act-filters" id="act-filters" hidden>
+<div class="act-fgroup"><span class="act-flabel" id="fl-season">Season</span><div class="act-frow" role="group" aria-labelledby="fl-season"><button type="button" class="chip" data-filter="season" data-value="now" aria-pressed="false">Doable now (winter)</button><button type="button" class="chip" data-filter="season" data-value="winter" aria-pressed="false">Winter</button><button type="button" class="chip" data-filter="season" data-value="summer" aria-pressed="false">Summer</button><button type="button" class="chip" data-filter="season" data-value="all" aria-pressed="false">Any season</button></div></div><div class="act-fgroup"><span class="act-flabel" id="fl-area">Area</span><div class="act-frow" role="group" aria-labelledby="fl-area"><button type="button" class="chip" data-filter="area" data-value="all" aria-pressed="false">All areas</button><button type="button" class="chip" data-filter="area" data-value="anchorage" aria-pressed="false">Anchorage</button><button type="button" class="chip" data-filter="area" data-value="eagle-river-chugiak" aria-pressed="false">Eagle River &amp; Chugiak</button><button type="button" class="chip" data-filter="area" data-value="girdwood" aria-pressed="false">Girdwood &amp; Turnagain Arm</button><button type="button" class="chip" data-filter="area" data-value="matsu" aria-pressed="false">Mat-Su Valley</button></div></div><div class="act-fgroup"><span class="act-flabel" id="fl-setting">Indoor or outdoor</span><div class="act-frow" role="group" aria-labelledby="fl-setting"><button type="button" class="chip" data-filter="setting" data-value="all" aria-pressed="false">Any</button><button type="button" class="chip" data-filter="setting" data-value="indoor" aria-pressed="false">Indoor</button><button type="button" class="chip" data-filter="setting" data-value="outdoor" aria-pressed="false">Outdoor</button></div></div><div class="act-fgroup"><span class="act-flabel" id="fl-free">Cost</span><div class="act-frow" role="group" aria-labelledby="fl-free"><button type="button" class="chip" data-filter="free" data-value="all" aria-pressed="false">Any</button><button type="button" class="chip" data-filter="free" data-value="free" aria-pressed="false">Free</button></div></div><div class="act-fgroup"><span class="act-flabel" id="fl-kids">Kids</span><div class="act-frow" role="group" aria-labelledby="fl-kids"><button type="button" class="chip" data-filter="kids" data-value="all" aria-pressed="false">Any</button><button type="button" class="chip" data-filter="kids" data-value="kids" aria-pressed="false">Good for kids</button></div></div></div>
+
+<p class="act-status"><span><b id="act-count">46</b> activities shown</span><button type="button" class="act-reset" id="act-reset">Reset filters</button></p>
+<ul class="act-list" id="act-list">
+<li class="act-card" id="anchorage-museum" data-area="anchorage" data-setting="indoor" data-free="no" data-kids="yes" data-seasons="winter summer" data-winter="open">
+<h3>Anchorage Museum</h3>
+<p class="act-where">Anchorage · 625 C Street, downtown Anchorage</p>
+<p class="act-tags"><span class="pill cat">Museums &amp; culture</span><span class="pill cat">Indoor &amp; cold-day picks</span><span class="pill act-pill-season">Year-round</span></p>
+<p>Art, science, history and Alaska Native culture under one roof downtown, with a hands-on Discovery Center and a planetarium.</p>
+<ul class="act-facts"><li><b>Setting:</b> Indoor</li><li><b>Cost:</b> $25 adults; $20 Alaska residents; $12 children 6–12; free for age 5 and under</li><li><b>Hours:</b> Winter (October–April): closed Mondays; Tuesday–Saturday 10 AM–6 PM; Sunday noon–6 PM. Holiday hours can differ.</li><li><b>Kids:</b> Discovery Center hands-on exhibits for all ages; children 12 and under must be with an adult 18 or older</li></ul>
+<p class="act-links"><a href="https://www.anchoragemuseum.org/visit/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="alaska-native-heritage-center" data-area="anchorage" data-setting="both" data-free="no" data-kids="yes" data-seasons="winter summer" data-winter="open">
+<h3><a href="/activities/alaska-native-heritage-center/">Alaska Native Heritage Center</a></h3>
+<p class="act-where">Anchorage · 8800 Heritage Center Drive, Anchorage</p>
+<p class="act-tags"><span class="pill cat">Museums &amp; culture</span><span class="pill act-pill-season">Year-round (winter hours differ)</span></p>
+<p>A living cultural center for all Alaska Native peoples, with the Hall of Cultures and six life-sized Village Sites around Lake Tiulana.</p>
+<ul class="act-facts"><li><b>Setting:</b> Indoor & outdoor</li><li><b>Cost:</b> Winter (Sept 14, 2026 – May 8, 2027): suggested donation of $15. Summer: $30 adults, $15 Alaska resident adults</li><li><b>Hours:</b> Winter season: Monday–Friday, 9 AM–5 PM (closed weekends). Winter visits are self-guided.</li><li><b>Kids:</b> The center describes itself as a family adventure; children 3 and under are free in summer</li><li><b>Getting there:</b> About a 10-minute drive or rideshare from downtown, per the center</li></ul>
+<p class="act-links"><a href="/activities/alaska-native-heritage-center/">More about Alaska Native Heritage Center</a> · <a href="https://www.alaskanative.net/visit/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="alaska-zoo" data-area="anchorage" data-setting="outdoor" data-free="no" data-kids="yes" data-seasons="winter summer" data-winter="open">
+<h3>The Alaska Zoo</h3>
+<p class="act-where">Anchorage · 4731 O&#x27;Malley Road, Anchorage</p>
+<p class="act-tags"><span class="pill cat">Wildlife &amp; nature</span><span class="pill cat">Trails &amp; parks</span><span class="pill act-pill-season">Year-round</span></p>
+<p>Walk outdoor trails past animals from Arctic and cold-climate species, including polar bears, on the Anchorage Hillside.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Cost:</b> $25 non-resident adults; $18 Alaska resident adults; $12 youth 3–15; free age 2 and under</li><li><b>Hours:</b> October–December and January–April: 10 AM–4 PM daily, last entry 30 minutes before closing. Closed Christmas Day.</li><li><b>Kids:</b> Youth ages 15 and under must have an adult with them</li></ul>
+<p class="act-links"><a href="https://www.alaskazoo.org/rates" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="alaska-aviation-museum" data-area="anchorage" data-setting="indoor" data-free="no" data-kids="yes" data-seasons="winter summer" data-winter="open">
+<h3><a href="/activities/alaska-aviation-museum/">Alaska Aviation Museum</a></h3>
+<p class="act-where">Anchorage · 4721 Aircraft Drive, Anchorage</p>
+<p class="act-tags"><span class="pill cat">Museums &amp; culture</span><span class="pill cat">Indoor &amp; cold-day picks</span><span class="pill act-pill-season">Year-round</span></p>
+<p>Four hangars of vintage aircraft beside Lake Hood, with a tower view over the seaplane base and a restoration hangar where volunteers work on a WWII P-40.</p>
+<ul class="act-facts"><li><b>Setting:</b> Indoor</li><li><b>Cost:</b> $23 non-residents; $19 Alaska residents; $11 children 3–11; free age 2 and under</li><li><b>Hours:</b> November and December: daily 10 AM–5 PM. January and February: Monday–Saturday 10 AM–5 PM, closed Sundays.</li></ul>
+<p class="act-links"><a href="/activities/alaska-aviation-museum/">More about Alaska Aviation Museum</a> · <a href="https://alaskaairmuseum.org/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="alaska-public-lands-information-center" data-area="anchorage" data-setting="indoor" data-free="yes" data-kids="no" data-seasons="winter summer" data-winter="unknown">
+<h3>Alaska Public Lands Information Center</h3>
+<p class="act-where">Anchorage · 605 W 4th Avenue, Suite 105, downtown Anchorage</p>
+<p class="act-tags"><span class="pill cat">Museums &amp; culture</span><span class="pill cat">Indoor &amp; cold-day picks</span><span class="pill act-pill-season">Year-round (call for hours)</span><span class="pill act-pill-check">Call ahead for hours</span><span class="pill">Free</span></p>
+<p>A free visitor center in the Old Federal Building downtown, with exhibits on Alaska&#x27;s public lands, films and trip-planning help.</p>
+<ul class="act-facts"><li><b>Setting:</b> Indoor</li><li><b>Cost:</b> Free</li><li><b>Hours:</b> Hours are not listed on the center&#x27;s page; call ahead.</li><li><b>Getting there:</b> Downtown</li></ul>
+<p class="act-links"><a href="https://www.nps.gov/anch/planyourvisit/anchorage-alaska-public-lands-information-center-aaplic.htm" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="loussac-library" data-area="anchorage" data-setting="indoor" data-free="yes" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3>Z. J. Loussac Library</h3>
+<p class="act-where">Anchorage · 3600 Denali Street, Anchorage</p>
+<p class="act-tags"><span class="pill cat">Indoor &amp; cold-day picks</span><span class="pill act-pill-season">Year-round</span><span class="pill">Free</span></p>
+<p>Anchorage&#x27;s main public library, a warm indoor stop with an Alaska collection on the third floor.</p>
+<ul class="act-facts"><li><b>Setting:</b> Indoor</li><li><b>Cost:</b> Free to visit</li><li><b>Hours:</b> Monday–Thursday 10 AM–8 PM; Friday–Saturday 10 AM–6 PM; Sunday 1 PM–5 PM. Holiday closures apply.</li><li><b>Getting there:</b> On People Mover bus routes 25 and 85</li></ul>
+<p class="act-links"><a href="https://www.anchoragelibrary.org/about/using-the-library/hours-locations/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="alaska-botanical-garden" data-area="anchorage" data-setting="outdoor" data-free="no" data-kids="yes" data-seasons="winter summer" data-winter="open">
+<h3>Alaska Botanical Garden</h3>
+<p class="act-where">Anchorage · 4601 Campbell Airstrip Road, Anchorage</p>
+<p class="act-tags"><span class="pill cat">Trails &amp; parks</span><span class="pill act-pill-season">Year-round (winter daytime hours)</span></p>
+<p>Garden paths and boreal forest trails in east Anchorage, open for quiet winter daytime walks on Wednesday through Saturday afternoons.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Cost:</b> Winter daytime: $5 suggested donation; free for members and kids 6 and under</li><li><b>Hours:</b> Winter daytime (Oct 21, 2026 – May 8, 2027): Wednesday–Saturday, noon–4 PM.</li><li><b>Kids:</b> Kids 6 and under are free</li></ul>
+<p class="act-links"><a href="https://www.alaskabg.org/hours" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="campbell-creek-science-center" data-area="anchorage" data-setting="both" data-free="no" data-kids="yes" data-seasons="winter summer" data-winter="open">
+<h3>Campbell Creek Science Center &amp; Campbell Tract</h3>
+<p class="act-where">Anchorage · Campbell Tract, off Elmore Road near 68th Avenue, Anchorage</p>
+<p class="act-tags"><span class="pill cat">Trails &amp; parks</span><span class="pill cat">Wildlife &amp; nature</span><span class="pill act-pill-season">Year-round</span></p>
+<p>A BLM science center inside the 730-acre Campbell Tract, which has more than 25 miles of trails for walking, biking or cross-country skiing.</p>
+<ul class="act-facts"><li><b>Setting:</b> Indoor & outdoor</li><li><b>Hours:</b> Center: Monday–Friday 9 AM–4 PM, closed federal holidays. Gate: Monday–Friday 8 AM–5 PM.</li><li><b>Kids:</b> A self-guided trail quest with map and clues; a model beaver lodge children can crawl through</li><li class="act-safety"><b>Safety:</b> Pathways around the building can get icy in winter.</li></ul>
+<p class="act-links"><a href="https://www.blm.gov/learn/interpretive-centers/campbell-creek-science-center" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="tony-knowles-coastal-trail" data-area="anchorage" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3>Tony Knowles Coastal Trail</h3>
+<p class="act-where">Anchorage · Starts near downtown Anchorage and ends at the Kincaid Park chalet</p>
+<p class="act-tags"><span class="pill cat">Trails &amp; parks</span><span class="pill cat">Scenic drives &amp; viewpoints</span><span class="pill act-pill-season">Year-round</span></p>
+<p>An 11-mile paved trail along Cook Inlet from downtown to Kincaid Park, open all year for walks, runs, skiing and winter biking.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li class="act-safety"><b>Safety:</b> Stay off the tidal flats, where the mud and fast tides are dangerous, and watch for moose and bears.</li></ul>
+<p class="act-links"><a href="https://anchoragecoastaltrail.com/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="westchester-lagoon" data-area="anchorage" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="check">
+<h3>Westchester Lagoon</h3>
+<p class="act-where">Anchorage · Margaret Eagan Sullivan Park, 1824 W 15th Avenue, Anchorage</p>
+<p class="act-tags"><span class="pill cat">Skiing, sledding &amp; skating</span><span class="pill cat">Wildlife &amp; nature</span><span class="pill act-pill-season">Year-round (skating depends on ice)</span><span class="pill act-pill-check">Check conditions</span></p>
+<p>A lagoon near downtown for birding and walks, and Anchorage&#x27;s best-known outdoor skating spot once the city is maintaining the ice.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li class="act-safety"><b>Safety:</b> Only skate on the lagoon when the city&#x27;s Winter Maintenance page lists it as maintained and in condition.</li></ul>
+<p class="act-links"><a href="https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php" rel="noopener" target="_blank">Official page</a> · <a href="/guides/ice-skating/">Ice skating guide</a></p>
+</li>
+<li class="act-card" id="kincaid-park" data-area="anchorage" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3>Kincaid Park</h3>
+<p class="act-where">Anchorage · End of Raspberry Road, west Anchorage</p>
+<p class="act-tags"><span class="pill cat">Skiing, sledding &amp; skating</span><span class="pill cat">Trails &amp; parks</span><span class="pill act-pill-season">Year-round</span></p>
+<p>1,400 acres of woods in west Anchorage with a major cross-country ski trail network, a long sledding slope and some of the city&#x27;s best moose viewing.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li class="act-safety"><b>Safety:</b> Moose live in the park; give them plenty of room.</li></ul>
+<p class="act-links"><a href="https://anchoragenordicski.com/trails/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="point-woronzof" data-area="anchorage" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3>Point Woronzof</h3>
+<p class="act-where">Anchorage · End of Point Woronzof Road, west Anchorage</p>
+<p class="act-tags"><span class="pill cat">Scenic drives &amp; viewpoints</span><span class="pill cat">Wildlife &amp; nature</span><span class="pill act-pill-season">Year-round</span></p>
+<p>A bluff overlook on Cook Inlet near the airport for sunsets, plane watching, ravens and one of the most reliable moose spots in town.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li class="act-safety"><b>Safety:</b> Approach the bluff edge carefully; it&#x27;s a long fall to the bottom.</li></ul>
+<p class="act-links"><a href="https://www.adfg.alaska.gov/index.cfm?adfg=viewinglocations.pointworonzof" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="kincaid-point-campbell-trail" data-area="anchorage" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3>Kincaid Park to Point Campbell trail</h3>
+<p class="act-where">Anchorage · Kincaid Park chalet, end of Raspberry Road</p>
+<p class="act-tags"><span class="pill cat">Trails &amp; parks</span><span class="pill cat">Wildlife &amp; nature</span><span class="pill act-pill-season">Year-round</span></p>
+<p>About an hour&#x27;s walk from the Kincaid chalet along the bluff to Point Campbell, with views of Cook Inlet and Mount Susitna.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li class="act-safety"><b>Safety:</b> The short path down to the beach can be slippery, and blind corners can hide bikers.</li></ul>
+<p class="act-links"><a href="https://www.adfg.alaska.gov/index.cfm?adfg=viewinglocations.trailtopointcampbell" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="ship-creek-hatchery" data-area="anchorage" data-setting="both" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3>Ship Creek &amp; the William Jack Hernandez Hatchery</h3>
+<p class="act-where">Anchorage · Corner of Reeve Boulevard and Post Road, Anchorage</p>
+<p class="act-tags"><span class="pill cat">Wildlife &amp; nature</span><span class="pill act-pill-season">Year-round (salmon in summer)</span></p>
+<p>Walk through the public visitor corridor of the state fish hatchery near downtown, and look for hardy winter ducks on the pond outside.</p>
+<ul class="act-facts"><li><b>Setting:</b> Indoor & outdoor</li><li><b>Hours:</b> Hatchery visitor corridor: 8 AM–4 PM.</li><li class="act-safety"><b>Safety:</b> Never walk on the mudflats: tides move fast and the mud can trap people.</li></ul>
+<p class="act-links"><a href="https://www.adfg.alaska.gov/index.cfm?adfg=viewinglocations.shipcreek" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="flattop-mountain" data-area="anchorage" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="summer" data-winter="closed">
+<h3>Flattop Mountain</h3>
+<p class="act-where">Anchorage · Glen Alps Trailhead, Upper Huffman Road, Anchorage</p>
+<p class="act-tags"><span class="pill cat">Trails &amp; parks</span><span class="pill act-pill-season">Summer hike (winter is for experienced, equipped parties)</span></p>
+<p>The most-climbed peak in Alaska, a steep 1.5-mile trail from Glen Alps with views over Anchorage, Cook Inlet and the Alaska Range.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Cost:</b> $5 parking at Glen Alps trailhead</li><li><b>Getting there:</b> Glen Alps trailhead on the Hillside</li><li class="act-safety"><b>Safety:</b> Steep, with some scrambling; falls have caused injuries and deaths, and hikers above can knock down rocks.</li></ul>
+<p class="act-links"><a href="https://dnr.alaska.gov/parks/aspunits/chugach/recops.htm" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="glen-alps-overlook" data-area="anchorage" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3>Glen Alps overlook trail</h3>
+<p class="act-where">Anchorage · Glen Alps Trailhead, Upper Huffman Road, Anchorage</p>
+<p class="act-tags"><span class="pill cat">Scenic drives &amp; viewpoints</span><span class="pill cat">Trails &amp; parks</span><span class="pill act-pill-season">Year-round</span></p>
+<p>An easy quarter-mile loop at Glen Alps with a viewing deck over Anchorage, the Alaska Range and Cook Inlet, good for sunsets.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Cost:</b> $5 parking at Glen Alps trailhead</li></ul>
+<p class="act-links"><a href="https://dnr.alaska.gov/parks/aspunits/chugach/recops.htm" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="potter-marsh" data-area="anchorage" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3><a href="/activities/potter-marsh/">Potter Marsh boardwalk</a></h3>
+<p class="act-where">Anchorage · Seward Highway, just past the Rabbit Creek exit, south Anchorage</p>
+<p class="act-tags"><span class="pill cat">Wildlife &amp; nature</span><span class="pill cat">Scenic drives &amp; viewpoints</span><span class="pill act-pill-season">Year-round (most birds April–September)</span></p>
+<p>A 1,550-foot boardwalk through a marsh at the south edge of Anchorage, with Turnagain Arm views and moose year-round.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Getting there:</b> About 15 minutes south of downtown, per ADF&amp;G</li><li class="act-safety"><b>Safety:</b> Dress for cool, windy weather, and don&#x27;t leave valuables visible in a parked car.</li></ul>
+<p class="act-links"><a href="/activities/potter-marsh/">More about Potter Marsh boardwalk</a> · <a href="https://www.adfg.alaska.gov/index.cfm?adfg=viewinglocations.pottermarsh" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="anchorage-sledding-hills" data-area="anchorage" data-setting="outdoor" data-free="yes" data-kids="yes" data-seasons="winter" data-winter="open">
+<h3>Neighborhood sledding hills</h3>
+<p class="act-where">Anchorage · Balto Seppala Park, Russian Jack Springs Park, Kincaid Park and the Service High School hill</p>
+<p class="act-tags"><span class="pill cat">Skiing, sledding &amp; skating</span><span class="pill act-pill-season">Winter</span><span class="pill">Free</span></p>
+<p>Free sledding hills around town, from gentle slopes for young kids to the short, steep run by Service High School.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Cost:</b> Free; bring your own sled</li><li><b>Kids:</b> Visit Anchorage lists gentle hills for young sledders, such as Balto Seppala Park and Russian Jack Springs Park</li></ul>
+<p class="act-links"><a href="https://www.anchorage.net/blog/post/top-spots-for-sledding-in-anchorage/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="hilltop-ski-area" data-area="anchorage" data-setting="outdoor" data-free="no" data-kids="yes" data-seasons="winter" data-winter="open">
+<h3>Hilltop Ski Area</h3>
+<p class="act-where">Anchorage · 7015 Abbott Road, Anchorage</p>
+<p class="act-tags"><span class="pill cat">Skiing, sledding &amp; skating</span><span class="pill act-pill-season">Winter</span></p>
+<p>A nonprofit ski and snowboard hill on the Anchorage Hillside, with night skiing and a terrain park.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Cost:</b> Day tickets start at $45–$60 depending on time and age; free child lift ticket for age 6 and under with a full-price adult ticket</li><li><b>Hours:</b> Winter break holiday hours: Monday–Saturday 9 AM–8 PM; Sunday 9 AM–5 PM. Closed Christmas Day.</li><li><b>Kids:</b> Free child lift ticket for age 6 and under with a full-price adult ticket</li></ul>
+<p class="act-links"><a href="https://www.hilltopskiarea.org/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="arctic-valley-tubing" data-area="anchorage" data-setting="outdoor" data-free="no" data-kids="yes" data-seasons="winter" data-winter="open">
+<h3><a href="/activities/arctic-valley-tubing/">Arctic Valley tube park</a></h3>
+<p class="act-where">Anchorage · 18800 Arctic Valley Road, Anchorage</p>
+<p class="act-tags"><span class="pill cat">Skiing, sledding &amp; skating</span><span class="pill act-pill-season">Winter</span></p>
+<p>A snow tubing park at the ski area up Arctic Valley Road, with 90-minute sessions Thursday through Sunday.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Cost:</b> $29 per 90-minute session</li><li><b>Hours:</b> Open for the 2026–27 season, through April 10, 2027. Thursday–Sunday, sessions from 11:30 AM (weekends) or 1:30 PM.</li><li><b>Kids:</b> Arctic Valley calls tubing a way to get yourself and your kids outside</li><li><b>Getting there:</b> Arctic Valley Road; Visit Anchorage says the drive needs four-wheel drive or studded tires in winter</li></ul>
+<p class="act-links"><a href="/activities/arctic-valley-tubing/">More about Arctic Valley tube park</a> · <a href="https://arcticvalley.org/tubing/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="arctic-valley-skiing" data-area="anchorage" data-setting="outdoor" data-free="no" data-kids="yes" data-seasons="winter" data-winter="open">
+<h3>Arctic Valley skiing &amp; snowboarding</h3>
+<p class="act-where">Anchorage · 18800 Arctic Valley Road, Anchorage</p>
+<p class="act-tags"><span class="pill cat">Skiing, sledding &amp; skating</span><span class="pill act-pill-season">Winter</span></p>
+<p>A local ski area in the Chugach Mountains above Anchorage, open weekends plus some school holidays.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Cost:</b> Weekend full-day adult lift ticket $69; kids 6–12 $46; under 6 free</li><li><b>Hours:</b> Saturdays and Sundays, plus some school holidays; Thursdays and Fridays from March through mid-April.</li><li><b>Kids:</b> Children under 6 ski free</li><li><b>Getting there:</b> Arctic Valley Road</li></ul>
+<p class="act-links"><a href="https://arcticvalley.org/winter/lift-rates-hours/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="nordic-ski-trails" data-area="anchorage" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter" data-winter="open">
+<h3>Groomed cross-country ski trails</h3>
+<p class="act-where">Anchorage · Kincaid Park, Hillside trails and Beach Lake (Chugiak)</p>
+<p class="act-tags"><span class="pill cat">Skiing, sledding &amp; skating</span><span class="pill act-pill-season">Winter</span></p>
+<p>The Nordic Skiing Association of Anchorage maintains more than 100 miles of ski trails, including Kincaid, Hillside and Beach Lake, and posts daily grooming updates.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li></ul>
+<p class="act-links"><a href="https://anchoragenordicski.com/trails/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="indoor-ice-arenas" data-area="anchorage" data-setting="indoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3>Indoor ice skating at city arenas</h3>
+<p class="act-where">Anchorage · Ben Boeke Ice Arena, 334 E 16th Ave; Dempsey Anderson Ice Arena, 1741 W Northern Lights Blvd</p>
+<p class="act-tags"><span class="pill cat">Skiing, sledding &amp; skating</span><span class="pill cat">Indoor &amp; cold-day picks</span><span class="pill act-pill-season">Year-round (see schedule)</span></p>
+<p>Public and open skate sessions at Ben Boeke and Dempsey Anderson arenas, a good backup when outdoor ice isn&#x27;t ready.</p>
+<ul class="act-facts"><li><b>Setting:</b> Indoor</li><li><b>Hours:</b> Session times change daily; see the arena schedule.</li></ul>
+<p class="act-links"><a href="/guides/ice-skating/">Our ice skating guide</a></p>
+</li>
+<li class="act-card" id="alaska-rock-gym" data-area="anchorage" data-setting="indoor" data-free="no" data-kids="yes" data-seasons="winter summer" data-winter="open">
+<h3>Alaska Rock Gym</h3>
+<p class="act-where">Anchorage · 665 E 33rd Avenue, Anchorage</p>
+<p class="act-tags"><span class="pill cat">Climbing, bowling &amp; active fun</span><span class="pill cat">Indoor &amp; cold-day picks</span><span class="pill act-pill-season">Year-round</span></p>
+<p>An indoor climbing gym in midtown with bouldering and roped climbing, plus classes and youth programs.</p>
+<ul class="act-facts"><li><b>Setting:</b> Indoor</li><li><b>Cost:</b> Day pass $28 adults; $22 youth 17 and under; $17 everyone on Sundays. Shoe rental $8</li><li><b>Hours:</b> Monday–Friday 6 AM–10 PM; Saturday–Sunday 9 AM–9 PM. Holiday hours can differ.</li><li><b>Kids:</b> Youth day passes for 17 and under; youth supervision rules apply</li></ul>
+<p class="act-links"><a href="https://www.alaskarockgym.com/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="center-bowl" data-area="anchorage" data-setting="indoor" data-free="no" data-kids="yes" data-seasons="winter summer" data-winter="open">
+<h3>Center Bowl</h3>
+<p class="act-where">Anchorage · Anchorage</p>
+<p class="act-tags"><span class="pill cat">Climbing, bowling &amp; active fun</span><span class="pill cat">Indoor &amp; cold-day picks</span><span class="pill act-pill-season">Year-round</span></p>
+<p>A bowling alley with open bowling every day and bumper lanes for kids.</p>
+<ul class="act-facts"><li><b>Setting:</b> Indoor</li><li><b>Cost:</b> $25 per lane per hour by day; $35 per lane per hour from 6 PM; shoe rental $6</li><li><b>Hours:</b> Open bowling noon–midnight daily, subject to lane availability during league play.</li><li><b>Kids:</b> Bumper lanes and small shoes for kids</li></ul>
+<p class="act-links"><a href="https://centerbowl.com/bowling/open-bowling/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="jewel-lake-bowl" data-area="anchorage" data-setting="indoor" data-free="no" data-kids="yes" data-seasons="winter summer" data-winter="open">
+<h3>Jewel Lake Bowl</h3>
+<p class="act-where">Anchorage · 8801 Jewel Lake Road, Anchorage</p>
+<p class="act-tags"><span class="pill cat">Climbing, bowling &amp; active fun</span><span class="pill cat">Indoor &amp; cold-day picks</span><span class="pill act-pill-season">Year-round</span></p>
+<p>A west Anchorage bowling center known for Extreme Bowling nights with a DJ and special effects.</p>
+<ul class="act-facts"><li><b>Setting:</b> Indoor</li><li><b>Hours:</b> Closed Dec 24 and Dec 25.</li><li><b>Kids:</b> Describes itself as bowling fun for the whole family</li></ul>
+<p class="act-links"><a href="https://www.jewellakebowl.com/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="fly-trampoline-park" data-area="anchorage" data-setting="indoor" data-free="no" data-kids="yes" data-seasons="winter summer" data-winter="open">
+<h3>Fly Trampoline Park (Anchorage South)</h3>
+<p class="act-where">Anchorage · 11051 O&#x27;Malley Centre Drive, Anchorage</p>
+<p class="act-tags"><span class="pill cat">Climbing, bowling &amp; active fun</span><span class="pill cat">Indoor &amp; cold-day picks</span><span class="pill act-pill-season">Year-round</span></p>
+<p>An indoor trampoline park with foam pits, a climbing wall, arcade games and toddler sessions.</p>
+<ul class="act-facts"><li><b>Setting:</b> Indoor</li><li><b>Hours:</b> Open jump: Monday, Wednesday, Friday, Saturday 10 AM–8 PM; Tuesday, Thursday, Sunday noon–8 PM.</li><li><b>Kids:</b> Toddler Time for ages 6 and under on Tuesday and Thursday mornings and Sunday mornings</li></ul>
+<p class="act-links"><a href="https://flytrampolinepark.com/anchorage-south/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="dimond-pool" data-area="anchorage" data-setting="indoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="unknown">
+<h3>Dimond Pool</h3>
+<p class="act-where">Anchorage · Anchorage</p>
+<p class="act-tags"><span class="pill cat">Climbing, bowling &amp; active fun</span><span class="pill cat">Indoor &amp; cold-day picks</span><span class="pill act-pill-season">Year-round (see schedule)</span><span class="pill act-pill-check">Call ahead for hours</span></p>
+<p>A city pool run by Anchorage Parks and Recreation; open swim times are posted on the city&#x27;s weekly schedule.</p>
+<ul class="act-facts"><li><b>Setting:</b> Indoor</li><li><b>Hours:</b> See the city&#x27;s Dimond Pool schedule.</li></ul>
+<p class="act-links"><a href="https://anc.apm.activecommunities.com/municipalityanchorage/calendars?onlineSiteId=0&amp;locale=en-US" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="aurora-winter-train" data-area="anchorage" data-setting="indoor" data-free="no" data-kids="no" data-seasons="winter" data-winter="open">
+<h3>Alaska Railroad Aurora Winter Train</h3>
+<p class="act-where">Anchorage · Anchorage depot</p>
+<p class="act-tags"><span class="pill cat">Tours &amp; rides</span><span class="pill cat">Scenic drives &amp; viewpoints</span><span class="pill act-pill-season">Winter weekends</span></p>
+<p>A weekend winter train from Anchorage north through Wasilla and Talkeetna toward Fairbanks, a scenic ride on days when the road trip feels long.</p>
+<ul class="act-facts"><li><b>Setting:</b> Indoor</li><li><b>Hours:</b> Northbound Saturdays and southbound Sundays, Sept 19, 2026 – May 9, 2027.</li><li><b>Getting there:</b> Departs from the Anchorage depot</li></ul>
+<p class="act-links"><a href="https://www.alaskarailroad.com/ride-a-train/schedules" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="eagle-river-nature-center" data-area="eagle-river-chugiak" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3><a href="/activities/eagle-river-nature-center/">Eagle River Nature Center</a></h3>
+<p class="act-where">Eagle River &amp; Chugiak · Mile 12, Eagle River Road, Eagle River</p>
+<p class="act-tags"><span class="pill cat">Trails &amp; parks</span><span class="pill cat">Wildlife &amp; nature</span><span class="pill act-pill-season">Year-round</span></p>
+<p>A log-cabin nature center at the end of Eagle River Road with year-round trails, from an easy ¾-mile nature loop to routes along the Eagle River.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Cost:</b> $5 per vehicle parking for non-members</li><li><b>Hours:</b> Trails are open year-round.</li><li><b>Getting there:</b> Mile 12 of Eagle River Road</li><li class="act-safety"><b>Safety:</b> Bear and moose country: make noise, carry bear spray and give moose a wide berth.</li></ul>
+<p class="act-links"><a href="/activities/eagle-river-nature-center/">More about Eagle River Nature Center</a> · <a href="https://www.ernc.org/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="thunderbird-falls" data-area="eagle-river-chugiak" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3>Thunderbird Falls Trail</h3>
+<p class="act-where">Eagle River &amp; Chugiak · Thunderbird Falls Trailhead, off the Glenn Highway at about Mile 25</p>
+<p class="act-tags"><span class="pill cat">Trails &amp; parks</span><span class="pill act-pill-season">Year-round</span></p>
+<p>An easy one-mile walk on rolling terrain with boardwalk sections to a view of the 200-foot Thunderbird Falls in Eklutna Canyon.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Cost:</b> $5 parking</li></ul>
+<p class="act-links"><a href="https://dnr.alaska.gov/parks/aspunits/chugach/recops.htm" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="eklutna-lake" data-area="eagle-river-chugiak" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3>Eklutna Lake</h3>
+<p class="act-where">Eagle River &amp; Chugiak · Eklutna Lake, Chugach State Park</p>
+<p class="act-tags"><span class="pill cat">Trails &amp; parks</span><span class="pill cat">Scenic drives &amp; viewpoints</span><span class="pill act-pill-season">Year-round</span></p>
+<p>A long turquoise lake in Chugach State Park with a lakeside trail, canyon walls and views toward Eklutna Glacier.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Cost:</b> $5 parking per calendar day</li><li><b>Getting there:</b> Ten miles from the Eklutna exit at Mile 26 of the Glenn Highway</li></ul>
+<p class="act-links"><a href="https://dnr.alaska.gov/parks/aspunits/chugach/recops.htm" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="beach-lake-ski-trails" data-area="eagle-river-chugiak" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter" data-winter="open">
+<h3>Beach Lake ski trails</h3>
+<p class="act-where">Eagle River &amp; Chugiak · Beach Lake, Chugiak</p>
+<p class="act-tags"><span class="pill cat">Skiing, sledding &amp; skating</span><span class="pill act-pill-season">Winter</span></p>
+<p>Cross-country ski trails in Chugiak groomed by the Nordic Skiing Association of Anchorage, with classic track and a lake loop.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li></ul>
+<p class="act-links"><a href="https://anchoragenordicski.com/trails/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="alyeska-tram" data-area="girdwood" data-setting="both" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="unknown">
+<h3><a href="/activities/alyeska-aerial-tram/">Alyeska Aerial Tram</a></h3>
+<p class="act-where">Girdwood &amp; Turnagain Arm · Hotel Alyeska, 1000 Arlberg Avenue, Girdwood</p>
+<p class="act-tags"><span class="pill cat">Tours &amp; rides</span><span class="pill cat">Scenic drives &amp; viewpoints</span><span class="pill act-pill-season">Winter and summer</span><span class="pill act-pill-check">Call ahead for hours</span></p>
+<p>A scenic tram ride from Hotel Alyeska up to 2,334 feet on Mount Alyeska, with views over Turnagain Arm and hanging glaciers.</p>
+<ul class="act-facts"><li><b>Setting:</b> Indoor & outdoor</li><li><b>Hours:</b> Check the resort for today&#x27;s tram hours.</li><li><b>Getting there:</b> About 45 minutes from Anchorage, per Visit Girdwood</li></ul>
+<p class="act-links"><a href="/activities/alyeska-aerial-tram/">More about Alyeska Aerial Tram</a> · <a href="https://www.alyeskaresort.com/product/winter-aerial-tram/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="winner-creek-trail" data-area="girdwood" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3>Winner Creek Trail &amp; gorge</h3>
+<p class="act-where">Girdwood &amp; Turnagain Arm · Trailhead behind the Alyeska tram base, Girdwood</p>
+<p class="act-tags"><span class="pill cat">Trails &amp; parks</span><span class="pill act-pill-season">Year-round</span></p>
+<p>A forest trail from Alyeska through Winner Creek Gorge, part of the Iditarod National Historic Trail.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Hours:</b> The hand tram over the gorge is closed.</li></ul>
+<p class="act-links"><a href="https://www.fs.usda.gov/r10/chugach/recreation/winner-creek-gorge-inht" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="girdwood-nordic-trails" data-area="girdwood" data-setting="outdoor" data-free="no" data-kids="yes" data-seasons="winter" data-winter="open">
+<h3>Girdwood groomed trails</h3>
+<p class="act-where">Girdwood &amp; Turnagain Arm · Moose Meadows / Arlberg area, Girdwood</p>
+<p class="act-tags"><span class="pill cat">Skiing, sledding &amp; skating</span><span class="pill cat">Trails &amp; parks</span><span class="pill act-pill-season">Winter</span></p>
+<p>Groomed multi-use trails such as Moose Meadows and Stumpy, used for skiing, walking and sledding in winter.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Kids:</b> Visit Girdwood describes the maintained trails as a winter escape for all ages</li></ul>
+<p class="act-links"><a href="https://www.visitgirdwood.com/explore/nordic-skiing-in-girdwood" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="alaska-wildlife-conservation-center" data-area="girdwood" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3><a href="/activities/alaska-wildlife-conservation-center/">Alaska Wildlife Conservation Center</a></h3>
+<p class="act-where">Girdwood &amp; Turnagain Arm · Mile 79 Seward Highway, Portage</p>
+<p class="act-tags"><span class="pill cat">Wildlife &amp; nature</span><span class="pill act-pill-season">Year-round (winter days limited)</span></p>
+<p>A wildlife sanctuary in Portage Valley where you can see moose, musk oxen, bears and wood bison along a 1.5-mile loop you can walk, bike or drive.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Cost:</b> $30 ages 13 and up; $28 with Alaska ID; $26 youth 4–12; free age 3 and under</li><li><b>Hours:</b> December and January: Friday–Monday 10 AM–4 PM, last entry 3 PM. Closed Christmas Eve, Christmas Day and New Year&#x27;s Day. Extra open days Dec 29–31, 2026.</li><li><b>Getting there:</b> About 47 miles south of Anchorage on the Seward Highway</li></ul>
+<p class="act-links"><a href="/activities/alaska-wildlife-conservation-center/">More about Alaska Wildlife Conservation Center</a> · <a href="https://alaskawildlife.org/visit/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="beluga-point" data-area="girdwood" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3><a href="/activities/beluga-point/">Beluga Point</a></h3>
+<p class="act-where">Girdwood &amp; Turnagain Arm · Seward Highway Mile 110.5</p>
+<p class="act-tags"><span class="pill cat">Scenic drives &amp; viewpoints</span><span class="pill cat">Wildlife &amp; nature</span><span class="pill act-pill-season">Year-round (belugas mostly mid-July–August)</span></p>
+<p>A rocky point on Turnagain Arm with paved parking, spotting scopes and interpretive signs, named for the white whales seen in summer.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Getting there:</b> Seward Highway Mile 110.5</li><li class="act-safety"><b>Safety:</b> Stay on the designated paths and never walk onto the mudflats.</li></ul>
+<p class="act-links"><a href="/activities/beluga-point/">More about Beluga Point</a> · <a href="https://www.adfg.alaska.gov/index.cfm?adfg=viewinglocations.belugapoint" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="windy-corner" data-area="girdwood" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3><a href="/activities/windy-corner/">Windy Corner Dall sheep</a></h3>
+<p class="act-where">Girdwood &amp; Turnagain Arm · Seward Highway Mile 106</p>
+<p class="act-tags"><span class="pill cat">Scenic drives &amp; viewpoints</span><span class="pill cat">Wildlife &amp; nature</span><span class="pill act-pill-season">Year-round</span></p>
+<p>A stretch of the Seward Highway where Dall sheep gather close to the road at a mineral lick, often on the cliffs above.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Getting there:</b> Seward Highway Mile 106</li><li class="act-safety"><b>Safety:</b> Don&#x27;t park on the highway shoulder; use the turnouts and stay off the road.</li></ul>
+<p class="act-links"><a href="/activities/windy-corner/">More about Windy Corner Dall sheep</a> · <a href="https://www.adfg.alaska.gov/index.cfm?adfg=viewinglocations.windycorner" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="seward-highway-turnagain-arm" data-area="girdwood" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3>Seward Highway along Turnagain Arm</h3>
+<p class="act-where">Girdwood &amp; Turnagain Arm · Seward Highway south of Anchorage</p>
+<p class="act-tags"><span class="pill cat">Scenic drives &amp; viewpoints</span><span class="pill act-pill-season">Year-round</span></p>
+<p>The scenic drive south from Anchorage along Turnagain Arm, passing Potter Marsh, Windy Corner, Beluga Point and Girdwood.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Getting there:</b> Yes, this is a drive</li><li class="act-safety"><b>Safety:</b> Use turnouts instead of stopping on the shoulder, and watch for ice on the road in winter.</li></ul>
+<p class="act-links"><a href="https://www.adfg.alaska.gov/index.cfm?adfg=viewinglocations.windycorner" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="begich-boggs-visitor-center" data-area="girdwood" data-setting="indoor" data-free="no" data-kids="no" data-seasons="summer" data-winter="closed">
+<h3>Begich, Boggs Visitor Center</h3>
+<p class="act-where">Girdwood &amp; Turnagain Arm · Portage Glacier Road, Portage</p>
+<p class="act-tags"><span class="pill cat">Museums &amp; culture</span><span class="pill act-pill-season">Summer (closed in winter)</span></p>
+<p>The Forest Service visitor center in Portage Valley, built on the moraine left by Portage Glacier, with exhibits on the valley&#x27;s ecosystems.</p>
+<ul class="act-facts"><li><b>Setting:</b> Indoor</li><li><b>Hours:</b> Closed during the winter season.</li><li><b>Getting there:</b> Portage Glacier Road</li></ul>
+<p class="act-links"><a href="https://www.fs.usda.gov/r10/chugach/recreation/begich-boggs-visitor-center" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="portage-glacier-cruise" data-area="girdwood" data-setting="both" data-free="no" data-kids="yes" data-seasons="summer" data-winter="closed">
+<h3>Portage Glacier cruise</h3>
+<p class="act-where">Girdwood &amp; Turnagain Arm · Portage Lake, Portage</p>
+<p class="act-tags"><span class="pill cat">Tours &amp; rides</span><span class="pill act-pill-season">Summer (mid-May to mid-September)</span></p>
+<p>A one-hour boat trip across Portage Lake to the face of Portage Glacier, in a heated cabin with an open top deck.</p>
+<ul class="act-facts"><li><b>Setting:</b> Indoor & outdoor</li><li><b>Cost:</b> From $54–$64 for the one-hour cruise</li><li><b>Hours:</b> Five daily departures from mid-May through mid-September.</li><li><b>Kids:</b> The operator calls it an easy, family-friendly format</li></ul>
+<p class="act-links"><a href="https://portageglaciercruises.com/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="musk-ox-farm" data-area="matsu" data-setting="outdoor" data-free="no" data-kids="yes" data-seasons="winter summer" data-winter="open">
+<h3><a href="/activities/musk-ox-farm/">Musk Ox Farm</a></h3>
+<p class="act-where">Mat-Su Valley · 12850 E Archie Road, Palmer</p>
+<p class="act-tags"><span class="pill cat">Wildlife &amp; nature</span><span class="pill cat">Tours &amp; rides</span><span class="pill act-pill-season">Year-round · closed Mon &amp; Tue in winter</span></p>
+<p>A nonprofit farm near Palmer with a herd of more than 70 musk oxen, seen on 45-minute guided walking tours all year.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Cost:</b> Guided tour $16 adults; $14 seniors; $8 kids 5–17; free under 5</li><li><b>Hours:</b> November–December: Wednesday–Friday noon–5 PM; Saturday–Sunday 11 AM–5 PM; last tour 3 PM. Closed Mondays and Tuesdays.</li><li><b>Kids:</b> Kids&#x27; tour prices for ages 5–17; under 5 free</li><li><b>Getting there:</b> About a 50-minute drive from downtown Anchorage, per the farm</li></ul>
+<p class="act-links"><a href="/activities/musk-ox-farm/">More about Musk Ox Farm</a> · <a href="https://www.muskoxfarm.org/" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="independence-mine" data-area="matsu" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3><a href="/activities/independence-mine/">Independence Mine State Historical Park</a></h3>
+<p class="act-where">Mat-Su Valley · Mile 17.3 Hatcher Pass Road, Palmer</p>
+<p class="act-tags"><span class="pill cat">Trails &amp; parks</span><span class="pill cat">Scenic drives &amp; viewpoints</span><span class="pill act-pill-season">Year-round (winter access on foot or skis)</span></p>
+<p>Buildings from one of Alaska&#x27;s largest gold mining camps, high in Hatcher Pass, with winter trails for skiing and snowshoeing.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Cost:</b> $5 parking</li><li><b>Hours:</b> The last mile of road to the mine is not open in winter; park below and continue on foot or skis.</li><li><b>Getting there:</b> Four-wheel drive recommended in winter, per State Parks</li><li class="act-safety"><b>Safety:</b> Hatcher Pass is avalanche country in winter; check current avalanche conditions before heading out on trails.</li></ul>
+<p class="act-links"><a href="/activities/independence-mine/">More about Independence Mine State Historical Park</a> · <a href="https://dnr.alaska.gov/parks/aspunits/matsu/indepmineshp.htm" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="hatcher-pass" data-area="matsu" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3>Hatcher Pass</h3>
+<p class="act-where">Mat-Su Valley · Hatcher Pass Road, north of Palmer</p>
+<p class="act-tags"><span class="pill cat">Scenic drives &amp; viewpoints</span><span class="pill cat">Skiing, sledding &amp; skating</span><span class="pill act-pill-season">Year-round (summit road closed in winter)</span></p>
+<p>A mountain pass in the Talkeetna Mountains for winter skiing, snowboarding, sledding and snowshoeing, reached from Palmer on the east side.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Hours:</b> The Palmer side road is open year-round except the last mile to Independence Mine in winter. The road over the summit is generally open only about July 1 to September 15.</li><li><b>Getting there:</b> About an hour and 20 minutes from Anchorage, per State Parks</li><li class="act-safety"><b>Safety:</b> Avalanche country in winter; check avalanche conditions before skiing or snowshoeing.</li></ul>
+<p class="act-links"><a href="https://dnr.alaska.gov/parks/aspunits/matsu/hatcherpassema.htm" rel="noopener" target="_blank">Official page</a></p>
+</li>
+<li class="act-card" id="palmer-hay-flats" data-area="matsu" data-setting="outdoor" data-free="no" data-kids="no" data-seasons="winter summer" data-winter="open">
+<h3>Palmer Hay Flats &amp; Reflections Lake tower</h3>
+<p class="act-where">Mat-Su Valley · Reflections Lake, Glenn Highway, Mat-Su Valley</p>
+<p class="act-tags"><span class="pill cat">Wildlife &amp; nature</span><span class="pill cat">Scenic drives &amp; viewpoints</span><span class="pill act-pill-season">Year-round (moose often seen in winter)</span></p>
+<p>A 28,000-acre wetland refuge at the head of Knik Arm, with a 35-foot viewing tower at Reflections Lake where moose are often spotted in winter.</p>
+<ul class="act-facts"><li><b>Setting:</b> Outdoor</li><li><b>Getting there:</b> Glenn Highway through the refuge</li></ul>
+<p class="act-links"><a href="https://www.adfg.alaska.gov/index.cfm?adfg=viewinglocations.palmerhayflats" rel="noopener" target="_blank">Official page</a></p>
+</li>
+</ul>
+<p class="act-empty" id="act-empty" hidden>No activities match those filters. Try Reset filters.</p>
+<p class="act-note">Winter status: places marked "Check conditions" or "Call ahead for hours" depend on ice, weather or posted hours. Summer-only places are hidden in the default winter view and show when you pick Summer or Any season.</p>
+<h2 id="more">Events, guides and maps</h2>
+<ul><li><a href="/">Weekly events calendar</a> and <a href="/this-weekend/">this weekend</a></li><li><a href="/things-to-do-in-anchorage/">Things to do in Anchorage</a>, including <a href="/free-things-to-do-in-anchorage/">free events</a>, <a href="/things-to-do-in-anchorage-with-kids/">events with kids</a> and <a href="/winter-things-to-do-in-anchorage/">winter events</a></li><li><a href="/guides/ice-skating/">Where to ice skate in Anchorage</a></li><li><a href="/guides/northern-lights/">Northern lights near Anchorage</a></li><li><a href="/holiday-lights/">Christmas lights map</a></li><li><a href="/guides/">All guides</a></li></ul>
+<h2 id="faq">Common questions</h2>
+<div class="guidefaq">
+<h3>What are some indoor activities in Anchorage?</h3>
+<p>Indoor picks on this list include the Anchorage Museum and its Discovery Center, the Alaska Aviation Museum, the Alaska Public Lands Information Center, the Loussac Library, Alaska Rock Gym, Center Bowl, Jewel Lake Bowl, Fly Trampoline Park and indoor ice arenas. In winter, the Alaska Native Heritage Center is open Monday through Friday.</p>
+<h3>What can I do in Anchorage in winter without a dated event?</h3>
+<p>Winter options that don&#x27;t depend on an event include groomed cross-country ski trails, neighborhood sledding hills, snow tubing at Arctic Valley, skiing at Hilltop and Arctic Valley, winter walks on trails such as the Eagle River Nature Center loops, wildlife stops along Turnagain Arm, and museums downtown. Outdoor ice skating depends on city ice conditions.</p>
+<h3>Are there free activities in Anchorage?</h3>
+<p>Yes. Free picks on this list include the Alaska Public Lands Information Center, the Loussac Library and neighborhood sledding hills, where you bring your own sled. Some places ask for a suggested donation, such as the Alaska Native Heritage Center in winter and the Alaska Botanical Garden&#x27;s winter daytime visits.</p>
+<h3>Where can I go near Anchorage for a day trip?</h3>
+<p>Nearby day trips on this list include the Eagle River Nature Center, Thunderbird Falls and Eklutna Lake toward Eagle River and Chugiak; the Alyeska Aerial Tram, Beluga Point, Windy Corner and the Alaska Wildlife Conservation Center along Turnagain Arm; and the Musk Ox Farm, Independence Mine, Hatcher Pass and Palmer Hay Flats in the Mat-Su Valley.</p>
+</div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="mark"><i></i>TODAY IN AK</span>
+    <p>Alaska events, all in one place.</p>
+    <div class="footsignup footsignup-slim" id="weekmail">
+    <div class="signup-grid">
+      <p class="signup-slim-line"><span class="k">Weekly email</span> Get the best Alaska events every Thursday.</p>
+      <div class="signup-action">
+        <!-- Newsletter embed is the Beehiiv v3 loader. Form id comes from beehiiv_form_id in data/site.json. -->
+    <div class="signupembed" id="footsignup">
+      <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="2e680f3e-5587-47b9-ac3c-01aea594638c"></script>
+      <noscript><p class="fine">Get the email at <a href="https://todays-newsletter-29fbf8.beehiiv.com" rel="noopener" target="_blank">todays-newsletter-29fbf8.beehiiv.com</a>.</p></noscript>
+    </div>
+        <p class="signup-text-link"><a class="signup-text-btn" href="/text-alerts/">I'd rather get a text <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      </div>
+    </div>
+  </div>
+    <p class="links"><a href="/">This week in Alaska</a><a href="/things-to-do-in-anchorage/">Things to do</a><a href="/this-weekend/">This weekend</a><a href="/guides/">Guides</a><a href="/holiday-events/">Holiday events</a><a href="/holiday-lights/">Holiday lights map</a><a href="/december/">December</a><a href="/submit/">Submit your event</a><a href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">Instagram · @todayinak</a><a href="https://www.facebook.com/profile.php?id=61595774151541" rel="noopener" target="_blank">Facebook</a><a href="/text-alerts/">Text-alert waitlist</a><a href="/advertise/">Advertise</a><a href="/privacy/">Privacy</a><a href="/affiliate-disclosure/">Affiliate disclosure</a><a href="/21-plus/">21+ Nights</a></p>
+    <p><b>Want your event featured?</b> <a href="/submit/">Submit it here</a>, or <a href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">DM @todayinak on Instagram</a>.</p>
+    <p class="fine">Most listings are free. Featured events are paid placements and are marked as Featured. Details, menus and hours change. Always check with the venue, organizer or truck before you go.</p>
+    
+  </div>
+</footer>
+<script data-goatcounter="https://todayinak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  var skip = /(?:^|\.)(instagram\.com|facebook\.com|todayinak\.com)$/i;
+  document.addEventListener("click", function(ev){
+    var a = ev.target.closest && ev.target.closest("a[href]");
+    if (!a || !window.goatcounter || !goatcounter.count) return;
+    var href = a.getAttribute("href") || "";
+    if (href.charAt(0) === "#" || href.indexOf("mailto:") === 0) return;
+    var host = "";
+    try { host = a.hostname || ""; } catch (err) { return; }
+    if (!host || host === location.hostname) return;
+    if (skip.test(host)) return;
+    var rel = a.getAttribute("rel") || "";
+    var name = a.getAttribute("data-count");
+    if (!name) {
+      name = (/\bsponsored\b/.test(rel) ? "affiliate-" : "out-") + host.replace(/^www\./, "");
+    }
+    goatcounter.count({
+      path: "/click/" + name,
+      title: (a.textContent || "").replace(/\s+/g, " ").trim().slice(0, 80),
+      event: true
+    });
+  }, true);
+})();
+</script>
+<script src="/assets/activities.js?v=d465d8db" defer></script>
+</body>
+</html>
