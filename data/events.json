@@ -404,7 +404,7 @@
    ],
    "start": "16:30",
    "end": "20:30",
-   "note": "Peak nightly light walk with ice luminarias, fire pits, kicksled trail and model train (closed Christmas Day and New Year's Day). Buy tickets ahead.",
+   "note": "Peak nightly light walk with ice luminarias, fire pits, kicksled trail and model train (closed Christmas Day and New Year's Day). Public voting in the Ice Sculpture Competition runs during the Jan 2 and 3 nights. Buy tickets ahead.",
    "url": "https://www.alaskabg.org/brighter-winter-nights"
   },
   {
@@ -1728,6 +1728,36 @@
    "url": "https://www.visitgirdwood.com/events/live-at-the-sitz-2-f6rs2-lkjef-8gzbp-2f9ha"
   },
   {
+   "id": "2027-01-01-raven-resolution-challenge",
+   "date": "2027-01-01",
+   "time": "Jan 1 to 31 (in-person Hour Challenge Jan 31 at 9 AM)",
+   "title": "Raven Resolution Challenge",
+   "category": "Sports",
+   "venue": "The Dome, 800 H St (in-person Hour Challenge); most challenges are done on your own",
+   "town": "Anchorage",
+   "price": "$75 most challenges; $85 Time Challenge; $20 in-person Hour Challenge",
+   "ages": "All ages",
+   "start": "00:00",
+   "note": "Skinny Raven Sports month-long challenge: walk, hike, jog, run, bike or ski toward a mileage, time or vertical goal during January, with an in-person Hour Challenge at The Dome on Jan 31.",
+   "url": "https://runsignup.com/Race/AK/Anchorage/SkinnyRavenResolutionChallenge"
+  },
+  {
+   "id": "2027-01-01-the-first-howl-trails-and-nog",
+   "date": "2027-01-01",
+   "time": "Trail race 10 AM; Nog Mile 1 PM",
+   "title": "The First Howl: Trails & Nog",
+   "category": "Sports",
+   "venue": "Crevasse Moraine Trailhead, Palmer",
+   "town": "Palmer",
+   "price": "$45 trails only; $20 Nog Mile only; $60 both (plus signup fees)",
+   "ages": "All ages",
+   "start": "10:00",
+   "end": "14:00",
+   "worth_the_drive": true,
+   "note": "Winter trail race on the Crevasse Moraine trails with a midway book hunt on each loop, followed by a festive Nog Mile. Runners under 14 must be with a registered adult. Online registration ends Dec 29 at 8 AM.",
+   "url": "https://runsignup.com/Race/Events/AK/Palmer/TheFirstHowl"
+  },
+  {
    "id": "2027-01-01-uaa-seawolves-hockey-vs-colorado-college-1st-responders-nigh",
    "date": "2027-01-01",
    "time": "3 PM",
@@ -2275,6 +2305,30 @@
    "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21708"
   },
   {
+   "id": "2027-01-10-brighter-winter-nights-january-weekends",
+   "date": "2027-01-09",
+   "time": "Sat & Sun 5–8 PM, Jan 9–31",
+   "title": "Brighter Winter Nights (January weekends)",
+   "category": "Seasonal",
+   "venue": "Alaska Botanical Garden, 4601 Campbell Airstrip Rd",
+   "town": "Anchorage",
+   "price": "$12; members and kids 6 and under free",
+   "ages": "All ages",
+   "extra_dates": [
+    "2027-01-10",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "start": "17:00",
+   "end": "20:00",
+   "note": "Lit garden walk with ice luminarias, fire pits, a kicksled trail and a model train. Tickets must be bought in advance. Bring your own mug.",
+   "url": "https://www.alaskabg.org/brighter-winter-nights"
+  },
+  {
    "id": "2027-01-09-uaa-basketball-doubleheader-vs-northwest-nazarene-and-wester",
    "date": "2027-01-09",
    "time": "Women 5:15 PM; men 7:30 PM",
@@ -2358,30 +2412,6 @@
    "end": "12:00",
    "note": "Quiet, self-directed drop-in hour in the atrium, first-floor galleries and Discovery Center. Under 18 with an adult.",
    "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=9sj6ev6oc89kpsp6307ot44bnc"
-  },
-  {
-   "id": "2027-01-10-brighter-winter-nights-january-weekends",
-   "date": "2027-01-09",
-   "time": "Sat & Sun 5–8 PM, Jan 9–31",
-   "title": "Brighter Winter Nights (January weekends)",
-   "category": "Seasonal",
-   "venue": "Alaska Botanical Garden, 4601 Campbell Airstrip Rd",
-   "town": "Anchorage",
-   "price": "$12; members and kids 6 and under free",
-   "ages": "All ages",
-   "extra_dates": [
-    "2027-01-10",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-30",
-    "2027-01-31"
-   ],
-   "start": "17:00",
-   "end": "20:00",
-   "note": "Lit garden walk with ice luminarias, fire pits, a kicksled trail and a model train. Tickets must be bought in advance. Bring your own mug.",
-   "url": "https://www.alaskabg.org/brighter-winter-nights"
   },
   {
    "id": "2027-01-11-early-literacy-games-at-loussac",
