@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "timezone_note": "All times are Alaska time (AKDT through Sat Oct 31, AKST from Sun Nov 1).",
  "disclaimer": "Details can change. Check with the organizer before you go.",
  "events": [
@@ -615,23 +615,6 @@
    "url": "https://www.visitgirdwood.com/events/letters-to-santa-hotel-alyeska"
   },
   {
-   "id": "2026-12-20-holiday-film-national-lampoons-christmas-vacation-pg-13",
-   "date": "2026-12-20",
-   "time": "Tue Dec 22 4 PM",
-   "title": "Holiday Film: National Lampoon's Christmas Vacation (PG-13)",
-   "category": "Other",
-   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
-   "town": "Anchorage",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "extra_dates": [
-    "2026-12-22"
-   ],
-   "start": "19:00",
-   "note": "Rated PG-13. Under 21 must sit with a parent or guardian in the main theater.",
-   "url": "https://beartooththeatre.filmbot.com/movies/national-lampoons-christmas-vacation/"
-  },
-  {
    "id": "2026-12-21-alaska-native-heritage-center-holiday-sale",
    "date": "2026-12-21",
    "time": "10 AM",
@@ -707,93 +690,6 @@
    "end": "15:30",
    "note": "Two-day STEAM winter break camp for ages 7–9. Drop-off starts 8:30 AM, pickup until 4:30 PM. Registration required.",
    "url": "https://www.anchoragemuseum.org/programs/family-youth-homeschool/camps-workshops/"
-  },
-  {
-   "id": "2026-12-22-color-storytime-at-muldoon-library",
-   "date": "2026-12-22",
-   "time": "10:30 AM",
-   "title": "Color Storytime at Muldoon Library",
-   "category": "Family & Outdoors",
-   "venue": "Muldoon Library, 1251 Muldoon Rd",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "10:30",
-   "end": "11:30",
-   "note": "Three stories celebrating color, for preschoolers and families.",
-   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21251"
-  },
-  {
-   "id": "2026-12-22-holiday-film-the-polar-express-g",
-   "date": "2026-12-22",
-   "time": "1 PM",
-   "title": "Holiday Film: The Polar Express (G)",
-   "category": "Family & Outdoors",
-   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
-   "town": "Anchorage",
-   "price": "$8 general; $7 ages 12 & under, seniors 65+, students",
-   "ages": "All ages",
-   "start": "13:00",
-   "note": "Afternoon family screening. Under 21 must sit with a parent or guardian in the main theater.",
-   "url": "https://beartooththeatre.filmbot.com/movies/the-polar-express/"
-  },
-  {
-   "id": "2026-12-22-puppet-show-the-north-star-express",
-   "date": "2026-12-22",
-   "time": "2 PM & 4 PM shows",
-   "title": "Puppet Show: The North Star Express",
-   "category": "Family & Outdoors",
-   "venue": "Wasilla Public Library, 500 N. Crusey St.",
-   "town": "Wasilla",
-   "price": "Free (tickets required at Children's Desk)",
-   "ages": "All ages",
-   "start": "14:00",
-   "end": "17:00",
-   "note": "Krambambuli Puppet Theatre holiday marionette show; two performances at 2 PM and 4 PM. Free tickets required at the Children's Desk.",
-   "url": "https://www.cityofwasilla.gov/Calendar.aspx?EID=1289"
-  },
-  {
-   "id": "2026-12-22-teen-crafternoon-gingerbread-man-paper-garland-at-loussac",
-   "date": "2026-12-22",
-   "time": "3 PM",
-   "title": "Teen Crafternoon: Gingerbread Man Paper Garland at Loussac",
-   "category": "Make & Taste",
-   "venue": "Z.J. Loussac Library, 3600 Denali St",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "Ages not listed",
-   "start": "15:00",
-   "note": "Craft afternoon for teens.",
-   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21138"
-  },
-  {
-   "id": "2026-12-22-tuesday-crafts-clothespin-toys-at-muldoon-library",
-   "date": "2026-12-22",
-   "time": "4:30 PM",
-   "title": "Tuesday Crafts: Clothespin Toys at Muldoon Library",
-   "category": "Make & Taste",
-   "venue": "Muldoon Library, 1251 Muldoon Rd",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "16:30",
-   "end": "17:30",
-   "note": "Ideal for ages 8+ with a caregiver; all welcome and supplies provided.",
-   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21247"
-  },
-  {
-   "id": "2026-12-22-ladies-barflies-fly-tying-night-at-odd-man-rush",
-   "date": "2026-12-22",
-   "time": "6 PM",
-   "title": "Ladies' Barflies Fly Tying Night at Odd Man Rush",
-   "category": "Make & Taste",
-   "venue": "Odd Man Rush Brewing, 11620 Old Glenn Hwy",
-   "town": "Eagle River",
-   "price": "Free",
-   "ages": "Ages not listed (brewery tasting room)",
-   "start": "18:00",
-   "note": "Women's fly-tying night; beginners welcome and materials available.",
-   "url": "https://www.oddmanrushbrewing.com/events"
   },
   {
    "id": "2026-12-23-make-your-sticker-contest-entry-at-loussac",
@@ -894,20 +790,6 @@
    "start": "18:00",
    "note": "Santa rolls through town on a fire truck, ending at Alyeska Resort.",
    "url": "https://www.visitgirdwood.com/events/santa-fire-truck-parade-in-girdwood"
-  },
-  {
-   "id": "2026-12-23-candlelight-christmas-classics-at-49th-state-brewing",
-   "date": "2026-12-23",
-   "time": "6:30 PM",
-   "title": "Candlelight: Christmas Classics at 49th State Brewing",
-   "category": "Music",
-   "venue": "49th State Brewing, 717 W 3rd Ave",
-   "town": "Anchorage",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "start": "18:30",
-   "note": "String quartet plays Christmas classics by candlelight.",
-   "url": "https://www.49thstatebrewing.com/calendar/cndlelight-christmas-classics/"
   },
   {
    "id": "2026-12-23-frosty-film-fest-at-hotel-alyeska",
@@ -2519,6 +2401,26 @@
    "end": "19:00",
    "note": "Two-hour restorative yoga mini-retreat with gentle movement, breathwork, guided meditation, a seasonal ritual and a take-home gift. Limited to 8 people. Registration required. Optional Reiki and mindful touch are available and always consent-based. No yoga experience needed.",
    "url": "https://momence.com/Yoga-Om-Alaska/Yogassage-/147821765"
+  },
+  {
+   "id": "2026-12-23-fun-and-crafts-for-kids-at-the-gateway",
+   "date": "2026-12-23",
+   "time": "11:30 AM",
+   "title": "Fun and Crafts for Kids at the Gateway",
+   "category": "Family & Outdoors",
+   "venue": "Gateway Visitor Center, 2764 S East Matanuska Spur Rd",
+   "town": "Palmer",
+   "price": "Free",
+   "ages": "All ages",
+   "extra_dates": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "start": "11:30",
+   "end": "13:30",
+   "note": "Winter break games, crafts and movies, with a different activity each day. A parent needs to stay the whole time. Bring a lunch if you like.",
+   "url": "https://www.thematsualaska.com/event/kids-fun-and-craft-days-at-the-gateway/"
   }
  ],
  "running_label": "Running now",
