@@ -134,10 +134,458 @@ two.parentNode.insertBefore(twenty, two);
 
 <main>
 <section class="sec wrap">
-  <p class="eyebrow">Tell us what's on</p>
+  <p class="eyebrow">Share your event</p>
   <h2>Hosting something fun in Alaska?</h2>
-  <p class="lede">Tell us about it. A basic listing is free. If you want a little extra room — at the top of your day on the site, and in a @todayinak Story — that's Featured, for $30. Featured Plus is $60, with Stories on two days.</p>
+  <p class="lede">Tell us about it. A basic listing is free. If you want a little extra room at the top of your day on the site, and in a @todayinak Story, that's Featured, for $30. Featured Plus is $60, with Stories on two days.</p>
 
+<style>
+/* On-page event form (draft). Scoped to .evform2 so other pages are unaffected. */
+.evform2{margin:8px 0 18px;padding:20px 16px 18px;border:1.5px solid var(--line);border-radius:var(--slab);background:var(--card);max-width:46rem}
+.evform2 .req-note{margin:0 0 16px;color:var(--gray);font-size:14px}
+.evform2 .fgrid{display:grid;gap:16px}
+.evform2 .f{margin:0;min-width:0}
+.evform2 label.lbl,.evform2 legend.lbl{display:block;font:600 15px/1.3 Inter,sans-serif;color:var(--white);margin:0 0 6px;padding:0}
+.evform2 .opt{font-weight:400;color:var(--gray);font-size:13.5px}
+.evform2 .hint{display:block;margin:5px 0 0;color:var(--gray);font-size:13.5px;line-height:1.4}
+.evform2 input[type="text"],.evform2 input[type="email"],.evform2 input[type="url"],.evform2 input[type="date"],.evform2 input[type="time"],.evform2 select,.evform2 textarea{
+  font:16px/1.4 Inter,sans-serif;padding:13px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--navy2);color:var(--white);width:100%;max-width:100%;min-height:48px}
+.evform2 textarea{resize:vertical;min-height:6.5rem}
+.evform2 input:focus-visible,.evform2 select:focus-visible,.evform2 textarea:focus-visible,.evform2 summary:focus-visible,.evform2 button:focus-visible,.evform2 .chip input:focus-visible+span{
+  outline:3px solid var(--green);outline-offset:2px}
+.evform2 fieldset{border:0;margin:0;padding:0;min-width:0}
+.evform2 .chips-pick{display:flex;flex-wrap:wrap;gap:8px}
+.evform2 .chip-pick{position:relative;display:inline-flex;margin:0;cursor:pointer}
+.evform2 .chip-pick input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.evform2 .chip-pick span{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--navy2);color:var(--white);font:600 15px/1.2 Inter,sans-serif}
+.evform2 .chip-pick input:checked+span{border-color:var(--green);background:color-mix(in srgb,var(--green) 18%,var(--navy2));box-shadow:inset 0 0 0 1px var(--green)}
+.evform2 .chip-pick input:checked+span::before{content:"\2713";margin-right:6px;color:var(--green);font-weight:800}
+.evform2 .sub{margin-top:10px}
+.evform2 .err{display:block;margin:6px 0 0;color:var(--ember);font:600 14px/1.35 Inter,sans-serif}
+.evform2 .err::before{content:"! ";font-weight:800}
+.evform2 [aria-invalid="true"]{border-color:var(--ember)!important;box-shadow:0 0 0 1px var(--ember)}
+.evform2 fieldset[aria-invalid="true"] .chip-pick span{border-color:var(--ember)}
+.evform2 .errsum{margin:0 0 16px;padding:12px 14px;border:1.5px solid var(--ember);border-radius:12px;background:color-mix(in srgb,var(--ember) 10%,var(--card))}
+.evform2 .errsum h3{margin:0 0 6px;font-size:16px;color:var(--white)}
+.evform2 .errsum ul{margin:0;padding-left:20px}
+.evform2 .errsum a{color:var(--white)}
+.evform2 details.more{margin:18px 0 6px;border:1.5px solid var(--line);border-radius:12px;background:var(--navy2)}
+.evform2 details.more>summary{cursor:pointer;padding:14px;font:700 15px/1.3 Inter,sans-serif;color:var(--white);list-style:none;min-height:48px}
+.evform2 details.more>summary::-webkit-details-marker{display:none}
+.evform2 details.more>summary::before{content:"+";display:inline-block;width:1.2em;color:var(--green);font-weight:800}
+.evform2 details.more[open]>summary::before{content:"\2212"}
+.evform2 details.more>summary .opt{display:block;margin:3px 0 0 1.2em;font-weight:400}
+.evform2 details.more .fgrid{padding:4px 14px 16px}
+.evform2 .hp{position:absolute!important;left:-10000px!important;width:1px;height:1px;overflow:hidden}
+.evform2 .send{margin:18px 0 8px}
+.evform2 button.btn{width:100%;max-width:22rem;border:0;cursor:pointer;min-height:50px}
+.evform2 button.btn[disabled]{opacity:.7;cursor:progress}
+.evform2 .sendfail{margin:10px 0 0;padding:12px 14px;border:1.5px solid var(--ember);border-radius:12px;color:var(--white)}
+.evform2 .after{margin:8px 0 0;color:var(--gray);font-size:13.5px}
+.evdone{margin:8px 0 18px;padding:22px 18px;border:1.5px solid var(--green);border-radius:var(--slab);background:color-mix(in srgb,var(--green) 8%,var(--card));max-width:46rem}
+.evdone h3{margin:0 0 8px;font-size:22px}
+.evdone p{margin:0 0 10px;color:var(--gray)}
+.evdone dl{margin:0 0 12px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px}
+.evdone dt{color:var(--gray)}
+.evdone dd{margin:0;color:var(--white);font-weight:600}
+.evdone .btn{display:inline-block;margin:4px 8px 4px 0}
+.evform2 .btn-quiet{background:transparent;color:var(--white);border:1.5px solid var(--line)!important}
+@media (min-width:700px){
+  .evform2{padding:26px 26px 22px}
+  .evform2 .fgrid{grid-template-columns:1fr 1fr}
+  .evform2 .full{grid-column:1/-1}
+}
+</style>
+  <form class="evform2" id="eventform" action="https://docs.google.com/forms/d/e/1FAIpQLSfh27uNd5uor4_2ZzxNb1CwsDEonvWrelklFfjXwTq7mz9WcQ/formResponse" method="post" novalidate>
+    <p class="req-note">Fields marked (required) are needed. Everything else is optional.</p>
+    <div class="errsum" id="sf-errsum" role="alert" tabindex="-1" hidden>
+      <h3 id="sf-errsum-title">Please fix these before sending:</h3>
+      <ul id="sf-errsum-list"></ul>
+    </div>
+
+    <div class="fgrid">
+    <p class="f full">
+      <label class="lbl" for="sf-title">Event name <span class="opt">(required)</span></label>
+      <input id="sf-title" type="text" name="title" maxlength="200" required aria-required="true" autocomplete="off">
+      <span class="err" id="sf-title-err" hidden></span>
+    </p>
+    <p class="f">
+      <label class="lbl" for="sf-date">Date <span class="opt">(required)</span></label>
+      <input id="sf-date" type="date" name="date" required aria-required="true" aria-describedby="sf-date-hint">
+      <span class="hint" id="sf-date-hint">First day, if it runs more than once.</span>
+      <span class="err" id="sf-date-err" hidden></span>
+    </p>
+    <p class="f">
+      <label class="lbl" for="sf-start">Start time <span class="opt">(required)</span></label>
+      <input id="sf-start" type="time" name="start" required aria-required="true">
+      <span class="err" id="sf-start-err" hidden></span>
+    </p>
+    <p class="f">
+      <label class="lbl" for="sf-venue">Venue name <span class="opt">(required)</span></label>
+      <input id="sf-venue" type="text" name="venue" maxlength="160" required aria-required="true" placeholder="Or where people should meet">
+      <span class="err" id="sf-venue-err" hidden></span>
+    </p>
+    <p class="f">
+      <label class="lbl" for="sf-area">Town or area <span class="opt">(required)</span></label>
+      <select id="sf-area" name="area" required aria-required="true">
+        <option value="">Choose one</option>
+        <option>Anchorage</option>
+        <option>Eagle River / Chugiak</option>
+        <option>Girdwood</option>
+        <option>Wasilla</option>
+        <option>Palmer</option>
+        <option>Other Mat-Su</option>
+        <option>Other Alaska town</option>
+      </select>
+      <span class="err" id="sf-area-err" hidden></span>
+    </p>
+    <fieldset class="f full" id="sf-cost-group" aria-required="true">
+    <legend class="lbl">Cost <span class="opt">(required)</span></legend>
+    <div class="chips-pick">
+      <label class="chip-pick"><input type="radio" name="cost" value="free"><span>Free</span></label>
+      <label class="chip-pick"><input type="radio" name="cost" value="paid"><span>Paid</span></label>
+      <label class="chip-pick"><input type="radio" name="cost" value="donation"><span>Donation</span></label>
+      <label class="chip-pick"><input type="radio" name="cost" value="unsure"><span>Not sure</span></label>
+    </div>
+    <p class="f sub" id="sf-price-wrap" hidden>
+      <label class="lbl" for="sf-price">Price or price range <span class="opt">(optional)</span></label>
+      <input id="sf-price" type="text" name="price" maxlength="80" placeholder="For example, $12 or $5 to $25">
+    </p>
+    <span class="err" id="sf-cost-err" hidden></span>
+    </fieldset>
+    <fieldset class="f full" id="sf-ages-group" aria-required="true">
+    <legend class="lbl">Who can attend? <span class="opt">(required)</span></legend>
+    <div class="chips-pick">
+      <label class="chip-pick"><input type="radio" name="ages" value="All ages"><span>All ages</span></label>
+      <label class="chip-pick"><input type="radio" name="ages" value="16+"><span>16+</span></label>
+      <label class="chip-pick"><input type="radio" name="ages" value="18+"><span>18+</span></label>
+      <label class="chip-pick"><input type="radio" name="ages" value="21+"><span>21+</span></label>
+    </div>
+    <span class="err" id="sf-ages-err" hidden></span>
+    </fieldset>
+    <p class="f full">
+      <label class="lbl" for="sf-desc">Short description <span class="opt">(required unless you add an event link)</span></label>
+      <textarea id="sf-desc" name="description" rows="4" maxlength="1500" aria-describedby="sf-desc-hint"></textarea>
+      <span class="hint" id="sf-desc-hint">One to three sentences is plenty.</span>
+      <span class="err" id="sf-desc-err" hidden></span>
+    </p>
+    <p class="f full">
+      <label class="lbl" for="sf-link">Event or ticket link <span class="opt">(optional)</span></label>
+      <input id="sf-link" type="url" name="link" inputmode="url" maxlength="500" placeholder="example.com/event" autocapitalize="none" autocorrect="off" spellcheck="false" aria-describedby="sf-link-hint">
+      <span class="hint" id="sf-link-hint">Your website, ticket page, Facebook event or Instagram post.</span>
+      <span class="err" id="sf-link-err" hidden></span>
+    </p>
+    </div>
+
+    <details class="more" id="sf-more">
+      <summary>Add more details <span class="opt">End time, more dates, address, indoor or outdoor, flyer, Instagram, your contact info, listing type</span></summary>
+      <div class="fgrid">
+      <p class="f">
+        <label class="lbl" for="sf-end">End time <span class="opt">(optional)</span></label>
+        <input id="sf-end" type="time" name="end">
+      </p>
+      <p class="f">
+        <label class="lbl" for="sf-extra">More dates or repeat schedule <span class="opt">(optional)</span></label>
+        <input id="sf-extra" type="text" name="extra_dates" maxlength="300" placeholder="For example, every Saturday through March">
+      </p>
+      <p class="f">
+        <label class="lbl" for="sf-address">Street address <span class="opt">(optional)</span></label>
+        <input id="sf-address" type="text" name="address" maxlength="200" autocomplete="street-address">
+      </p>
+    <fieldset class="f" id="sf-setting-group">
+    <legend class="lbl">Indoor or outdoor? <span class="opt">(optional)</span></legend>
+    <div class="chips-pick">
+      <label class="chip-pick"><input type="radio" name="setting" value="Indoor"><span>Indoor</span></label>
+      <label class="chip-pick"><input type="radio" name="setting" value="Outdoor"><span>Outdoor</span></label>
+      <label class="chip-pick"><input type="radio" name="setting" value="Both"><span>Both</span></label>
+    </div>
+    <span class="err" id="sf-setting-err" hidden></span>
+    </fieldset>
+      <p class="agree full">
+        <label><input type="checkbox" id="sf-kids" name="kids" value="yes"><span>Especially good for kids or families</span></label>
+      </p>
+      <p class="f">
+        <label class="lbl" for="sf-flyer">Flyer or photo link <span class="opt">(optional)</span></label>
+        <input id="sf-flyer" type="url" name="flyer" inputmode="url" maxlength="500" placeholder="Link to a photo, PDF, Drive or Dropbox file" autocapitalize="none" autocorrect="off" spellcheck="false">
+        <span class="err" id="sf-flyer-err" hidden></span>
+      </p>
+      <p class="f">
+        <label class="lbl" for="sf-ig">Venue or organizer Instagram <span class="opt">(optional)</span></label>
+        <input id="sf-ig" type="text" name="instagram" maxlength="80" placeholder="@handle" autocapitalize="none" autocorrect="off" spellcheck="false">
+      </p>
+      <p class="f">
+        <label class="lbl" for="sf-name">Your name <span class="opt">(optional)</span></label>
+        <input id="sf-name" type="text" name="your_name" maxlength="100" autocomplete="name">
+      </p>
+      <p class="f">
+        <label class="lbl" for="sf-email">Your email, in case we have questions <span class="opt">(optional)</span></label>
+        <input id="sf-email" type="email" name="email" maxlength="160" autocomplete="email" aria-describedby="sf-email-hint">
+        <span class="hint" id="sf-email-hint">Never shared or published.</span>
+        <span class="err" id="sf-email-err" hidden></span>
+      </p>
+    <fieldset class="f full" id="sf-listing-group">
+    <legend class="lbl">Listing type <span class="opt">(optional)</span></legend>
+    <div class="chips-pick">
+      <label class="chip-pick"><input type="radio" name="listing" value="free"><span>Free listing</span></label>
+      <label class="chip-pick"><input type="radio" name="listing" value="featured"><span>Featured</span></label>
+      <label class="chip-pick"><input type="radio" name="listing" value="featured_plus"><span>Featured Plus</span></label>
+    </div>
+    <span class="hint" id="sf-listing-hint">Featured is optional and paid. Send the form first, then use the Pay button below.</span>
+    <span class="err" id="sf-listing-err" hidden></span>
+    </fieldset>
+      </div>
+    </details>
+
+    <div class="hp" aria-hidden="true">
+      <label for="sf-company">Leave this empty</label>
+      <input id="sf-company" type="text" name="company_website" tabindex="-1" autocomplete="off">
+    </div>
+
+    <p class="send"><button type="submit" class="btn" id="sf-send">Send the event</button></p>
+    <div class="sendfail" id="sf-sendfail" role="alert" tabindex="-1" hidden>
+      <p>Your event didn't go through. Check your connection and try again, or <a href="https://docs.google.com/forms/d/e/1FAIpQLSfh27uNd5uor4_2ZzxNb1CwsDEonvWrelklFfjXwTq7mz9WcQ/viewform" rel="noopener" target="_blank">use the Google Form</a>, email <a href="mailto:todayinak@gmail.com">todayinak@gmail.com</a>, or <a href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">DM @todayinak on Instagram</a>.</p>
+    </div>
+    <p class="after">We review every submission and post the ones that fit. Nothing is posted automatically.</p>
+  </form>
+
+  <div class="evdone" id="eventdone" role="status" tabindex="-1" hidden>
+    <h3>Thanks, your event was sent.</h3>
+    <p>We review every submission and post the ones that fit. Nothing is posted automatically.</p>
+    <dl id="sf-done-summary"></dl>
+    <p id="sf-done-featured" hidden>You picked a Featured listing. Next, use the Pay button in the listing options below, or email <a href="mailto:todayinak@gmail.com?subject=Featured listing request">todayinak@gmail.com</a> and we'll send a payment link.</p>
+    <p>Need to fix something? Email <a href="mailto:todayinak@gmail.com">todayinak@gmail.com</a> or <a href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">DM @todayinak on Instagram</a>.</p>
+    <p><button type="button" class="btn btn-quiet" id="sf-again">Send another event</button></p>
+  </div>
+
+  <noscript>
+  <div class="formbox">
+    <iframe title="Submit your event to Today in AK" src="https://docs.google.com/forms/d/e/1FAIpQLSfh27uNd5uor4_2ZzxNb1CwsDEonvWrelklFfjXwTq7mz9WcQ/viewform?embedded=true" loading="lazy"></iframe>
+  </div>
+  </noscript>
+  <p class="fine formfall">Prefer Google Forms? <a href="https://docs.google.com/forms/d/e/1FAIpQLSfh27uNd5uor4_2ZzxNb1CwsDEonvWrelklFfjXwTq7mz9WcQ/viewform" rel="noopener" target="_blank">Open the Google Form in a new tab</a>.</p>
+  <p class="fine">If the form doesn't load, email <a href="mailto:todayinak@gmail.com">todayinak@gmail.com</a> or <a href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">DM @todayinak on Instagram</a>.</p>
+<script>
+(function(){
+  var form = document.getElementById('eventform');
+  if (!form || !form.classList.contains('evform2')) return;
+  var done = document.getElementById('eventdone');
+  var ENTRY = {
+    title: 'entry.2030034330', venue: 'entry.222748890', place: 'entry.1707465056', cost: 'entry.1983464785',
+    link: 'entry.467084416', desc: 'entry.900670257', instagram: 'entry.273453286', flyer: 'entry.1695089361',
+    email: 'entry.897423671', startH: 'entry.184741770_hour', startM: 'entry.184741770_minute',
+    endH: 'entry.1512614256_hour', endM: 'entry.1512614256_minute',
+    year: 'entry.1395034362_year', month: 'entry.1395034362_month', day: 'entry.1395034362_day',
+    ages: 'entry.896476029', agesSentinel: 'entry.896476029_sentinel'
+  };
+  var $ = function(id){ return document.getElementById(id); };
+  var val = function(id){ var el = $(id); return el ? (el.value || '').trim() : ''; };
+  var picked = function(name){ var el = form.querySelector('input[name="' + name + '"]:checked'); return el ? el.value : ''; };
+
+  // Cost: show the price box only for Paid or Donation.
+  function syncCost(){
+    var c = picked('cost');
+    $('sf-price-wrap').hidden = !(c === 'paid' || c === 'donation');
+  }
+  form.addEventListener('change', function(ev){ if (ev.target && ev.target.name === 'cost') syncCost(); });
+  syncCost();
+
+  function todayAK(){
+    try {
+      var p = new Intl.DateTimeFormat('en-CA', {timeZone:'America/Anchorage', year:'numeric', month:'2-digit', day:'2-digit'}).format(new Date());
+      return p;
+    } catch (e) {
+      var d = new Date(); return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+    }
+  }
+  $('sf-date').min = todayAK();
+
+  function normUrl(s){
+    s = (s || '').trim();
+    if (!s) return '';
+    if (!/^https?:\/\//i.test(s)) {
+      if (/^[a-z][a-z0-9+.-]*:/i.test(s)) return null;
+      s = 'https://' + s;
+    }
+    try { var u = new URL(s); if (!/^https?:$/.test(u.protocol) || u.hostname.indexOf('.') < 1) return null; return u.href; }
+    catch (e) { return null; }
+  }
+
+  function fieldFor(key){
+    var map = {title:'sf-title', date:'sf-date', start:'sf-start', venue:'sf-venue', area:'sf-area', cost:'sf-cost-group', ages:'sf-ages-group', desc:'sf-desc', link:'sf-link', flyer:'sf-flyer', email:'sf-email'};
+    return $(map[key]);
+  }
+  function focusFor(key){
+    var el = fieldFor(key);
+    if (el && el.tagName === 'FIELDSET') return el.querySelector('input');
+    return el;
+  }
+  function setErr(key, msg){
+    var err = $('sf-' + key + '-err'), el = fieldFor(key);
+    if (err) { err.textContent = msg || ''; err.hidden = !msg; }
+    if (el) {
+      if (msg) { el.setAttribute('aria-invalid', 'true'); if (err && el.tagName !== 'FIELDSET') el.setAttribute('aria-describedby', ((el.getAttribute('aria-describedby') || '').replace(' sf-' + key + '-err', '') + ' sf-' + key + '-err').trim()); }
+      else { el.removeAttribute('aria-invalid'); }
+    }
+  }
+
+  function validate(){
+    var errs = [];
+    var add = function(key, msg){ errs.push([key, msg]); };
+    ['title','date','start','venue','area','cost','ages','desc','link','flyer','email'].forEach(function(k){ setErr(k, ''); });
+    if (!val('sf-title')) add('title', 'Enter the event name.');
+    var d = val('sf-date');
+    if (!d) add('date', 'Choose the event date.');
+    else if (d < todayAK()) add('date', 'That date has already passed. Choose an upcoming date.');
+    if (!val('sf-start')) add('start', 'Enter the start time.');
+    if (!val('sf-venue')) add('venue', 'Enter the venue name.');
+    if (!val('sf-area')) add('area', 'Choose the town or area.');
+    if (!picked('cost')) add('cost', 'Choose the cost.');
+    if (!picked('ages')) add('ages', 'Choose who can attend.');
+    var link = val('sf-link');
+    if (!val('sf-desc') && !link) add('desc', 'Add a short description, or add an event link below.');
+    if (link && !normUrl(link)) add('link', 'Enter a web address like example.com/event.');
+    var fl = val('sf-flyer');
+    if (fl && !normUrl(fl)) add('flyer', 'Enter a link like drive.google.com/... or an Instagram post link.');
+    var em = val('sf-email');
+    if (em && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) add('email', 'Enter a valid email address, or leave it blank.');
+    return errs;
+  }
+
+  function showErrors(errs){
+    var box = $('sf-errsum'), list = $('sf-errsum-list');
+    list.innerHTML = '';
+    errs.forEach(function(pair){
+      setErr(pair[0], pair[1]);
+      var li = document.createElement('li'), a = document.createElement('a');
+      var f = focusFor(pair[0]);
+      a.href = '#' + (f ? f.id || '' : '');
+      a.textContent = pair[1];
+      a.addEventListener('click', function(ev){
+        ev.preventDefault();
+        var d = f && f.closest('details'); if (d) d.open = true;
+        if (f) f.focus();
+      });
+      li.appendChild(a); list.appendChild(li);
+    });
+    box.hidden = errs.length === 0;
+    if (errs.length) box.focus();
+  }
+
+  function t12(hhmm){
+    if (!hhmm) return '';
+    var p = hhmm.split(':'), h = parseInt(p[0], 10), m = p[1];
+    var ap = h >= 12 ? 'PM' : 'AM', h12 = h % 12 || 12;
+    return h12 + ':' + m + ' ' + ap;
+  }
+  function dateLabel(iso){
+    var p = iso.split('-');
+    var d = new Date(Date.UTC(+p[0], +p[1]-1, +p[2]));
+    return d.toLocaleDateString('en-US', {weekday:'short', month:'short', day:'numeric', year:'numeric', timeZone:'UTC'});
+  }
+
+  function buildPayload(){
+    var out = [];
+    var put = function(k, v){ out.push([k, v == null ? '' : String(v)]); };
+    var ages = picked('ages');
+    var kids = !!($('sf-kids') && $('sf-kids').checked);
+    var cost = picked('cost'), price = val('sf-price');
+    var costText = cost === 'free' ? 'Free' : cost === 'paid' ? (price ? (/^\$|^paid/i.test(price) ? price : '$' + price) : 'Paid')
+      : cost === 'donation' ? ('Donation' + (price ? ': ' + price : '')) : 'Not sure';
+    var area = val('sf-area'), addr = val('sf-address');
+    var link = normUrl(val('sf-link')) || '';
+    var desc = val('sf-desc') || (link ? 'Details are on the event link.' : '');
+    var extra = [];
+    if (val('sf-extra')) extra.push('More dates: ' + val('sf-extra'));
+    if (picked('setting')) extra.push('Indoor/outdoor: ' + picked('setting'));
+    if (kids) extra.push('Good for kids/families: yes');
+    if (val('sf-name')) extra.push('Submitted by: ' + val('sf-name'));
+    var listing = picked('listing');
+    if (listing === 'featured') extra.push('Listing requested: Featured');
+    if (listing === 'featured_plus') extra.push('Listing requested: Featured Plus');
+    if (extra.length) desc += '\n\n' + extra.join('\n');
+
+    var dp = val('sf-date').split('-');
+    var st = val('sf-start').split(':'), en = val('sf-end').split(':');
+    put(ENTRY.title, val('sf-title'));
+    put(ENTRY.venue, val('sf-venue'));
+    put(ENTRY.place, (addr ? addr + ', ' : '') + area);
+    put(ENTRY.cost, costText);
+    put(ENTRY.link, link);
+    put(ENTRY.desc, desc);
+    put(ENTRY.instagram, val('sf-ig'));
+    put(ENTRY.flyer, normUrl(val('sf-flyer')) || '');
+    put(ENTRY.email, val('sf-email'));
+    put(ENTRY.startH, st[0] || ''); put(ENTRY.startM, st[1] || '');
+    put(ENTRY.endH, val('sf-end') ? en[0] : ''); put(ENTRY.endM, val('sf-end') ? en[1] : '');
+    put(ENTRY.year, dp[0] || ''); put(ENTRY.month, dp[1] ? String(+dp[1]) : ''); put(ENTRY.day, dp[2] ? String(+dp[2]) : '');
+    put(ENTRY.ages, ages);
+    put(ENTRY.agesSentinel, '');
+    put('fvv', '1');
+    put('pageHistory', '0');
+    return out;
+  }
+
+  var sending = false;
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    if (sending) return;
+    $('sf-sendfail').hidden = true;
+    if (val('sf-company')) { return; } // honeypot filled: likely a bot, do nothing
+    var errs = validate();
+    // Open the extras if an error is inside them.
+    if (errs.some(function(p){ return p[0] === 'flyer' || p[0] === 'email'; })) $('sf-more').open = true;
+    showErrors(errs);
+    if (errs.length) return;
+    var body = new URLSearchParams();
+    buildPayload().forEach(function(kv){ body.append(kv[0], kv[1]); });
+    var btn = $('sf-send');
+    sending = true; btn.disabled = true; btn.textContent = 'Sending...';
+    fetch(form.action, {method:'POST', mode:'no-cors', body: body})
+      .then(function(){ showDone(); })
+      .catch(function(){
+        $('sf-sendfail').hidden = false;
+        $('sf-sendfail').focus();
+      })
+      .then(function(){ sending = false; btn.disabled = false; btn.textContent = 'Send the event'; });
+  });
+
+  function showDone(){
+    var dl = $('sf-done-summary');
+    dl.innerHTML = '';
+    var rows = [['Event', val('sf-title')], ['Date', dateLabel(val('sf-date')) + ', ' + t12(val('sf-start'))], ['Where', val('sf-venue') + ', ' + val('sf-area')]];
+    rows.forEach(function(r){ var dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = r[0]; dd.textContent = r[1]; dl.appendChild(dt); dl.appendChild(dd); });
+    var l = picked('listing');
+    $('sf-done-featured').hidden = !(l === 'featured' || l === 'featured_plus');
+    form.hidden = true;
+    done.hidden = false;
+    done.focus();
+    try { done.scrollIntoView({block:'center'}); } catch (e) {}
+  }
+
+  $('sf-again').addEventListener('click', function(){
+    form.reset(); syncCost();
+    done.hidden = true; form.hidden = false;
+    $('sf-title').focus();
+  });
+
+  // Clear a field's error once the person edits it.
+  form.addEventListener('input', function(ev){
+    var t = ev.target; if (!t) return;
+    var key = t.type === 'radio' ? t.name : (t.id || '').replace(/^sf-/, '');
+    if (!$('sf-' + key + '-err')) return;
+    setErr(key, '');
+    if (key === 'link') setErr('desc', '');
+    var left = form.querySelectorAll('.err:not([hidden])').length;
+    if (!left) $('sf-errsum').hidden = true;
+  });
+})();
+</script>
+<noscript><style>.evform2{display:none}</style></noscript>
+
+
+  <p class="featured-note" id="featured-note">Submit your event with the form first, then pay. Checkout asks for the event name and date. If you'd rather, <a href="mailto:todayinak@gmail.com?subject=Featured listing request">email todayinak@gmail.com</a> and we'll send a payment link.</p>
+
+
+  <h3 id="listing-options">Listing options</h3>
   <div class="plans">
     <article class="plan">
       <p class="eyebrow">Most events</p>
@@ -162,15 +610,8 @@ two.parentNode.insertBefore(twenty, two);
   </div>
 
   <h3>What we list</h3>
-  <p class="lede">We cover Anchorage, Mat-Su, Eagle River and Girdwood. Family-friendly events only — we don't list strip clubs, burlesque, adult events or bar crawls, and we may skip something that doesn't fit the guide.</p>
+  <p class="lede">We cover Anchorage, Mat-Su, Eagle River and Girdwood. Family-friendly events only. We don't list strip clubs, burlesque, adult events or bar crawls, and we may skip something that doesn't fit the guide.</p>
 
-  <p class="featured-note" id="featured-note">Submit your event with the form first, then pay. Checkout asks for the event name and date. If you'd rather, <a href="mailto:todayinak@gmail.com?subject=Featured listing request">email todayinak@gmail.com</a> and we'll send a payment link.</p>
-
-  <div class="formbox" id="eventform">
-    <iframe title="Submit your event to Today in AK" src="https://docs.google.com/forms/d/e/1FAIpQLSfh27uNd5uor4_2ZzxNb1CwsDEonvWrelklFfjXwTq7mz9WcQ/viewform?embedded=true" loading="lazy"></iframe>
-  </div>
-  <p class="formfall"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfh27uNd5uor4_2ZzxNb1CwsDEonvWrelklFfjXwTq7mz9WcQ/viewform" rel="noopener" target="_blank">Open the form in a new tab</a></p>
-  <p class="fine">If the form doesn't load, email <a href="mailto:todayinak@gmail.com">todayinak@gmail.com</a> or <a href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">DM @todayinak on Instagram</a>.</p>
 </section>
 
 </main>
