@@ -398,6 +398,10 @@ nav.regions{margin:8px 0 20px}
  #events .card.ev .pills.meta > .pill:first-child{flex:1 1 100%}   /* price takes its own full-width row on phones */
  .act{padding:8px 12px;min-height:42px}
 }
+/* things-to-do pages list event cards outside #events: let long time and price pills wrap inside the card on phones and tablets */
+@media (max-width:1279px){
+ .card.ev .pills > .pill.when,.card.ev .pills.meta > .pill{white-space:normal;overflow-wrap:anywhere;word-break:break-word;min-width:0;max-width:100%}
+}
 
 /* events: List | Calendar layout toggle + month grid (assets/events.js, Alaska time) */
 .viewtoggle{display:inline-flex;margin:12px 0 0;border:1.5px solid var(--line);border-radius:var(--pillr);overflow:hidden;background:var(--chip-bg-soft)}
