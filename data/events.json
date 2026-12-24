@@ -1577,7 +1577,7 @@
    "price": "See ticket page",
    "ages": "All ages",
    "start": "18:00",
-   "note": "New Year's Eve game and military appreciation night. Kids 18 and under get in free with an adult, with glow giveaways and a New Year's countdown during the second intermission. Kids still need a free ticket through the regular ticket link.",
+   "note": "New Year's Eve game and military appreciation night, with glow giveaways and a New Year's countdown during the second intermission.",
    "url": "https://goseawolves.com/sports/mens-ice-hockey/schedule"
   },
   {
@@ -1768,7 +1768,7 @@
    "price": "Price not listed",
    "ages": "All ages",
    "start": "15:00",
-   "note": "First Responder Appreciation Night. Kids 18 and under get in free with an adult, but still need a free ticket through the regular ticket link.",
+   "note": "1st Responders Night. It is also Scout Night with the Great Alaska Council, which sells discounted lower bowl tickets with a commemorative patch to registered Scouts and families.",
    "url": "https://goseawolves.com/sports/mens-ice-hockey/schedule"
   },
   {
@@ -1787,6 +1787,35 @@
    "start": "22:00",
    "note": "Two more nights of funk, soul and psychedelic rock from Dizgo.",
    "url": "https://shop.alyeskaresort.com/l/music/p/live-at-the-sitz-new"
+  },
+  {
+   "id": "2027-01-01-toa-samoa-2027-new-years-show",
+   "date": "2027-01-01",
+   "time": "8 PM–2 AM",
+   "title": "Toa Samoa 2027 New Year's Show",
+   "category": "Music",
+   "venue": "Continental Event Space, 2830 C St",
+   "town": "Anchorage",
+   "price": "$71.21–$129.89 on Eventbrite",
+   "ages": "21+",
+   "start": "20:00",
+   "end": "02:00",
+   "note": "New Year's night show headlined by Stockton's LLO, with Yungn Lil P and Stone II.",
+   "url": "https://www.eventbrite.com/e/toa-samoa-2027-new-years-show-tickets-2005236138269"
+  },
+  {
+   "id": "2027-01-02-learn-to-curl-for-juniors-at-anchorage-curling-club",
+   "date": "2027-01-02",
+   "time": "11 AM",
+   "title": "Learn to Curl for Juniors at Anchorage Curling Club",
+   "category": "Sports",
+   "venue": "Anchorage Curling Club, 711 E Loop Rd",
+   "town": "Anchorage",
+   "price": "$25",
+   "ages": "9+",
+   "start": "11:00",
+   "note": "Junior session for ages 9 to 16 to try curling, with no experience or membership required. Register online ahead of time through the club's programs page.",
+   "url": "https://anchorage.curling.io/programs"
   },
   {
    "id": "2027-01-02-learn-to-curl-at-anchorage-curling-club",
