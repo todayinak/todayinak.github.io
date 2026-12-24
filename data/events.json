@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "timezone_note": "All times are Alaska time (AKDT through Sat Oct 31, AKST from Sun Nov 1).",
  "disclaimer": "Details can change. Check with the organizer before you go.",
  "events": [
@@ -172,7 +172,7 @@
   {
    "id": "2026-12-11-photos-with-santa-at-dimond-center",
    "date": "2026-12-16",
-   "time": "Wed Dec 23 noon–8 PM; Thu Dec 24 noon–6 PM",
+   "time": "Thu Dec 24 noon–6 PM",
    "title": "Photos with Santa at Dimond Center",
    "category": "Seasonal",
    "venue": "Dimond Center, 800 E Dimond Blvd",
@@ -191,24 +191,6 @@
    "end": "20:00",
    "note": "Free Santa photos at the mall. Nonperishable food donations for Food Bank of Alaska are welcome.",
    "url": "https://dimondcenter.com/events/"
-  },
-  {
-   "id": "2026-12-16-christmas-story-time-with-midnight-sun-theatre",
-   "date": "2026-12-16",
-   "time": "6 PM",
-   "title": "Christmas Story Time with Midnight Sun Theatre",
-   "category": "Family & Outdoors",
-   "venue": "Refuge Coffee Collab, 3309 Spenard Rd",
-   "town": "Anchorage",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "extra_dates": [
-    "2026-12-23"
-   ],
-   "start": "18:00",
-   "end": "19:00",
-   "note": "Holiday stories read by Midnight Sun Theatre at the cafe.",
-   "url": "https://www.refugecoffeeak.com/events/christmas-story-time-with-midnight-sun-theatre"
   },
   {
    "id": "2026-12-02-geeks-who-drink-trivia-at-odd-man-rush",
@@ -246,23 +228,6 @@
    "worth_the_drive": true,
    "note": "Weekly Wednesday open mic.",
    "url": "https://fairviewtalkeetna.com/pages/live-music"
-  },
-  {
-   "id": "2026-12-17-holiday-film-its-a-wonderful-life-pg",
-   "date": "2026-12-17",
-   "time": "Wed Dec 23 7 PM",
-   "title": "Holiday Film: It's a Wonderful Life (PG)",
-   "category": "Family & Outdoors",
-   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
-   "town": "Anchorage",
-   "price": "$8 general; $7 ages 12 & under, seniors 65+, students",
-   "ages": "All ages",
-   "extra_dates": [
-    "2026-12-23"
-   ],
-   "start": "18:00",
-   "note": "Classic holiday screening. Under 21 must sit with a parent or guardian in the main theater.",
-   "url": "https://beartooththeatre.filmbot.com/movies/its-a-wonderful-life-2/"
   },
   {
    "id": "2026-12-18-free-photos-with-santa-at-midtown-mall",
@@ -557,25 +522,8 @@
     "2026-12-26"
    ],
    "start": "13:00",
-   "note": "1 PM matinee on Wed Dec 23 and Sat Dec 26. Under 21 must sit with a parent or guardian in the main theater.",
+   "note": "1 PM matinee on Sat Dec 26. Under 21 must sit with a parent or guardian in the main theater.",
    "url": "https://beartooththeatre.filmbot.com/movies/home-alone/"
-  },
-  {
-   "id": "2026-12-19-holiday-film-the-muppet-christmas-carol-g",
-   "date": "2026-12-19",
-   "time": "4 PM",
-   "title": "Holiday Film: The Muppet Christmas Carol (G)",
-   "category": "Family & Outdoors",
-   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
-   "town": "Anchorage",
-   "price": "$8 general; $7 ages 12 & under, seniors 65+, students",
-   "ages": "All ages",
-   "extra_dates": [
-    "2026-12-23"
-   ],
-   "start": "16:00",
-   "note": "4 PM matinee on Wed Dec 23. Under 21 must sit with a parent or guardian in the main theater.",
-   "url": "https://beartooththeatre.filmbot.com/movies/the-muppet-christmas-carol/"
   },
   {
    "id": "2026-12-19-holiday-film-die-hard-r",
@@ -613,25 +561,6 @@
    "start": "09:00",
    "note": "Write a wish list with Santa's helpers and send it to the North Pole.",
    "url": "https://www.visitgirdwood.com/events/letters-to-santa-hotel-alyeska"
-  },
-  {
-   "id": "2026-12-21-alaska-native-heritage-center-holiday-sale",
-   "date": "2026-12-21",
-   "time": "10 AM",
-   "title": "Alaska Native Heritage Center Holiday Sale",
-   "category": "Seasonal",
-   "venue": "Alaska Native Heritage Center, 8800 Heritage Center Dr",
-   "town": "Anchorage",
-   "price": "Price not listed",
-   "ages": "All ages",
-   "extra_dates": [
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "start": "10:00",
-   "end": "16:00",
-   "note": "Shop work from hundreds of Alaska Native artists at Anchorage's only Alaska Native-owned gallery.",
-   "url": "https://www.alaskanative.net/visit/events/"
   },
   {
    "id": "2026-12-21-holiday-film-how-the-grinch-stole-christmas-pg",
@@ -674,24 +603,6 @@
    "url": "https://www.cityofwasilla.gov/Facilities/Facility/Details/Ice-Arena-1"
   },
   {
-   "id": "2026-12-22-winter-break-camp-arctic-marine-science-ages-7-9",
-   "date": "2026-12-22",
-   "time": "9:30 AM",
-   "title": "Winter Break Camp: Arctic Marine Science (Ages 7–9)",
-   "category": "Family & Outdoors",
-   "venue": "Anchorage Museum, 625 C St",
-   "town": "Anchorage",
-   "price": "$150 (10% discount for members)",
-   "ages": "Ages not listed",
-   "extra_dates": [
-    "2026-12-23"
-   ],
-   "start": "09:30",
-   "end": "15:30",
-   "note": "Two-day STEAM winter break camp for ages 7–9. Drop-off starts 8:30 AM, pickup until 4:30 PM. Registration required.",
-   "url": "https://www.anchoragemuseum.org/programs/family-youth-homeschool/camps-workshops/"
-  },
-  {
    "id": "2026-12-23-fun-and-crafts-for-kids-at-the-gateway",
    "date": "2026-12-23",
    "time": "11:30 AM",
@@ -712,120 +623,6 @@
    "url": "https://www.thematsualaska.com/event/kids-fun-and-craft-days-at-the-gateway/"
   },
   {
-   "id": "2026-12-23-make-your-sticker-contest-entry-at-loussac",
-   "date": "2026-12-23",
-   "time": "2 PM",
-   "title": "Make Your Sticker Contest Entry at Loussac",
-   "category": "Make & Taste",
-   "venue": "Z.J. Loussac Library, 3600 Denali St",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "14:00",
-   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21262"
-  },
-  {
-   "id": "2026-12-23-maker-afternoon-at-muldoon-library",
-   "date": "2026-12-23",
-   "time": "2:30 PM",
-   "title": "Maker Afternoon at Muldoon Library",
-   "category": "Make & Taste",
-   "venue": "Muldoon Library, 1251 Muldoon Rd",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "14:30",
-   "end": "16:30",
-   "note": "Drop in to make handmade gifts using library craft supplies.",
-   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21252"
-  },
-  {
-   "id": "2026-12-23-squishy-circuits-at-chugiak-eagle-river-library",
-   "date": "2026-12-23",
-   "time": "3 PM",
-   "title": "Squishy Circuits at Chugiak-Eagle River Library",
-   "category": "Family & Outdoors",
-   "venue": "Chugiak-Eagle River Library, 12001 Business Blvd",
-   "town": "Eagle River",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "15:00",
-   "end": "16:00",
-   "note": "STEM hands-on circuit building with Play-Doh; best for ages 8+.",
-   "url": "https://anchorage.librarycalendar.com/event/squishy-circuits-chugiak-eagle-river-21268"
-  },
-  {
-   "id": "2026-12-23-trail-skate-grand-opening-at-centennial-park",
-   "date": "2026-12-23",
-   "time": "4 PM",
-   "title": "Trail Skate Grand Opening at Centennial Park",
-   "category": "Family & Outdoors",
-   "venue": "Centennial Park Campground, 8400 Starview Dr",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "16:00",
-   "end": "20:00",
-   "note": "Skate Anchorage's new lighted quarter-mile forest ice loop, plus sledding, ski loop, music, fire pits and food trucks. Free kids' skates to borrow while supplies last.",
-   "url": "https://www.muni.org/departments/parks_and_recreation/trail_skate.php"
-  },
-  {
-   "id": "2026-12-23-elf-tales-storybook-sessions-at-hotel-alyeska",
-   "date": "2026-12-23",
-   "time": "5 PM",
-   "title": "Elf Tales: Storybook Sessions at Hotel Alyeska",
-   "category": "Family & Outdoors",
-   "venue": "Hotel Alyeska, 1000 Arlberg Ave (Harding Room)",
-   "town": "Girdwood",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "17:00",
-   "url": "https://www.visitgirdwood.com/events/elf-tales-storybook-sessions-hotel-alyeska"
-  },
-  {
-   "id": "2026-12-23-907-alehouse-wednesday-unplugged-jared-woods",
-   "date": "2026-12-23",
-   "time": "6 PM",
-   "title": "907 Alehouse Wednesday Unplugged: Jared Woods",
-   "category": "Music",
-   "venue": "907 Alehouse & Grill, 8001 Old Seward Hwy",
-   "town": "Anchorage",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "start": "18:00",
-   "end": "21:00",
-   "note": "Acoustic set, 6–9 PM.",
-   "url": "https://www.907ale.com/"
-  },
-  {
-   "id": "2026-12-23-santa-fire-truck-parade-in-girdwood",
-   "date": "2026-12-23",
-   "time": "6 PM",
-   "title": "Santa Fire Truck Parade in Girdwood",
-   "category": "Seasonal",
-   "venue": "Streets of Girdwood",
-   "town": "Girdwood",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "18:00",
-   "note": "Santa rolls through town on a fire truck, ending at Alyeska Resort.",
-   "url": "https://www.visitgirdwood.com/events/santa-fire-truck-parade-in-girdwood"
-  },
-  {
-   "id": "2026-12-23-candlelight-christmas-classics-at-49th-state-brewing",
-   "date": "2026-12-23",
-   "time": "6:30 PM",
-   "title": "Candlelight: Christmas Classics at 49th State Brewing",
-   "category": "Music",
-   "venue": "49th State Brewing, 717 W 3rd Ave",
-   "town": "Anchorage",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "start": "18:30",
-   "note": "String quartet plays Christmas classics by candlelight.",
-   "url": "https://www.49thstatebrewing.com/calendar/cndlelight-christmas-classics/"
-  },
-  {
    "id": "2026-12-23-frosty-film-fest-at-hotel-alyeska",
    "date": "2026-12-23",
    "time": "8 PM",
@@ -840,7 +637,7 @@
     "2026-12-25"
    ],
    "start": "20:00",
-   "note": "Bean-bag holiday movies: Elf (Dec 23), The Polar Express (Dec 24), A Christmas Story (Dec 25).",
+   "note": "Bean-bag holiday movies: The Polar Express (Dec 24), A Christmas Story (Dec 25).",
    "url": "https://www.visitgirdwood.com/events/frosty-film-fest"
   },
   {
