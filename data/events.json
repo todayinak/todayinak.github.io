@@ -172,7 +172,7 @@
   {
    "id": "2026-12-11-photos-with-santa-at-dimond-center",
    "date": "2026-12-16",
-   "time": "Wed–Sat noon–8 PM, Sun noon–7 PM, through Thu Dec 24",
+   "time": "Wed Dec 23 noon–8 PM; Thu Dec 24 noon–6 PM",
    "title": "Photos with Santa at Dimond Center",
    "category": "Seasonal",
    "venue": "Dimond Center, 800 E Dimond Blvd",
@@ -871,21 +871,6 @@
    "url": "https://crossingak.org/christmas-eve"
   },
   {
-   "id": "2026-12-24-game-night-at-gerrish-library",
-   "date": "2026-12-24",
-   "time": "4 PM",
-   "title": "Game Night at Gerrish Library",
-   "category": "Family & Outdoors",
-   "venue": "Scott and Wesley Gerrish Library, 250 Egloff Dr",
-   "town": "Girdwood",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "16:00",
-   "end": "18:00",
-   "note": "Board, card, dice and console games at the Girdwood library.",
-   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21294"
-  },
-  {
    "id": "2026-12-24-christmas-eve-childrens-pageant-in-girdwood",
    "date": "2026-12-24",
    "time": "5 PM",
@@ -927,6 +912,35 @@
    "worth_the_drive": true,
    "note": "Open Christmas Eve candlelight worship service in Wasilla.",
    "url": "https://www.loglcms.org/events/christmas-eve-candlelight-worship-service/"
+  },
+  {
+   "id": "2026-12-24-christmas-eve-skate-with-santa-claus",
+   "date": "2026-12-24",
+   "time": "11 AM–3 PM",
+   "title": "Christmas Eve Skate with Santa Claus",
+   "category": "Seasonal",
+   "venue": "Kevin Bell Arena, 3150 Homer Spit Rd",
+   "town": "Homer",
+   "price": "Free",
+   "ages": "All ages",
+   "start": "11:00",
+   "end": "15:00",
+   "note": "Santa hits the ice before his big night. Canned food donations welcome.",
+   "url": "https://www.facebook.com/events/1114846711572213/"
+  },
+  {
+   "id": "2026-12-24-christmas-on-the-farm-at-williams-reindeer-farm",
+   "date": "2026-12-24",
+   "time": "1 PM & 2 PM tours",
+   "title": "Christmas on the Farm at Williams Reindeer Farm",
+   "category": "Seasonal",
+   "venue": "Williams Reindeer Farm, 5561 S Bodenburg Loop",
+   "town": "Palmer",
+   "price": "$20 ages 12+; $17 ages 3–11 & Alaska residents with ID; 2 & under free",
+   "ages": "All ages",
+   "start": "13:00",
+   "note": "Santa, the Grinch, reindeer and a bonfire. Limited spots, so book ahead.",
+   "url": "https://fareharbor.com/reindeerfarm/items/4919/"
   },
   {
    "id": "2026-12-25-christmas-friendship-dinner-community-meal",
