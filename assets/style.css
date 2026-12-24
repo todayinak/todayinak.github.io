@@ -1042,6 +1042,7 @@ html[data-theme="light"] .pick-ctrl,html[data-theme="blush"] .pick-ctrl{box-shad
 .home-picks-pills{margin:14px 0 8px}
 .homepills{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .homepills li:last-child{grid-column:1 / -1}
+.homepills li.homepick-wide{grid-column:1 / -1}
 .homepills a{
   display:inline-flex;align-items:center;justify-content:center;gap:6px;width:100%;
   box-sizing:border-box;min-height:48px;padding:10px 14px;
