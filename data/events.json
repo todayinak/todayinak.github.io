@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "timezone_note": "All times are Alaska time (AKDT through Sat Oct 31, AKST from Sun Nov 1).",
  "disclaimer": "Details can change. Check with the organizer before you go.",
  "events": [
@@ -170,29 +170,6 @@
    "url": "https://www.alaskazoo.org/event-calendar/2026/december-9-weekly-community-storytime"
   },
   {
-   "id": "2026-12-11-photos-with-santa-at-dimond-center",
-   "date": "2026-12-16",
-   "time": "Thu Dec 24 noon–6 PM",
-   "title": "Photos with Santa at Dimond Center",
-   "category": "Seasonal",
-   "venue": "Dimond Center, 800 E Dimond Blvd",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "extra_dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-23",
-    "2026-12-24"
-   ],
-   "start": "12:00",
-   "end": "20:00",
-   "note": "Free Santa photos at the mall. Nonperishable food donations for Food Bank of Alaska are welcome.",
-   "url": "https://dimondcenter.com/events/"
-  },
-  {
    "id": "2026-12-02-geeks-who-drink-trivia-at-odd-man-rush",
    "date": "2026-12-16",
    "time": "6 PM",
@@ -228,28 +205,6 @@
    "worth_the_drive": true,
    "note": "Weekly Wednesday open mic.",
    "url": "https://fairviewtalkeetna.com/pages/live-music"
-  },
-  {
-   "id": "2026-12-18-free-photos-with-santa-at-midtown-mall",
-   "date": "2026-12-18",
-   "time": "Fri–Sat 10 AM–6 PM, Sun noon–5 PM, Mon–Thu Dec 21–24 10 AM–6 PM",
-   "title": "Free Photos with Santa at Midtown Mall",
-   "category": "Seasonal",
-   "venue": "Midtown Mall, 600 E Northern Lights Blvd",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "extra_dates": [
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24"
-   ],
-   "start": "10:00",
-   "note": "Real-bearded Santa with a professional photographer, free.",
-   "url": "https://midtownmall.com/alaskan-crafted-holiday-markets/"
   },
   {
    "id": "2026-12-18-planetarium-cartoons-in-the-dome-kiru-and-the-lost-moon",
@@ -322,24 +277,6 @@
    "start": "15:00",
    "note": "Lakeside saunas and cold plunge.",
    "url": "https://adventurealaska.net/local-events/"
-  },
-  {
-   "id": "2026-12-18-holiday-film-elf-pg",
-   "date": "2026-12-18",
-   "time": "Thu Dec 24 11:30 AM",
-   "title": "Holiday Film: Elf (PG)",
-   "category": "Family & Outdoors",
-   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
-   "town": "Anchorage",
-   "price": "$8 general; $7 ages 12 & under, seniors 65+, students",
-   "ages": "All ages",
-   "extra_dates": [
-    "2026-12-20",
-    "2026-12-24"
-   ],
-   "start": "16:00",
-   "note": "Holiday screening at Bear Tooth. Under 21 must sit with a parent or guardian in the main theater.",
-   "url": "https://beartooththeatre.filmbot.com/movies/elf/"
   },
   {
    "id": "2026-12-18-brighter-winter-nights-peak-nightly",
@@ -469,28 +406,6 @@
    "url": "https://captaincook.com/event/nerdvana-trivia-night-whales-tail/2026-12-18/"
   },
   {
-   "id": "2026-12-12-alaskan-crafted-holiday-markets-at-midtown-mall",
-   "date": "2026-12-19",
-   "time": "10 AM–5 PM daily (Mon Dec 21–Thu Dec 24)",
-   "title": "Alaskan Crafted Holiday Markets at Midtown Mall",
-   "category": "Seasonal",
-   "venue": "Midtown Mall, 600 E Northern Lights Blvd",
-   "town": "Anchorage",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "extra_dates": [
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24"
-   ],
-   "start": "10:00",
-   "end": "17:00",
-   "note": "Rotating Alaska makers each market: jewelry, decor, art, baked treats and gifts.",
-   "url": "https://midtownmall.com/alaskan-crafted-holiday-markets/"
-  },
-  {
    "id": "2026-12-19-craft-time-at-loussac",
    "date": "2026-12-19",
    "time": "10 AM",
@@ -543,29 +458,9 @@
    "url": "https://beartooththeatre.filmbot.com/movies/die-hard/"
   },
   {
-   "id": "2026-12-20-letters-to-santa-at-hotel-alyeska",
-   "date": "2026-12-20",
-   "time": "Daily 9 AM–4 PM through Thu Dec 24",
-   "title": "Letters to Santa at Hotel Alyeska",
-   "category": "Family & Outdoors",
-   "venue": "Hotel Alyeska front desk (2nd floor), 1000 Arlberg Ave",
-   "town": "Girdwood",
-   "price": "Price not listed",
-   "ages": "All ages",
-   "extra_dates": [
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24"
-   ],
-   "start": "09:00",
-   "note": "Write a wish list with Santa's helpers and send it to the North Pole.",
-   "url": "https://www.visitgirdwood.com/events/letters-to-santa-hotel-alyeska"
-  },
-  {
    "id": "2026-12-21-holiday-film-how-the-grinch-stole-christmas-pg",
    "date": "2026-12-21",
-   "time": "Dec 24 2:30 PM; Dec 26 4 PM",
+   "time": "Dec 26 4 PM",
    "title": "Holiday Film: How the Grinch Stole Christmas (PG)",
    "category": "Family & Outdoors",
    "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
@@ -637,107 +532,8 @@
     "2026-12-25"
    ],
    "start": "20:00",
-   "note": "Bean-bag holiday movies: The Polar Express (Dec 24), A Christmas Story (Dec 25).",
+   "note": "Bean-bag holiday movies: A Christmas Story (Dec 25).",
    "url": "https://www.visitgirdwood.com/events/frosty-film-fest"
-  },
-  {
-   "id": "2026-12-24-family-christmas-movie-matinee-at-loussac",
-   "date": "2026-12-24",
-   "time": "2 PM",
-   "title": "Family Christmas Movie Matinee at Loussac",
-   "category": "Family & Outdoors",
-   "venue": "Z.J. Loussac Library, 3600 Denali St",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "14:00",
-   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21237"
-  },
-  {
-   "id": "2026-12-24-christmas-eve-at-the-crossing-chugiak-and-anchorage",
-   "date": "2026-12-24",
-   "time": "2:30 & 4 PM (Chugiak); 6:30 PM (Anchorage)",
-   "title": "Christmas Eve at The Crossing (Chugiak & Anchorage)",
-   "category": "Seasonal",
-   "venue": "The Crossing North & South Campuses",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "14:30",
-   "note": "Open Christmas Eve services at North Campus (22208 Birchwood Loop Rd, Chugiak) at 2:30 and 4 PM, and South Campus (7434 Jewel Lake Rd, Anchorage) at 6:30 PM.",
-   "url": "https://crossingak.org/christmas-eve"
-  },
-  {
-   "id": "2026-12-24-christmas-eve-childrens-pageant-in-girdwood",
-   "date": "2026-12-24",
-   "time": "5 PM",
-   "title": "Christmas Eve Children's Pageant in Girdwood",
-   "category": "Seasonal",
-   "venue": "Hotel Alyeska, 1000 Arlberg Ave (Columbia Ballroom)",
-   "town": "Girdwood",
-   "price": "Price not listed",
-   "ages": "All ages",
-   "start": "17:00",
-   "note": "30-year tradition hosted by Girdwood Chapel and Chapel of Our Lady of the Snows; kids join in as lambs, shepherds or angels (arrive by 4 PM).",
-   "url": "https://www.visitgirdwood.com/events/christmas-eve-childrens-pageant"
-  },
-  {
-   "id": "2026-12-24-mountain-city-church-christmas-eve-candlelight-service",
-   "date": "2026-12-24",
-   "time": "5 PM & 7 PM",
-   "title": "Mountain City Church Christmas Eve Candlelight Service",
-   "category": "Seasonal",
-   "venue": "Mountain City Church, 6401 E Northern Lights Blvd",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "17:00",
-   "note": "Open family candlelight Christmas Eve services at 5 PM and 7 PM.",
-   "url": "https://mountaincity.church/events/christmas-eve-service-4/2026-12-24/1/"
-  },
-  {
-   "id": "2026-12-24-lamb-of-god-lutheran-christmas-eve-candlelight-service",
-   "date": "2026-12-24",
-   "time": "6:30 PM",
-   "title": "Lamb of God Lutheran Christmas Eve Candlelight Service",
-   "category": "Seasonal",
-   "venue": "Lamb of God Lutheran Church, 1221 N Church Rd",
-   "town": "Wasilla",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "18:30",
-   "worth_the_drive": true,
-   "note": "Open Christmas Eve candlelight worship service in Wasilla.",
-   "url": "https://www.loglcms.org/events/christmas-eve-candlelight-worship-service/"
-  },
-  {
-   "id": "2026-12-24-christmas-eve-skate-with-santa-claus",
-   "date": "2026-12-24",
-   "time": "11 AM–3 PM",
-   "title": "Christmas Eve Skate with Santa Claus",
-   "category": "Seasonal",
-   "venue": "Kevin Bell Arena, 3150 Homer Spit Rd",
-   "town": "Homer",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "11:00",
-   "end": "15:00",
-   "note": "Santa hits the ice before his big night. Canned food donations welcome.",
-   "url": "https://www.facebook.com/events/1114846711572213/"
-  },
-  {
-   "id": "2026-12-24-christmas-on-the-farm-at-williams-reindeer-farm",
-   "date": "2026-12-24",
-   "time": "1 PM & 2 PM tours",
-   "title": "Christmas on the Farm at Williams Reindeer Farm",
-   "category": "Seasonal",
-   "venue": "Williams Reindeer Farm, 5561 S Bodenburg Loop",
-   "town": "Palmer",
-   "price": "$20 ages 12+; $17 ages 3–11 & Alaska residents with ID; 2 & under free",
-   "ages": "All ages",
-   "start": "13:00",
-   "note": "Santa, the Grinch, reindeer and a bonfire. Limited spots, so book ahead.",
-   "url": "https://fareharbor.com/reindeerfarm/items/4919/"
   },
   {
    "id": "2026-12-25-christmas-friendship-dinner-community-meal",
