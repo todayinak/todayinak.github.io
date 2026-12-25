@@ -758,17 +758,17 @@
   {
    "id": "2026-12-25-christmas-day-buffet-at-crimson",
    "date": "2026-12-25",
-   "time": "12 PM",
+   "time": "12–5 PM",
    "title": "Christmas Day Buffet at Crimson",
    "category": "Food & Drink",
    "venue": "Crimson at The Wildbirch Hotel, 239 W 4th Ave",
    "town": "Anchorage",
-   "price": "Price not listed",
+   "price": "$100 per adult",
    "ages": "Ages not listed",
    "start": "12:00",
    "end": "17:00",
-   "note": "Prime rib, honey-glazed ham, halibut Olympia and holiday sides.",
-   "url": "https://meetmedowntownanchorage.com/all-events/"
+   "note": "Prime rib, honey-glazed ham, halibut Olympia and holiday sides. Last reservation 5 PM.",
+   "url": "https://www.wildbirchhotel.com/events"
   },
   {
    "id": "2026-12-25-christmas-day-buffet-at-hotel-alyeska",
@@ -803,6 +803,21 @@
    "end": "21:00",
    "note": "Christmas-themed cocktail pop-up with over-the-top decorations.",
    "url": "https://www.visitgirdwood.com/events/p0su6q0q67sgygqfpwozmtt980ymzr-frpnb-ksk53-lrpfj"
+  },
+  {
+   "id": "2026-12-25-trail-skate-at-centennial-park",
+   "date": "2026-12-25",
+   "time": "6 AM–11 PM",
+   "title": "Trail Skate at Centennial Park",
+   "category": "Family & Outdoors",
+   "venue": "Centennial Park Campground, 8400 Starview Dr",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "All ages",
+   "start": "06:00",
+   "end": "23:00",
+   "note": "Lighted quarter-mile skating loop through the trees, open during park hours. Bring your own skates. Check ice conditions first.",
+   "url": "https://www.muni.org/departments/parks_and_recreation/trail_skate.php"
   },
   {
    "id": "2026-12-26-ski-your-age-at-birch-hill",
