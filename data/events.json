@@ -437,7 +437,7 @@
     "2026-12-26"
    ],
    "start": "13:00",
-   "note": "1 PM matinee on Sat Dec 26. Under 21 must sit with a parent or guardian in the main theater.",
+   "note": "1 PM matinee on Wed Dec 23 and Sat Dec 26. Under 21 must sit with a parent or guardian in the main theater.",
    "url": "https://beartooththeatre.filmbot.com/movies/home-alone/"
   },
   {
@@ -460,7 +460,7 @@
   {
    "id": "2026-12-21-holiday-film-how-the-grinch-stole-christmas-pg",
    "date": "2026-12-21",
-   "time": "Dec 26 4 PM",
+   "time": "Dec 24 2:30 PM; Dec 26 4 PM",
    "title": "Holiday Film: How the Grinch Stole Christmas (PG)",
    "category": "Family & Outdoors",
    "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
@@ -532,13 +532,28 @@
     "2026-12-25"
    ],
    "start": "20:00",
-   "note": "Bean-bag holiday movies: A Christmas Story (Dec 25).",
+   "note": "Bean-bag holiday movies: Elf (Dec 23), The Polar Express (Dec 24), A Christmas Story (Dec 25).",
    "url": "https://www.visitgirdwood.com/events/frosty-film-fest"
+  },
+  {
+   "id": "2026-12-25-trail-skate-at-centennial-park",
+   "date": "2026-12-25",
+   "time": "6 AM–11 PM",
+   "title": "Trail Skate at Centennial Park",
+   "category": "Family & Outdoors",
+   "venue": "Centennial Park Campground, 8400 Starview Dr",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "All ages",
+   "start": "06:00",
+   "end": "23:00",
+   "note": "Lighted quarter-mile skating loop through the trees, open during park hours. Bring your own skates. Check ice conditions first.",
+   "url": "https://www.muni.org/departments/parks_and_recreation/trail_skate.php"
   },
   {
    "id": "2026-12-25-christmas-friendship-dinner-community-meal",
    "date": "2026-12-25",
-   "time": "11 AM",
+   "time": "11 AM–3 PM",
    "title": "Christmas Friendship Dinner (Community Meal)",
    "category": "Seasonal",
    "venue": "Menard Sports Center turf arena, 1001 S Clapp St",
@@ -601,19 +616,18 @@
    "url": "https://www.visitgirdwood.com/events/p0su6q0q67sgygqfpwozmtt980ymzr-frpnb-ksk53-lrpfj"
   },
   {
-   "id": "2026-12-25-trail-skate-at-centennial-park",
+   "id": "2026-12-25-free-christmas-dinner-at-the-carousel-lounge",
    "date": "2026-12-25",
-   "time": "6 AM–11 PM",
-   "title": "Trail Skate at Centennial Park",
-   "category": "Family & Outdoors",
-   "venue": "Centennial Park Campground, 8400 Starview Dr",
+   "time": "4 PM",
+   "title": "Free Christmas Dinner at the Carousel Lounge",
+   "category": "Food & Drink",
+   "venue": "The Carousel Lounge, 3206 Spenard Rd",
    "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "06:00",
-   "end": "23:00",
-   "note": "Lighted quarter-mile skating loop through the trees, open during park hours. Bring your own skates. Check ice conditions first.",
-   "url": "https://www.muni.org/departments/parks_and_recreation/trail_skate.php"
+   "price": "Free for customers",
+   "ages": "Ages not listed",
+   "start": "16:00",
+   "note": "Bring a dish to share if you like.",
+   "url": "https://carouselalaska.com/events/free-christma"
   },
   {
    "id": "2026-12-26-ski-your-age-at-birch-hill",
@@ -750,6 +764,21 @@
    "url": "https://www.activekids.com/anchorage-ak/classes/kwanzaa-ball-umoja-unity-2026"
   },
   {
+   "id": "2026-12-26-athabascan-fiddlers-dance-and-potluck-at-the-nave",
+   "date": "2026-12-26",
+   "time": "7 PM",
+   "title": "Athabascan Fiddlers Dance & Potluck at The Nave",
+   "category": "Music",
+   "venue": "The Nave, 3502 Spenard Rd",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "19:00",
+   "end": "23:00",
+   "note": "Live Athabascan fiddle music, dancing and a shared potluck.",
+   "url": "https://www.thenavespenard.com/upcoming-events"
+  },
+  {
    "id": "2026-12-26-fishing-for-cats-barn-dance",
    "date": "2026-12-26",
    "time": "7 PM",
@@ -764,6 +793,21 @@
    "worth_the_drive": true,
    "note": "Community barn dance with live music by Fishing for Cats.",
    "url": "https://sitkaarts.com/events-list/"
+  },
+  {
+   "id": "2026-12-26-ken-peltier-and-friends-unplugged-at-palmer-alehouse",
+   "date": "2026-12-26",
+   "time": "7 PM",
+   "title": "Ken Peltier & Friends Unplugged at Palmer Alehouse",
+   "category": "Music",
+   "venue": "Palmer Alehouse, 320 E Dahlia Ave",
+   "town": "Palmer",
+   "price": "$23.18 with fees",
+   "ages": "21+",
+   "start": "19:00",
+   "end": "22:00",
+   "note": "Acoustic Americana. Doors 6 PM.",
+   "url": "https://www.eventbrite.com/e/palmer-alehouse-unplugged-ken-peltier-and-friends-tickets-2005726342483"
   },
   {
    "id": "2026-12-26-merry-masher-fat-bike-race",
@@ -793,6 +837,20 @@
    "url": "https://www.oddmanrushbrewing.com/events"
   },
   {
+   "id": "2026-12-26-post-christmas-dance-at-anchorage-social-dance-club",
+   "date": "2026-12-26",
+   "time": "Lesson 7 PM, dance 8 PM",
+   "title": "Post-Christmas Dance at Anchorage Social Dance Club",
+   "category": "Nightlife",
+   "venue": "Anchorage Social Dance Club, 549 W International Airport Rd #B8",
+   "town": "Anchorage",
+   "price": "$20 nonmembers; $15 members",
+   "ages": "Ages not listed",
+   "start": "19:00",
+   "note": "Free East Coast Swing lesson at 7 PM, then social dancing and a potluck.",
+   "url": "https://www.anchoragesocialdanceclub.com/"
+  },
+  {
    "id": "2026-12-26-yachtly-crew-at-907-alehouse",
    "date": "2026-12-26",
    "time": "7 PM",
@@ -820,6 +878,20 @@
    "start": "21:00",
    "note": "Late-night DJ set until 1:30 AM.",
    "url": "https://captaincook.com/event/dj-3rdgeorge-at-whales-tail/2026-12-26/"
+  },
+  {
+   "id": "2026-12-26-glacier-blues-band-at-the-carousel-lounge",
+   "date": "2026-12-26",
+   "time": "9 PM",
+   "title": "Glacier Blues Band at the Carousel Lounge",
+   "category": "Music",
+   "venue": "The Carousel Lounge, 3206 Spenard Rd",
+   "town": "Anchorage",
+   "price": "No cover",
+   "ages": "Ages not listed",
+   "start": "21:00",
+   "note": "Blues night in Spenard.",
+   "url": "https://www.carouselalaska.com/events"
   },
   {
    "id": "2026-12-26-rogues-and-wenches-live-at-the-sitz",
@@ -865,6 +937,20 @@
    "url": "https://arcticvalley.org/"
   },
   {
+   "id": "2026-12-27-talkeetna-curling-open-house",
+   "date": "2026-12-27",
+   "time": "2 PM",
+   "title": "Talkeetna Curling Open House",
+   "category": "Sports",
+   "venue": "Talkeetna Curling, 13930 E Timber Wolf Loop",
+   "town": "Talkeetna",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "14:00",
+   "note": "An afternoon of free curling. Everyone is welcome.",
+   "url": "https://www.facebook.com/events/1686465579795073/"
+  },
+  {
    "id": "2026-12-27-citations-needed-three-unwise-men",
    "date": "2026-12-27",
    "time": "6:30 PM",
@@ -877,6 +963,21 @@
    "start": "18:30",
    "note": "Slideshow comedy: presenters argue preposterous takes on the month's theme, part stand-up, part improv, part show and tell.",
    "url": "https://www.rubberptarmigan.com/events/citations-needed-three-unwise-men-the-broken-blender"
+  },
+  {
+   "id": "2026-12-28-christmas-movies-at-beach-lake-chalet",
+   "date": "2026-12-28",
+   "time": "10 AM",
+   "title": "Christmas Movies at Beach Lake Chalet",
+   "category": "Family & Outdoors",
+   "venue": "Beach Lake Chalet, 17300 S Birchwood Loop Rd",
+   "town": "Chugiak",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "10:00",
+   "end": "14:00",
+   "note": "Holiday movie time for families over winter break.",
+   "url": "https://www.facebook.com/events/1843880136761381/"
   },
   {
    "id": "2026-12-28-early-literacy-games-at-loussac",
@@ -981,6 +1082,20 @@
    "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21248"
   },
   {
+   "id": "2026-12-29-glaze-of-glory-donut-ski-relay",
+   "date": "2026-12-29",
+   "time": "6:30 PM",
+   "title": "Glaze of Glory Donut Ski Relay",
+   "category": "Sports",
+   "venue": "Government Peak Recreation Area, 10690 N Mountain Trails Dr",
+   "town": "Palmer",
+   "price": "$40 team, $10 solo online; $60 team, $15 solo day of",
+   "ages": "Ages not listed",
+   "start": "18:30",
+   "note": "Eat a donut, ski a short loop, tag your teammate. Check-in 5:30 PM. Benefits Mat-Su Ski Club.",
+   "url": "https://www.skireg.com/nordjork-glaze-of-glory-palmer-ak"
+  },
+  {
    "id": "2026-12-30-lego-day-at-wasilla-public-library",
    "date": "2026-12-30",
    "time": "2 PM",
@@ -1055,6 +1170,20 @@
    "url": "https://www.beartoothak.com/"
   },
   {
+   "id": "2026-12-30-new-york-dog-film-festival-at-the-porcupine",
+   "date": "2026-12-30",
+   "time": "6 PM",
+   "title": "New York Dog Film Festival at the Porcupine",
+   "category": "Arts & Talks",
+   "venue": "Porcupine Theater, 106 W Pioneer Ave",
+   "town": "Homer",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "18:00",
+   "note": "Nearly two hours of short films about dogs and their people.",
+   "url": "https://porcupinetheater.com/movies/2026-new-york-dog-film-festival/"
+  },
+  {
    "id": "2026-12-31-junior-ranger-tree-mendous-trees",
    "date": "2026-12-31",
    "time": "10 AM",
@@ -1083,6 +1212,21 @@
    "end": "12:30",
    "note": "Indoor play and a noon countdown for little ones.",
    "url": "https://theplayspotak.com/"
+  },
+  {
+   "id": "2026-12-31-new-years-eve-storytime-at-soldotna-library",
+   "date": "2026-12-31",
+   "time": "10:30 AM",
+   "title": "New Year's Eve Storytime at Soldotna Library",
+   "category": "Family & Outdoors",
+   "venue": "Soldotna Public Library",
+   "town": "Soldotna",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "10:30",
+   "end": "11:30",
+   "note": "Story, songs, confetti popper craft and a balloon drop. Please register.",
+   "url": "https://soldotna.libcal.com/event/17918183"
   },
   {
    "id": "2026-12-31-midnight-at-the-library-noon-party-at-gerrish",
@@ -1144,6 +1288,21 @@
    "url": "https://captaincook.com/event/new-years-eve-party-at-the-whales-tail/"
   },
   {
+   "id": "2026-12-31-new-years-eve-at-pearl-with-dj-kizmet",
+   "date": "2026-12-31",
+   "time": "4 PM",
+   "title": "New Year's Eve at Pearl with DJ Kizmet",
+   "category": "Food & Drink",
+   "venue": "Pearl, 417 D St",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "16:00",
+   "end": "00:00",
+   "note": "Dinner menu, DJ, disco ball drop and a midnight champagne toast. Reservations encouraged.",
+   "url": "https://www.facebook.com/events/1207097058578967/"
+  },
+  {
    "id": "2026-12-31-church-on-the-rock-new-years-eve-bash",
    "date": "2026-12-31",
    "time": "5 PM",
@@ -1187,6 +1346,21 @@
    "start": "17:30",
    "note": "Multiplayer Kinetarium gaming on the planetarium dome using smartphones.",
    "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=t51jbbsr7vebn6flvsg1to4njk"
+  },
+  {
+   "id": "2026-12-31-eagle-river-new-years-eve-fireworks",
+   "date": "2026-12-31",
+   "time": "6 PM, fireworks at 8 PM",
+   "title": "Eagle River New Year's Eve Fireworks",
+   "category": "Seasonal",
+   "venue": "Lions Park, 18344 Eagle River Rd",
+   "town": "Eagle River",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "18:00",
+   "end": "20:00",
+   "note": "Food trucks and fire pits from 6 PM, fireworks at 8 PM.",
+   "url": "https://www.facebook.com/events/1528311679218846/"
   },
   {
    "id": "2026-12-31-uaa-seawolves-hockey-vs-colorado-college",
@@ -1263,6 +1437,36 @@
    "url": "https://kodiak.org/event/new-years-eve-fireworks-over-the-kodiak-waterfront/"
   },
   {
+   "id": "2026-12-31-valdez-new-years-eve-fireworks",
+   "date": "2026-12-31",
+   "time": "7:30 PM, fireworks at 8 PM",
+   "title": "Valdez New Year's Eve Fireworks",
+   "category": "Seasonal",
+   "venue": "Valdez Convention and Civic Center, 314 Clifton Dr",
+   "town": "Valdez",
+   "price": "Free",
+   "ages": "All ages",
+   "start": "19:30",
+   "end": "20:30",
+   "worth_the_drive": true,
+   "note": "Cocoa, cookies and a new film for the city's 125th anniversary, then fireworks over the water.",
+   "url": "https://www.facebook.com/events/1183861700785328/"
+  },
+  {
+   "id": "2026-12-31-alaska-west-air-new-years-eve-fireworks",
+   "date": "2026-12-31",
+   "time": "8 PM",
+   "title": "Alaska West Air New Year's Eve Fireworks",
+   "category": "Seasonal",
+   "venue": "Alaska West Air, 45495 Citabria St",
+   "town": "Nikiski",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "20:00",
+   "note": "Bonfire, hot cocoa and fireworks at 8 PM.",
+   "url": "https://www.facebook.com/events/1198291396469441/"
+  },
+  {
    "id": "2026-12-31-annual-sparktacular-fireworks-celebration",
    "date": "2026-12-31",
    "time": "8 PM",
@@ -1276,6 +1480,50 @@
    "worth_the_drive": true,
    "note": "New Year's Eve fireworks launched from UAF West Ridge at 8 PM (roads/trails near staging close ~7 PM; also livestreamed by UAF).",
    "url": "https://www.explorefairbanks.com/event/annual-sparktacular-fireworks-celebration/9783/"
+  },
+  {
+   "id": "2026-12-31-godzilla-your-new-year-at-the-porcupine",
+   "date": "2026-12-31",
+   "time": "8 PM",
+   "title": "GODZILLA Your New Year at the Porcupine",
+   "category": "Nightlife",
+   "venue": "Porcupine Theater, 106 W Pioneer Ave",
+   "town": "Homer",
+   "price": "Price not listed",
+   "ages": "21+",
+   "start": "20:00",
+   "note": "DJ Disco Kitchen, food and a midnight floor show. Drink sales benefit South Peninsula Behavioral Health Services.",
+   "url": "https://porcupinetheater.com/special_events/godzilla-your-new-year/"
+  },
+  {
+   "id": "2026-12-31-homer-new-years-eve-fireworks",
+   "date": "2026-12-31",
+   "time": "8 PM",
+   "title": "Homer New Year's Eve Fireworks",
+   "category": "Seasonal",
+   "venue": "Mariner Park, 1875 Homer Spit Rd",
+   "town": "Homer",
+   "price": "Free to watch",
+   "ages": "Ages not listed",
+   "start": "20:00",
+   "worth_the_drive": true,
+   "note": "Community-funded show of about 18 minutes.",
+   "url": "https://www.facebook.com/events/29240543302239187/"
+  },
+  {
+   "id": "2026-12-31-new-years-eve-dance-party-at-anchorage-social-dance-club",
+   "date": "2026-12-31",
+   "time": "8 PM",
+   "title": "New Year's Eve Dance Party at Anchorage Social Dance Club",
+   "category": "Nightlife",
+   "venue": "Anchorage Social Dance Club, 549 W International Airport Rd #B8",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "20:00",
+   "end": "01:00",
+   "note": "Social dancing into the new year.",
+   "url": "https://www.anchoragesocialdanceclub.com/"
   },
   {
    "id": "2026-12-31-new-years-eve-with-h3-at-907-alehouse",
@@ -1292,6 +1540,36 @@
    "url": "https://www.facebook.com/907alehouse/"
   },
   {
+   "id": "2026-12-31-bada-bing-new-years-eve-at-bernies",
+   "date": "2026-12-31",
+   "time": "9 PM",
+   "title": "Bada Bing New Year's Eve at Bernie's",
+   "category": "Nightlife",
+   "venue": "Bernie's Bungalow Lounge, 626 D St",
+   "town": "Anchorage",
+   "price": "$15 presale; $20 at the door",
+   "ages": "21+",
+   "start": "21:00",
+   "end": "02:00",
+   "note": "DJs CLAYNATION and Mark Jacobs. Mob attire encouraged.",
+   "url": "https://www.eventbrite.com/e/bada-bing-nye-tickets-2006613061684"
+  },
+  {
+   "id": "2026-12-31-electric-ak-new-years-eve-with-eyezic",
+   "date": "2026-12-31",
+   "time": "9 PM",
+   "title": "Electric AK New Year's Eve with Eyezic",
+   "category": "Nightlife",
+   "venue": "Club Nyt Lyt, 221 E 5th Ave",
+   "town": "Anchorage",
+   "price": "From $23.18 with fees",
+   "ages": "21+",
+   "start": "21:00",
+   "end": "06:00",
+   "note": "DC headliner Eyezic plus local DJs on two stages.",
+   "url": "https://www.eventbrite.com/e/electric-aks-7th-annual-new-years-eve-featuring-eyezic-tickets-2005762023205"
+  },
+  {
    "id": "2026-12-31-new-years-eve-torchlight-parade-and-fireworks-at-alyeska",
    "date": "2026-12-31",
    "time": "9 PM",
@@ -1304,6 +1582,49 @@
    "start": "21:00",
    "note": "Skiers carry torches down the mountain, followed by fireworks. Best view outside the Daylodge.",
    "url": "https://www.visitgirdwood.com/events/new-years-eve-torchlight-parade-alyeska-resort"
+  },
+  {
+   "id": "2026-12-31-new-years-eve-with-midnight-rose-at-the-carousel-lounge",
+   "date": "2026-12-31",
+   "time": "9 PM",
+   "title": "New Year's Eve with Midnight Rose at the Carousel Lounge",
+   "category": "Music",
+   "venue": "The Carousel Lounge, 3206 Spenard Rd",
+   "town": "Anchorage",
+   "price": "No cover",
+   "ages": "Ages not listed",
+   "start": "21:00",
+   "note": "Live band and dancing in Spenard.",
+   "url": "https://www.carouselalaska.com/events"
+  },
+  {
+   "id": "2026-12-31-new-years-eve-with-the-loathsome-doves-at-alices",
+   "date": "2026-12-31",
+   "time": "9 PM",
+   "title": "New Year's Eve with The Loathsome Doves at Alice's",
+   "category": "Music",
+   "venue": "Alice's Champagne Palace, 195 E Pioneer Ave",
+   "town": "Homer",
+   "price": "$15",
+   "ages": "21+",
+   "start": "21:00",
+   "end": "01:00",
+   "note": "Homer band rings in the new year. Construction-themed dress encouraged.",
+   "url": "https://www.eventbrite.com/e/nye-at-alices-with-the-loathsome-doves-tickets-2007329288939"
+  },
+  {
+   "id": "2026-12-31-new-years-eve-with-velvet-la-la-at-four-corners",
+   "date": "2026-12-31",
+   "time": "9 PM",
+   "title": "New Year's Eve with Velvet La La at Four Corners",
+   "category": "Music",
+   "venue": "Four Corners Lounge (Spurs Bar & Grill), 8000 E Palmer-Wasilla Hwy",
+   "town": "Palmer",
+   "price": "No cover",
+   "ages": "Ages not listed",
+   "start": "21:00",
+   "note": "Live music, prizes and a midnight countdown.",
+   "url": "https://www.facebook.com/events/2382099422556812/"
   },
   {
    "id": "2026-12-31-new-years-eve-with-the-jerry-wessling-band-at-everetts",
@@ -1336,6 +1657,20 @@
    "url": "https://www.eventbrite.com/e/the-midnight-revue-one-night-two-causes-endless-hope-tickets-2005230279746"
   },
   {
+   "id": "2026-12-31-hot-mess-new-years-eve-glow-party-at-the-mug-shot",
+   "date": "2026-12-31",
+   "time": "10 PM",
+   "title": "Hot Mess New Year's Eve Glow Party at the Mug-Shot",
+   "category": "Music",
+   "venue": "Mug-Shot Saloon",
+   "town": "Wasilla",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "22:00",
+   "note": "Glow light party with live band Hot Mess.",
+   "url": "https://www.facebook.com/events/1019240817607541/"
+  },
+  {
    "id": "2026-12-31-new-years-eve-with-dizgo-at-the-sitz",
    "date": "2026-12-31",
    "time": "Doors 9 PM, show 10 PM",
@@ -1364,6 +1699,21 @@
    "url": "https://runsignup.com/Race/AK/Anchorage/SkinnyRavenResolutionChallenge"
   },
   {
+   "id": "2027-01-01-kaladi-brothers-new-years-day-giving",
+   "date": "2027-01-01",
+   "time": "Hours vary by cafe",
+   "title": "Kaladi Brothers New Year's Day Giving",
+   "category": "Food & Drink",
+   "venue": "Kaladi Brothers Coffee cafes",
+   "town": "Anchorage",
+   "price": "Price of a drink",
+   "ages": "All ages",
+   "start": "08:00",
+   "end": "17:00",
+   "note": "All cafe drink sales go to The Children's Lunchbox. A few office-building cafes are closed.",
+   "url": "https://kaladi.com/pages/new-years-day-giving"
+  },
+  {
    "id": "2027-01-01-the-first-howl-trails-and-nog",
    "date": "2027-01-01",
    "time": "Trail race 10 AM; Nog Mile 1 PM",
@@ -1380,6 +1730,20 @@
    "url": "https://runsignup.com/Race/Events/AK/Palmer/TheFirstHowl"
   },
   {
+   "id": "2027-01-01-first-ski-and-snowshoe-at-eveline",
+   "date": "2027-01-01",
+   "time": "12 PM",
+   "title": "First Ski and Snowshoe at Eveline",
+   "category": "Family & Outdoors",
+   "venue": "Eveline State Recreation Site, off Alpine Meadows Dr",
+   "town": "Homer",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "12:00",
+   "note": "Guided tours, hot drinks, snacks and a warming fire. Ski, snowshoe or walk.",
+   "url": "https://www.kbbi.org/community-calendar/event/first-ski-and-snowshoe-14-12-2026-23-55-37"
+  },
+  {
    "id": "2027-01-01-uaa-seawolves-hockey-vs-colorado-college-1st-responders-nigh",
    "date": "2027-01-01",
    "time": "3 PM",
@@ -1392,6 +1756,36 @@
    "start": "15:00",
    "note": "1st Responders Night. It is also Scout Night with the Great Alaska Council, which sells discounted lower bowl tickets with a commemorative patch to registered Scouts and families.",
    "url": "https://goseawolves.com/sports/mens-ice-hockey/schedule"
+  },
+  {
+   "id": "2027-01-01-a-big-band-swing-holiday",
+   "date": "2027-01-01",
+   "time": "7 PM",
+   "title": "A Big Band Swing Holiday",
+   "category": "Music",
+   "venue": "Kenai Performers Black Box Theater, 44045 Kalifornsky Beach Rd",
+   "town": "Soldotna",
+   "price": "$15",
+   "ages": "Ages not listed",
+   "start": "19:00",
+   "end": "22:00",
+   "note": "Live big band swing and holiday favorites, with room to dance. Doors 6:45 PM.",
+   "url": "https://kenaiperformersinc.thundertix.com/events/275034"
+  },
+  {
+   "id": "2027-01-01-toa-samoa-2027-new-years-show",
+   "date": "2027-01-01",
+   "time": "8 PM–2 AM",
+   "title": "Toa Samoa 2027 New Year's Show",
+   "category": "Music",
+   "venue": "Continental Event Space, 2830 C St",
+   "town": "Anchorage",
+   "price": "$71.21–$129.89 on Eventbrite",
+   "ages": "21+",
+   "start": "20:00",
+   "end": "02:00",
+   "note": "New Year's night show headlined by Stockton's LLO, with Yungn Lil P and Stone II.",
+   "url": "https://www.eventbrite.com/e/toa-samoa-2027-new-years-show-tickets-2005236138269"
   },
   {
    "id": "2027-01-01-dizgo-live-at-the-sitz",
@@ -1411,19 +1805,19 @@
    "url": "https://shop.alyeskaresort.com/l/music/p/live-at-the-sitz-new"
   },
   {
-   "id": "2027-01-01-toa-samoa-2027-new-years-show",
-   "date": "2027-01-01",
-   "time": "8 PM–2 AM",
-   "title": "Toa Samoa 2027 New Year's Show",
-   "category": "Music",
-   "venue": "Continental Event Space, 2830 C St",
+   "id": "2027-01-02-kincaid-market",
+   "date": "2027-01-02",
+   "time": "11 AM",
+   "title": "Kincaid Market",
+   "category": "Make & Taste",
+   "venue": "Kincaid Chalet, Kincaid Park",
    "town": "Anchorage",
-   "price": "$71.21–$129.89 on Eventbrite",
-   "ages": "21+",
-   "start": "20:00",
-   "end": "02:00",
-   "note": "New Year's night show headlined by Stockton's LLO, with Yungn Lil P and Stone II.",
-   "url": "https://www.eventbrite.com/e/toa-samoa-2027-new-years-show-tickets-2005236138269"
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "11:00",
+   "end": "17:00",
+   "note": "Local vendors, handmade goods and artwork.",
+   "url": "https://www.facebook.com/AnchorageParksandRec/posts/1417221927112032/"
   },
   {
    "id": "2027-01-02-learn-to-curl-for-juniors-at-anchorage-curling-club",
@@ -1438,6 +1832,21 @@
    "start": "11:00",
    "note": "Junior session for ages 9 to 16 to try curling, with no experience or membership required. Register online ahead of time through the club's programs page.",
    "url": "https://anchorage.curling.io/programs"
+  },
+  {
+   "id": "2027-01-02-big-birds-adventure-at-the-planetarium",
+   "date": "2027-01-02",
+   "time": "11:30 AM",
+   "title": "Big Bird's Adventure at the Planetarium",
+   "category": "Family & Outdoors",
+   "venue": "Thomas Planetarium, Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "$6 plus museum admission; $3 members",
+   "ages": "Ages not listed",
+   "start": "11:30",
+   "end": "12:00",
+   "note": "Sesame Street friends explore the night sky. Recommended for ages 2 to 5.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=9m1bj5m809ekevqorbjlni4bt8_20270102T203000Z"
   },
   {
    "id": "2027-01-02-learn-to-curl-at-anchorage-curling-club",
@@ -1529,6 +1938,20 @@
    "url": "https://www.oddmanrushbrewing.com/events"
   },
   {
+   "id": "2027-01-02-nikiski-community-fireworks-show",
+   "date": "2027-01-02",
+   "time": "8 PM",
+   "title": "Nikiski Community Fireworks Show",
+   "category": "Seasonal",
+   "venue": "Nikiski (see event page for viewing location)",
+   "town": "Nikiski",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "20:00",
+   "note": "Community fireworks at 8 PM.",
+   "url": "https://www.facebook.com/events/4607739946149699/"
+  },
+  {
    "id": "2027-01-02-schaefer-mueller-and-the-neon-highway-at-four-corners",
    "date": "2027-01-02",
    "time": "9 PM–1 AM",
@@ -1542,6 +1965,21 @@
    "end": "01:00",
    "note": "Country singer-songwriter and full band playing country, rock and originals, with a dance floor.",
    "url": "https://www.facebook.com/events/1203028425400240/"
+  },
+  {
+   "id": "2027-01-03-chugiak-eagle-river-christmas-bird-count",
+   "date": "2027-01-03",
+   "time": "8 AM",
+   "title": "Chugiak-Eagle River Christmas Bird Count",
+   "category": "Family & Outdoors",
+   "venue": "Check in at Sleepy Dog Coffee",
+   "town": "Eagle River",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "08:00",
+   "end": "15:00",
+   "note": "Pick up a count sheet from 8 to 10 AM. No experience required.",
+   "url": "https://irp.cdn-website.com/12fb3460/files/uploaded/DecemberPrograms2026.pdf"
   },
   {
    "id": "2027-01-03-the-little-engine-that-could-with-kat-moore",
@@ -1629,6 +2067,21 @@
    "ages": "Ages not listed",
    "start": "14:30",
    "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21557"
+  },
+  {
+   "id": "2027-01-06-community-cafe-open-mic-at-the-nave",
+   "date": "2027-01-06",
+   "time": "6 PM",
+   "title": "Community Cafe Open Mic at The Nave",
+   "category": "Music",
+   "venue": "The Nave, 3502 Spenard Rd",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "18:00",
+   "end": "19:30",
+   "note": "Open to artists, veterans and active-duty military. All art forms welcome, with refreshments.",
+   "url": "https://www.thenavespenard.com/upcoming-events"
   },
   {
    "id": "2027-01-06-dish-cookbook-club",
@@ -2023,6 +2476,21 @@
    "url": "https://alaskamusic.live/kenai-peninsula"
   },
   {
+   "id": "2027-01-09-spenart-crawl-at-the-nave",
+   "date": "2027-01-09",
+   "time": "6 PM",
+   "title": "Spenart Crawl at The Nave",
+   "category": "Arts & Talks",
+   "venue": "The Nave, 3502 Spenard Rd",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "All ages",
+   "start": "18:00",
+   "end": "22:00",
+   "note": "Local vendors, family activities and art for Spenard Second Saturday.",
+   "url": "https://www.thenavespenard.com/upcoming-events"
+  },
+  {
    "id": "2027-01-09-anchorage-wolverines-vs-kenai-river-brown-bears",
    "date": "2027-01-09",
    "time": "7 PM",
@@ -2292,6 +2760,21 @@
    "start": "22:00",
    "note": "Touring Sublime tribute band.",
    "url": "https://www.visitgirdwood.com/events"
+  },
+  {
+   "id": "2027-01-16-alaska-music-summit-2027",
+   "date": "2027-01-16",
+   "time": "10 AM",
+   "title": "Alaska Music Summit 2027",
+   "category": "Arts & Talks",
+   "venue": "The Nave, 3502 Spenard Rd",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "10:00",
+   "end": "16:00",
+   "note": "Talks on production, promotion, touring and more. Lunch provided. Registration required.",
+   "url": "https://www.thenavespenard.com/upcoming-events"
   },
   {
    "id": "2027-01-16-wedding-edit-alaska-wedding-show",
@@ -2603,6 +3086,21 @@
    "url": "https://centertix.com/events/anchorage-symphony-shakespeare-sound-and-fury"
   },
   {
+   "id": "2027-01-24-muumuus-mimosas-and-mocktails-brunch",
+   "date": "2027-01-24",
+   "time": "11 AM",
+   "title": "Muumuus, Mimosas & Mocktails Brunch",
+   "category": "Food & Drink",
+   "venue": "The Nave, 3502 Spenard Rd",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "11:00",
+   "end": "14:00",
+   "note": "Tropical brunch with games and a silent auction, supporting Katie's Handprint.",
+   "url": "https://www.thenavespenard.com/upcoming-events"
+  },
+  {
    "id": "2027-01-24-shared-waters-marine-science-culture-and-community-day",
    "date": "2027-01-24",
    "time": "12 PM",
@@ -2706,6 +3204,20 @@
    "url": "https://www.rubberptarmigan.com/events"
   },
   {
+   "id": "2027-01-29-scared-scriptless-and-comedysportz-at-the-nave",
+   "date": "2027-01-29",
+   "time": "6 PM & 8 PM",
+   "title": "Scared Scriptless & ComedySportz at The Nave",
+   "category": "Comedy",
+   "venue": "The Nave, 3502 Spenard Rd",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "18+",
+   "start": "18:00",
+   "note": "ComedySportz at 6 PM is all ages. Scared Scriptless at 8 PM is 18+.",
+   "url": "https://www.thenavespenard.com/upcoming-events"
+  },
+  {
    "id": "2027-01-30-breabach",
    "date": "2027-01-30",
    "time": "7:30 PM",
@@ -2784,5 +3296,5 @@
   }
  ],
  "through": "2027-03-06",
- "last_verified": "2026-12-23"
+ "last_verified": "2026-12-25"
 }
