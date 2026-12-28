@@ -1541,6 +1541,20 @@
    "url": "https://irp.cdn-website.com/12fb3460/files/uploaded/DecemberPrograms2026.pdf"
   },
   {
+   "id": "2027-01-03-new-years-friends-fly-free-aerial-class-at-cirque-boreal",
+   "date": "2027-01-03",
+   "time": "1–2:15 PM, 2:45–4 PM & 4:15–5:30 PM",
+   "title": "New Year's Friends Fly Free Aerial Class at Cirque Boreal",
+   "category": "Make & Taste",
+   "venue": "Alaska Moving Arts Center, 10901 Mausel St",
+   "town": "Eagle River",
+   "price": "$30, friend flies free",
+   "ages": "Ages not listed",
+   "start": "13:00",
+   "note": "Buy one, get one free drop-in aerial class. Sessions at 1 PM, 2:45 PM and 4:15 PM. Sign up for one spot online and add your friend's name in the notes. Ages vary, check booking page.",
+   "url": "https://www.cirqueboreal.com/booknow"
+  },
+  {
    "id": "2027-01-03-the-little-engine-that-could-with-kat-moore",
    "date": "2027-01-03",
    "time": "2 PM & 4 PM",
@@ -1679,6 +1693,21 @@
    "end": "18:30",
    "note": "Evening family storytime.",
    "url": "https://anchorage.librarycalendar.com/event/family-storytime-mountain-view-21472"
+  },
+  {
+   "id": "2027-01-05-new-years-friends-fly-free-aerial-class-at-cirque-boreal",
+   "date": "2027-01-05",
+   "time": "7–8:15 PM",
+   "title": "New Year's Friends Fly Free Aerial Class at Cirque Boreal",
+   "category": "Make & Taste",
+   "venue": "Alaska Moving Arts Center, 10901 Mausel St",
+   "town": "Eagle River",
+   "price": "$30, friend flies free",
+   "ages": "Ages not listed",
+   "start": "19:00",
+   "end": "20:15",
+   "note": "Buy one, get one free drop-in aerial class. Sign up for one spot online and add your friend's name in the notes. Ages vary, check booking page.",
+   "url": "https://www.cirqueboreal.com/booknow"
   },
   {
    "id": "2027-01-06-baby-storytime-at-chugiak-eagle-river-library",
@@ -1840,6 +1869,20 @@
    "url": "https://anchorage.librarycalendar.com/event/family-storytime-chugiak-eagle-river-21830"
   },
   {
+   "id": "2027-01-07-new-years-friends-fly-free-aerial-class-at-cirque-boreal",
+   "date": "2027-01-07",
+   "time": "11:15 AM–12:30 PM, 12:45–2 PM & 7–8:15 PM",
+   "title": "New Year's Friends Fly Free Aerial Class at Cirque Boreal",
+   "category": "Make & Taste",
+   "venue": "Alaska Moving Arts Center, 10901 Mausel St",
+   "town": "Eagle River",
+   "price": "$30, friend flies free",
+   "ages": "Ages not listed",
+   "start": "11:15",
+   "note": "Buy one, get one free drop-in aerial class. Sessions at 11:15 AM, 12:45 PM and 7 PM. Sign up for one spot online and add your friend's name in the notes. Ages vary, check booking page.",
+   "url": "https://www.cirqueboreal.com/booknow"
+  },
+  {
    "id": "2027-01-07-game-night-at-gerrish-library",
    "date": "2027-01-07",
    "time": "4 PM",
@@ -1896,6 +1939,21 @@
    "worth_the_drive": true,
    "note": "Twin comics Randy and Jason Sklar on night two of their Interior run.",
    "url": "https://www.rubberptarmigan.com/events"
+  },
+  {
+   "id": "2027-01-07-adult-new-years-friends-fly-free-aerial-class-at-cirque-boreal",
+   "date": "2027-01-07",
+   "time": "8:30–9:45 PM",
+   "title": "Adult New Year's Friends Fly Free Aerial Class at Cirque Boreal",
+   "category": "Make & Taste",
+   "venue": "Alaska Moving Arts Center, 10901 Mausel St",
+   "town": "Eagle River",
+   "price": "$30, friend flies free",
+   "ages": "18+",
+   "start": "20:30",
+   "end": "21:45",
+   "note": "Adults-only buy one, get one free drop-in aerial class. Sign up for one spot online and add your friend's name in the notes.",
+   "url": "https://www.cirqueboreal.com/booknow"
   },
   {
    "id": "2027-01-08-baby-storytime-at-loussac",
