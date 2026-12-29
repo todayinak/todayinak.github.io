@@ -1,28 +1,8 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "timezone_note": "All times are Alaska time (AKDT through Sat Oct 31, AKST from Sun Nov 1).",
  "disclaimer": "Details can change. Check with the organizer before you go.",
  "events": [
-  {
-   "id": "2026-12-11-alaskas-wild-icons-winter-tour-at-the-alaska-zoo",
-   "date": "2026-12-14",
-   "time": "Mondays & Fridays 12:30 PM",
-   "title": "Alaska's Wild Icons Winter Tour at the Alaska Zoo",
-   "category": "Family & Outdoors",
-   "venue": "Alaska Zoo, 4731 O'Malley Rd",
-   "town": "Anchorage",
-   "price": "$50 ages 3+; ages 2 and under free; members 30% off",
-   "ages": "All ages",
-   "extra_dates": [
-    "2026-12-18",
-    "2026-12-21",
-    "2026-12-28"
-   ],
-   "start": "12:30",
-   "end": "14:00",
-   "note": "Guided 60–75 minute outdoor tour to polar bears, muskox, wolves, moose and a big cat. Max 12 people; ends at the zoo coffee shop.",
-   "url": "https://www.alaskazoo.org/event-calendar/2026/12/11/alaskas-wild-icons-winter-tour"
-  },
   {
    "id": "2026-12-04-bright-up-the-night-drive-through-lights",
    "date": "2026-12-14",
@@ -58,25 +38,6 @@
    "end": "21:00",
    "note": "Drive through more than 70 light displays. Enter at the Purple Gate.",
    "url": "https://www.alaskastatefair.org/site/bright-up-the-night/"
-  },
-  {
-   "id": "2026-12-21-mat-su-happy-run-monday-6-pm",
-   "date": "2026-12-14",
-   "time": "6 PM",
-   "title": "Mat-Su Happy Run (Monday 6 PM)",
-   "category": "Family & Outdoors",
-   "venue": "Aktive Soles Performance Footwear, 642 S Alaska St #100",
-   "town": "Palmer",
-   "price": "Free",
-   "ages": "All ages",
-   "extra_dates": [
-    "2026-12-21",
-    "2026-12-28"
-   ],
-   "start": "18:00",
-   "worth_the_drive": true,
-   "note": "Year-round Monday family fun run/walk in Palmer (strollers welcome). Headlamps and reflective gear required in winter; 7 PM raffle.",
-   "url": "https://www.thematsualaska.com/event/happy-run-2/"
   },
   {
    "id": "2026-12-01-free-play-mornings-at-gerrish-library",
@@ -324,32 +285,6 @@
    "url": "https://www.alaskazoo.org/zoo-lights"
   },
   {
-   "id": "2026-12-18-the-north-pole-express-christmas-lights-tour",
-   "date": "2026-12-18",
-   "time": "Nightly through Dec 28 · departs 6:30 PM",
-   "title": "The North Pole Express Christmas Lights Tour",
-   "category": "Seasonal",
-   "venue": "Hotel Captain Cook, 939 W 5th Ave (departure)",
-   "town": "Anchorage",
-   "price": "$89 adults; $67 kids; +$25 VIP upgrade",
-   "ages": "All ages",
-   "extra_dates": [
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28"
-   ],
-   "start": "18:30",
-   "note": "Round-trip holiday bus tour to Bright Up the Night in Palmer with Christmas sing-alongs, story time and warm treats.",
-   "url": "https://www.bactrans.com/north-pole-express/"
-  },
-  {
    "id": "2026-11-27-nerdvana-trivia-night",
    "date": "2026-12-18",
    "time": "7 PM",
@@ -477,80 +412,6 @@
    "url": "https://www.uaf.edu/afes/places/gbg/visit/events.php"
   },
   {
-   "id": "2026-12-28-christmas-movies-at-beach-lake-chalet",
-   "date": "2026-12-28",
-   "time": "10 AM",
-   "title": "Christmas Movies at Beach Lake Chalet",
-   "category": "Family & Outdoors",
-   "venue": "Beach Lake Chalet, 17300 S Birchwood Loop Rd",
-   "town": "Chugiak",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "start": "10:00",
-   "end": "14:00",
-   "note": "Holiday movie time for families over winter break.",
-   "url": "https://www.facebook.com/events/1843880136761381/"
-  },
-  {
-   "id": "2026-12-28-early-literacy-games-at-loussac",
-   "date": "2026-12-28",
-   "time": "10 AM",
-   "title": "Early Literacy Games at Loussac",
-   "category": "Family & Outdoors",
-   "venue": "Z.J. Loussac Library, 3600 Denali St",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "10:00",
-   "end": "12:00",
-   "note": "Drop-in early literacy games in Youth Services.",
-   "url": "https://anchorage.librarycalendar.com/event/early-literacy-games-loussac-18422"
-  },
-  {
-   "id": "2026-12-28-the-sheep-detectives-pg",
-   "date": "2026-12-28",
-   "time": "1 PM",
-   "title": "The Sheep Detectives (PG)",
-   "category": "Family & Outdoors",
-   "venue": "Bear Tooth Theatrepub, 1230 W 27th Ave",
-   "town": "Anchorage",
-   "price": "$8 general; $7 ages 12 & under, seniors 65+, students",
-   "ages": "All ages",
-   "start": "13:00",
-   "note": "Family mystery comedy about sheep who turn detective. Rated PG, 109 minutes.",
-   "url": "https://beartooththeatre.filmbot.com/movies/the-sheep-detectives/"
-  },
-  {
-   "id": "2026-12-28-family-quartet-at-the-light-the-world-stage",
-   "date": "2026-12-28",
-   "time": "4 PM",
-   "title": "Family Quartet at the Light the World Stage",
-   "category": "Music",
-   "venue": "Dimond Center, 800 E Dimond Blvd",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "16:00",
-   "note": "Free performance on the Light the World Stage at Dimond Center.",
-   "url": "https://givingmachineanchorage.org/"
-  },
-  {
-   "id": "2026-12-28-lego-club-at-kenai-community-library",
-   "date": "2026-12-28",
-   "time": "4 PM",
-   "title": "Lego Club at Kenai Community Library",
-   "category": "Family & Outdoors",
-   "venue": "Kenai Community Library, 163 Main Street Loop",
-   "town": "Kenai",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "start": "16:00",
-   "end": "17:00",
-   "worth_the_drive": true,
-   "note": "Monday Lego building with a weekly theme, plus a dollhouse in the same room. For children with an adult; no drop-offs.",
-   "url": "https://kenai.librarycalendar.com/event/legor-club-9087"
-  },
-  {
    "id": "2026-12-29-winter-break-camp-power-ages-10-12",
    "date": "2026-12-29",
    "time": "9:30 AM",
@@ -645,7 +506,7 @@
    "category": "Sports",
    "venue": "Government Peak Recreation Area, 10690 N Mountain Trails Dr",
    "town": "Palmer",
-   "price": "$40 team, $10 solo online; $60 team, $15 solo day of",
+   "price": "Day-of registration $60 team, $15 solo (online closed)",
    "ages": "Ages not listed",
    "start": "18:30",
    "note": "Eat a donut, ski a short loop, tag your teammate. Check-in 5:30 PM. Benefits Mat-Su Ski Club.",
@@ -1118,7 +979,7 @@
    "category": "Nightlife",
    "venue": "Club Nyt Lyt, 221 E 5th Ave",
    "town": "Anchorage",
-   "price": "From $23.18 with fees",
+   "price": "See ticket page",
    "ages": "21+",
    "start": "21:00",
    "end": "06:00",
