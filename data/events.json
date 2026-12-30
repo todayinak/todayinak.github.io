@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "timezone_note": "All times are Alaska time (AKDT through Sat Oct 31, AKST from Sun Nov 1).",
  "disclaimer": "Details can change. Check with the organizer before you go.",
  "events": [
@@ -38,42 +38,6 @@
    "end": "21:00",
    "note": "Drive through more than 70 light displays. Enter at the Purple Gate.",
    "url": "https://www.alaskastatefair.org/site/bright-up-the-night/"
-  },
-  {
-   "id": "2026-12-01-free-play-mornings-at-gerrish-library",
-   "date": "2026-12-15",
-   "time": "10:30 AM",
-   "title": "Free Play Mornings at Gerrish Library",
-   "category": "Family & Outdoors",
-   "venue": "Scott and Wesley Gerrish Library, 250 Egloff Dr",
-   "town": "Girdwood",
-   "price": "Free",
-   "ages": "All ages",
-   "extra_dates": [
-    "2026-12-22",
-    "2026-12-29"
-   ],
-   "start": "10:30",
-   "note": "Drop-in play time for little ones at the Girdwood library.",
-   "url": "https://anchorage.librarycalendar.com/event/free-play-mornings-gerrish-21276"
-  },
-  {
-   "id": "2026-12-15-trivia-in-souths-coffeehouse",
-   "date": "2026-12-15",
-   "time": "6:30 PM",
-   "title": "Trivia in South's Coffeehouse",
-   "category": "Nightlife",
-   "venue": "South Restaurant + Coffeehouse, 11124 Old Seward Hwy",
-   "town": "Anchorage",
-   "price": "Price not listed",
-   "ages": "Ages not listed",
-   "extra_dates": [
-    "2026-12-29"
-   ],
-   "start": "18:30",
-   "end": "21:00",
-   "note": "Teams of friends, or join a team when you get there. Eventbrite listed both nights as sold out when last checked, so confirm with the restaurant before you go. Same setup Tue Dec 29.",
-   "url": "https://www.eventbrite.com/e/trivia-in-souths-coffeehouse-tickets-1997120810104"
   },
   {
    "id": "2026-12-02-family-storytime-at-gerrish-library",
@@ -303,7 +267,7 @@
    "start": "19:00",
    "end": "21:00",
    "note": "Weekly Friday trivia, 7–9 PM. Bring your own team (no size limit).",
-   "url": "https://captaincook.com/event/nerdvana-trivia-night-whales-tail/2026-12-18/"
+   "url": "https://captaincook.com/event/nerdvana-trivia-night-whales-tail/2027-01-01/"
   },
   {
    "id": "2026-12-19-craft-time-at-loussac",
@@ -428,89 +392,6 @@
    "end": "15:30",
    "note": "Two-day STEAM winter break camp on renewable energy for ages 10–12. Drop-off 8:30 AM, pickup until 4:30 PM.",
    "url": "https://www.anchoragemuseum.org/programs/family-youth-homeschool/camps-workshops/"
-  },
-  {
-   "id": "2026-12-29-dinosaur-playtime-at-loussac",
-   "date": "2026-12-29",
-   "time": "11:30 AM",
-   "title": "Dinosaur Playtime at Loussac",
-   "category": "Family & Outdoors",
-   "venue": "Z.J. Loussac Library, 3600 Denali St",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "11:30",
-   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21217"
-  },
-  {
-   "id": "2026-12-29-stampfest-2026-at-muldoon-library",
-   "date": "2026-12-29",
-   "time": "11:30 AM",
-   "title": "StampFest 2026 at Muldoon Library",
-   "category": "Make & Taste",
-   "venue": "Muldoon Library, 1251 Muldoon Rd",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "Ages not listed",
-   "start": "11:30",
-   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21253"
-  },
-  {
-   "id": "2026-12-29-knot-just-knitters-at-gerrish-library",
-   "date": "2026-12-29",
-   "time": "1 PM",
-   "title": "Knot Just Knitters at Gerrish Library",
-   "category": "Make & Taste",
-   "venue": "Scott and Wesley Gerrish Library, 250 Egloff Dr",
-   "town": "Girdwood",
-   "price": "Free",
-   "ages": "Ages not listed",
-   "start": "13:00",
-   "end": "14:00",
-   "note": "Knit, crochet or sew, with lessons for beginners.",
-   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21285"
-  },
-  {
-   "id": "2026-12-29-build-it-lego-and-makedo-at-chugiak-eagle-river-library",
-   "date": "2026-12-29",
-   "time": "2 PM",
-   "title": "Build It! LEGO & Makedo at Chugiak-Eagle River Library",
-   "category": "Family & Outdoors",
-   "venue": "Chugiak-Eagle River Library, 12001 Business Blvd",
-   "town": "Eagle River",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "14:00",
-   "end": "17:00",
-   "note": "Drop-in building session with LEGO and Makedo cardboard tools.",
-   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21265"
-  },
-  {
-   "id": "2026-12-29-tuesday-crafts-at-muldoon-simple-kumihimo",
-   "date": "2026-12-29",
-   "time": "4:30 PM",
-   "title": "Tuesday Crafts at Muldoon: Simple Kumihimo",
-   "category": "Make & Taste",
-   "venue": "Muldoon Library, 1251 Muldoon Rd",
-   "town": "Anchorage",
-   "price": "Free",
-   "ages": "All ages",
-   "start": "16:30",
-   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21248"
-  },
-  {
-   "id": "2026-12-29-glaze-of-glory-donut-ski-relay",
-   "date": "2026-12-29",
-   "time": "6:30 PM",
-   "title": "Glaze of Glory Donut Ski Relay",
-   "category": "Sports",
-   "venue": "Government Peak Recreation Area, 10690 N Mountain Trails Dr",
-   "town": "Palmer",
-   "price": "Day-of registration $60 team, $15 solo (online closed)",
-   "ages": "Ages not listed",
-   "start": "18:30",
-   "note": "Eat a donut, ski a short loop, tag your teammate. Check-in 5:30 PM. Benefits Mat-Su Ski Club.",
-   "url": "https://www.skireg.com/nordjork-glaze-of-glory-palmer-ak"
   },
   {
    "id": "2026-12-30-lego-day-at-wasilla-public-library",
@@ -1160,6 +1041,36 @@
    "url": "https://goseawolves.com/sports/mens-ice-hockey/schedule"
   },
   {
+   "id": "2027-01-01-magic-academy-at-tier-1-cards-and-games",
+   "date": "2027-01-01",
+   "time": "4 PM",
+   "title": "Magic: Academy at Tier 1 Cards & Games",
+   "category": "Family & Outdoors",
+   "venue": "Tier 1 Cards & Games, 1921 W Dimond Blvd",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "16:00",
+   "end": "19:00",
+   "note": "Free learn-to-play Magic event. New players get welcome decks.",
+   "url": "https://www.facebook.com/events/1181883510951574/"
+  },
+  {
+   "id": "2027-01-01-boscos-friday-night-magic-commander",
+   "date": "2027-01-01",
+   "time": "6:30 PM",
+   "title": "Bosco's Friday Night Magic: Commander",
+   "category": "Other",
+   "venue": "Bosco's Comics Cards & Games, 2303 Spenard Rd",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "18:30",
+   "end": "22:00",
+   "note": "Weekly Commander night for Magic: The Gathering players.",
+   "url": "https://www.facebook.com/events/1971222740467721/"
+  },
+  {
    "id": "2027-01-01-a-big-band-swing-holiday",
    "date": "2027-01-01",
    "time": "7 PM",
@@ -1175,6 +1086,21 @@
    "url": "https://kenaiperformersinc.thundertix.com/events/275034"
   },
   {
+   "id": "2027-01-01-h3-live-at-907-alehouse-and-grill",
+   "date": "2027-01-01",
+   "time": "7 PM",
+   "title": "H3 live at 907 Alehouse & Grill",
+   "category": "Music",
+   "venue": "907 Alehouse & Grill, 8001 Old Seward Hwy",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "19:00",
+   "end": "22:30",
+   "note": "Hawaiian reggae from Anchorage band H3.",
+   "url": "https://www.facebook.com/events/1769873980779131/"
+  },
+  {
    "id": "2027-01-01-toa-samoa-2027-new-years-show",
    "date": "2027-01-01",
    "time": "8 PM–2 AM",
@@ -1186,7 +1112,7 @@
    "ages": "21+",
    "start": "20:00",
    "end": "02:00",
-   "note": "New Year's night show headlined by Stockton's LLO, with Yungn Lil P and Stone II.",
+   "note": "New Year's night show headlined by Stockton's LLO, with Yungn Lil P and STONE II.",
    "url": "https://www.eventbrite.com/e/toa-samoa-2027-new-years-show-tickets-2005236138269"
   },
   {
@@ -1205,6 +1131,21 @@
    "start": "22:00",
    "note": "Two more nights of funk, soul and psychedelic rock from Dizgo.",
    "url": "https://shop.alyeskaresort.com/l/music/p/live-at-the-sitz-new"
+  },
+  {
+   "id": "2027-01-02-afterglow-winter-wellness-social-at-borealis-bison-barn",
+   "date": "2027-01-02",
+   "time": "10 AM",
+   "title": "AfterGlow Winter Wellness Social at Borealis Bison Barn",
+   "category": "Make & Taste",
+   "venue": "Borealis Bison Barn, 555 S Lower Rd",
+   "town": "Palmer",
+   "price": "$81.88 on Eventbrite",
+   "ages": "Ages not listed",
+   "start": "10:00",
+   "end": "15:00",
+   "note": "Winter wellness gathering with yoga, sauna and refreshments.",
+   "url": "https://www.facebook.com/events/1485811330112330/"
   },
   {
    "id": "2027-01-02-family-storytime-at-loussac",
@@ -1237,7 +1178,7 @@
    "start": "11:00",
    "end": "17:00",
    "note": "Local vendors, handmade goods and artwork.",
-   "url": "https://www.facebook.com/AnchorageParksandRec/posts/1417221927112032/"
+   "url": "https://www.facebook.com/events/1137095702535353/"
   },
   {
    "id": "2027-01-02-learn-to-curl-for-juniors-at-anchorage-curling-club",
@@ -1269,21 +1210,87 @@
    "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=9m1bj5m809ekevqorbjlni4bt8_20270102T203000Z"
   },
   {
-   "id": "2027-01-02-learn-to-curl-at-anchorage-curling-club",
+   "id": "2027-01-02-cartoons-in-the-dome-earth-moon-and-sun",
    "date": "2027-01-02",
-   "time": "Sat Jan 2 at 2 PM; Sun Jan 3 at 3 PM",
-   "title": "Learn to Curl at Anchorage Curling Club",
-   "category": "Sports",
-   "venue": "Anchorage Curling Club, 711 E Loop Rd",
+   "time": "12:30 PM",
+   "title": "Cartoons in the Dome: Earth, Moon & Sun",
+   "category": "Family & Outdoors",
+   "venue": "Thomas Planetarium, Anchorage Museum, 625 C St",
    "town": "Anchorage",
-   "price": "$45",
-   "ages": "16+",
+   "price": "$6 plus museum admission; $3 for members",
+   "ages": "Ages not listed",
    "extra_dates": [
     "2027-01-03"
    ],
-   "start": "14:00",
-   "note": "Try curling with no experience or membership required. Pre-registration through the club's programs page. A juniors session (ages 9–16) is Sat Jan 2 at 11 AM.",
-   "url": "https://anchorage.curling.io/programs"
+   "start": "12:30",
+   "end": "13:00",
+   "note": "Animated planetarium show about star lore, lunar phases and eclipses.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=er6pdhr6hlmrglgoemodluvdr4_20270102T213000Z"
+  },
+  {
+   "id": "2027-01-02-orca-sunset-paint-class",
+   "date": "2027-01-02",
+   "time": "1 PM",
+   "title": "Orca Sunset Paint Class",
+   "category": "Make & Taste",
+   "venue": "Paint Nights With Sara & Co., 535 W Parks Hwy",
+   "town": "Wasilla",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "13:00",
+   "end": "14:00",
+   "note": "Guided painting class for all skill levels.",
+   "url": "https://www.facebook.com/events/1131575819692121/"
+  },
+  {
+   "id": "2027-01-02-alumni-game-at-palmer-sports-center",
+   "date": "2027-01-02",
+   "time": "1:30 PM",
+   "title": "Alumni Game at Palmer Sports Center",
+   "category": "Sports",
+   "venue": "Palmer Sports Center, 1317 S Kerry Weiland Ct",
+   "town": "Palmer",
+   "price": "Entry by donation",
+   "ages": "Ages not listed",
+   "start": "13:30",
+   "note": "Alumni benefit game supporting the family of RJ Avezac.",
+   "url": "https://www.facebook.com/events/2234160287504599/"
+  },
+  {
+   "id": "2027-01-02-planetarium-ice-worlds",
+   "date": "2027-01-02",
+   "time": "1:30 PM",
+   "title": "Planetarium: Ice Worlds",
+   "category": "Family & Outdoors",
+   "venue": "Thomas Planetarium, Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "$6 plus museum admission; $3 for members",
+   "ages": "Ages not listed",
+   "extra_dates": [
+    "2027-01-03"
+   ],
+   "start": "13:30",
+   "end": "14:00",
+   "note": "Explore Arctic and Antarctic ice and icy worlds beyond Earth.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=pi86260fpngal4j8nci6vs07jo_20270102T223000Z"
+  },
+  {
+   "id": "2027-01-02-planetarium-seeing",
+   "date": "2027-01-02",
+   "time": "2:30 PM",
+   "title": "Planetarium: Seeing",
+   "category": "Family & Outdoors",
+   "venue": "Thomas Planetarium, Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "$6 plus museum admission; $3 for members",
+   "ages": "Ages not listed",
+   "extra_dates": [
+    "2027-01-03"
+   ],
+   "start": "14:30",
+   "end": "15:00",
+   "note": "Follow a photon across the galaxy, narrated by Neil deGrasse Tyson.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=njemnru7i48b6jvkobp2e3apc4_20270102T233000Z"
   },
   {
    "id": "2027-01-02-yak-n-yarn-fiber-arts-at-muldoon",
@@ -1299,6 +1306,77 @@
    "end": "16:30",
    "note": "Bring your fiber arts project and work alongside other crafters. All ages and all projects welcome.",
    "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21926"
+  },
+  {
+   "id": "2027-01-02-planetarium-messengers-of-time-and-space",
+   "date": "2027-01-02",
+   "time": "3:30 PM",
+   "title": "Planetarium: Messengers of Time and Space",
+   "category": "Family & Outdoors",
+   "venue": "Thomas Planetarium, Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "$6 plus museum admission; $3 for members",
+   "ages": "Ages not listed",
+   "extra_dates": [
+    "2027-01-03",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07"
+   ],
+   "start": "15:30",
+   "end": "16:00",
+   "note": "A full-dome journey into modern astronomy and exploding stars.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=d30rlqulare0ck7tbacksb19a8_20270103T003000Z"
+  },
+  {
+   "id": "2027-01-02-bear-hug-paint-class",
+   "date": "2027-01-02",
+   "time": "4 PM",
+   "title": "Bear Hug Paint Class",
+   "category": "Make & Taste",
+   "venue": "Paint Nights With Sara & Co., 535 W Parks Hwy",
+   "town": "Wasilla",
+   "price": "Price not listed",
+   "ages": "10+",
+   "start": "16:00",
+   "end": "18:00",
+   "note": "Guided painting class for all skill levels.",
+   "url": "https://www.facebook.com/events/2247996139457043/"
+  },
+  {
+   "id": "2027-01-02-planetarium-one-sky",
+   "date": "2027-01-02",
+   "time": "4:30 PM",
+   "title": "Planetarium: One Sky",
+   "category": "Family & Outdoors",
+   "venue": "Thomas Planetarium, Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "$6 plus museum admission; $3 for members",
+   "ages": "Ages not listed",
+   "extra_dates": [
+    "2027-01-03",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07"
+   ],
+   "start": "16:30",
+   "end": "17:15",
+   "note": "Seven short films about Indigenous and cultural astronomy from around the world.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=muig3tqgpm2jnn0km417q4ulfo_20270103T013000Z"
+  },
+  {
+   "id": "2027-01-02-sip-and-slime-at-ak-haven-play-cafe",
+   "date": "2027-01-02",
+   "time": "4:30 PM",
+   "title": "Sip and Slime at Ak Haven Play Cafe",
+   "category": "Family & Outdoors",
+   "venue": "Ak Haven Play Cafe, 1450 Creste Foris St",
+   "town": "Wasilla",
+   "price": "$35.98",
+   "ages": "Ages not listed",
+   "start": "16:30",
+   "end": "17:30",
+   "url": "https://www.eventbrite.com/e/sip-and-slime-tickets-2007738047547"
   },
   {
    "id": "2027-01-02-yogassage-receive-the-art-of-being-supported",
@@ -1331,6 +1409,50 @@
    "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=36ft923pe2in2aqeuaki5t6mms"
   },
   {
+   "id": "2027-01-02-aspenyarrow-live-at-907-alehouse-and-grill",
+   "date": "2027-01-02",
+   "time": "7 PM",
+   "title": "Aspenyarrow live at 907 Alehouse & Grill",
+   "category": "Music",
+   "venue": "907 Alehouse & Grill, 8001 Old Seward Hwy",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "19:00",
+   "end": "22:30",
+   "note": "Aspenyarrow plays folk-inspired FloraPop with audience participation.",
+   "url": "https://www.facebook.com/events/1121992754230566/"
+  },
+  {
+   "id": "2027-01-02-circumstance-at-momentum-studios",
+   "date": "2027-01-02",
+   "time": "7 PM",
+   "title": "Circumstance at Momentum Studios",
+   "category": "Music",
+   "venue": "Momentum Studios, 705 W 59th Ave",
+   "town": "Anchorage",
+   "price": "$18; kids 12 & under free",
+   "ages": "All ages",
+   "start": "19:00",
+   "end": "20:30",
+   "note": "Indie folk-pop from Anchorage band Circumstance. Gallery opens at 7 PM, live music at 7:30 PM.",
+   "url": "https://www.eventbrite.com/e/special-after-hours-circumstance-tickets-2007018229552"
+  },
+  {
+   "id": "2027-01-02-saturday-social-dance-at-anchorage-social-dance-club",
+   "date": "2027-01-02",
+   "time": "7 PM",
+   "title": "Saturday Social Dance at Anchorage Social Dance Club",
+   "category": "Nightlife",
+   "venue": "Anchorage Social Dance Club, 549 W International Airport Rd #B8",
+   "town": "Anchorage",
+   "price": "$15 members; $20 nonmembers",
+   "ages": "Ages not listed",
+   "start": "19:00",
+   "note": "Free dance lesson at 7 PM, social dancing from 8 PM.",
+   "url": "https://www.anchoragesocialdanceclub.com/"
+  },
+  {
    "id": "2027-01-02-uaa-womens-basketball-vs-alaska-fairbanks",
    "date": "2027-01-02",
    "time": "7 PM",
@@ -1358,6 +1480,21 @@
    "url": "https://www.oddmanrushbrewing.com/events"
   },
   {
+   "id": "2027-01-02-winter-colors-paint-night",
+   "date": "2027-01-02",
+   "time": "7 PM",
+   "title": "Winter Colors Paint Night",
+   "category": "Make & Taste",
+   "venue": "Paint Nights With Sara & Co., 535 W Parks Hwy",
+   "town": "Wasilla",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "19:00",
+   "end": "21:00",
+   "note": "Guided painting class for all skill levels.",
+   "url": "https://www.facebook.com/events/1021001357755968/"
+  },
+  {
    "id": "2027-01-02-nikiski-community-fireworks-show",
    "date": "2027-01-02",
    "time": "8 PM",
@@ -1370,6 +1507,19 @@
    "start": "20:00",
    "note": "Community fireworks at 8 PM.",
    "url": "https://www.facebook.com/events/4607739946149699/"
+  },
+  {
+   "id": "2027-01-02-live-music-with-luvguvna-at-carousel-lounge",
+   "date": "2027-01-02",
+   "time": "9 PM",
+   "title": "Live Music with LuvGuvna at Carousel Lounge",
+   "category": "Music",
+   "venue": "Carousel Lounge, 3206 Spenard Rd",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "21:00",
+   "url": "https://www.carouselalaska.com/events"
   },
   {
    "id": "2027-01-02-schaefer-mueller-and-the-neon-highway-at-four-corners",
@@ -1387,6 +1537,36 @@
    "url": "https://www.facebook.com/events/1203028425400240/"
   },
   {
+   "id": "2027-01-02-vinyl-night-with-dj-gre",
+   "date": "2027-01-02",
+   "time": "9 PM",
+   "title": "Vinyl Night with DJ GRE",
+   "category": "Music",
+   "venue": "Whale's Tail, Hotel Captain Cook, 939 W 5th Ave",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "21:00",
+   "end": "01:30",
+   "note": "DJ GRE plays a themed night of classic vinyl.",
+   "url": "https://captaincook.com/event/vinyl-night-with-dj-gre-2/2027-01-02/"
+  },
+  {
+   "id": "2027-01-02-velvet-la-la-live-at-koots",
+   "date": "2027-01-02",
+   "time": "10:30 PM",
+   "title": "Velvet La La live at Koot's",
+   "category": "Music",
+   "venue": "Koot's, 2435 Spenard Rd",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "21+",
+   "start": "22:30",
+   "end": "02:00",
+   "note": "Dance party hits from Velvet La La.",
+   "url": "https://www.facebook.com/events/2379613262786511/"
+  },
+  {
    "id": "2027-01-03-chugiak-eagle-river-christmas-bird-count",
    "date": "2027-01-03",
    "time": "8 AM",
@@ -1400,6 +1580,36 @@
    "end": "15:00",
    "note": "Pick up a count sheet from 8 to 10 AM. No experience required.",
    "url": "https://irp.cdn-website.com/12fb3460/files/uploaded/DecemberPrograms2026.pdf"
+  },
+  {
+   "id": "2027-01-03-nfl-sunday-football-at-the-whales-tail",
+   "date": "2027-01-03",
+   "time": "9 AM",
+   "title": "NFL Sunday Football at the Whale's Tail",
+   "category": "Sports",
+   "venue": "Whale's Tail, Hotel Captain Cook, 939 W 5th Ave",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "09:00",
+   "end": "21:00",
+   "url": "https://captaincook.com/event/nfl-sunday-football-whales-tail-anchorage/2027-01-03/"
+  },
+  {
+   "id": "2027-01-03-ice-sculpting-workshop-with-tommy-salami",
+   "date": "2027-01-03",
+   "time": "11 AM & 2 PM",
+   "title": "Ice Sculpting Workshop with Tommy Salami",
+   "category": "Make & Taste",
+   "venue": "Sheldon Community Arts Hangar, 13740 E 1st St",
+   "town": "Talkeetna",
+   "price": "Price not listed",
+   "ages": "10+",
+   "start": "11:00",
+   "end": "13:00",
+   "worth_the_drive": true,
+   "note": "Carve a 10-pound block of ice with Tommy Salami. Ice and tools provided. Workshops at 11 AM and 2 PM.",
+   "url": "https://www.facebook.com/events/2475940439605697/"
   },
   {
    "id": "2027-01-03-new-years-friends-fly-free-aerial-class-at-cirque-boreal",
@@ -1426,8 +1636,80 @@
    "price": "From $20",
    "ages": "All ages",
    "start": "14:00",
-   "note": "The classic story with projections and original songs by Kat Moore. Practice your train sounds.",
+   "note": "The classic story with projections and original songs, with Kat Moore on voice and instruments and Nellie Clay as narrator. Performances at 2 PM and 4 PM.",
    "url": "https://centertix.com/events/the-little-engine-that-could"
+  },
+  {
+   "id": "2027-01-03-irish-session-at-turnagain-brewing",
+   "date": "2027-01-03",
+   "time": "3 PM",
+   "title": "Irish Session at Turnagain Brewing",
+   "category": "Music",
+   "venue": "Turnagain Brewing, 7920 King St",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed (brewery tasting room)",
+   "start": "15:00",
+   "end": "17:00",
+   "url": "https://www.turnagainbrewing.com/events"
+  },
+  {
+   "id": "2027-01-03-cozy-winter-paint-class",
+   "date": "2027-01-03",
+   "time": "4 PM",
+   "title": "Cozy Winter Paint Class",
+   "category": "Make & Taste",
+   "venue": "Paint Nights With Sara & Co., 535 W Parks Hwy",
+   "town": "Wasilla",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "16:00",
+   "end": "18:00",
+   "note": "Guided painting class for all skill levels.",
+   "url": "https://www.facebook.com/events/3072391843113600/"
+  },
+  {
+   "id": "2027-01-03-paint-nite-at-ravens-ring-brewing-company",
+   "date": "2027-01-03",
+   "time": "6 PM",
+   "title": "Paint Nite at Ravens Ring Brewing Company",
+   "category": "Make & Taste",
+   "venue": "Ravens Ring Brewing Company, 12150 Industry Way",
+   "town": "Anchorage",
+   "price": "$42.23",
+   "ages": "21+",
+   "start": "18:00",
+   "end": "20:00",
+   "note": "Paint Starlight Island. Supplies included; no experience needed.",
+   "url": "https://www.eventbrite.com/e/paint-nite-ravens-ring-brewing-company-anchorage-tickets-2006609016585"
+  },
+  {
+   "id": "2027-01-03-sunday-funday-karaoke-at-carousel-lounge",
+   "date": "2027-01-03",
+   "time": "8 PM",
+   "title": "Sunday Funday Karaoke at Carousel Lounge",
+   "category": "Nightlife",
+   "venue": "Carousel Lounge, 3206 Spenard Rd",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "20:00",
+   "url": "https://www.carouselalaska.com/events"
+  },
+  {
+   "id": "2027-01-04-alaskas-wild-icons-winter-tour",
+   "date": "2027-01-04",
+   "time": "12:30 PM",
+   "title": "Alaska's Wild Icons Winter Tour",
+   "category": "Family & Outdoors",
+   "venue": "Alaska Zoo, 4731 O'Malley Rd",
+   "town": "Anchorage",
+   "price": "$50 ages 3+; ages 2 and under free; members 30% off",
+   "ages": "All ages",
+   "start": "12:30",
+   "end": "14:00",
+   "note": "Guided outdoor tour to see polar bears, muskox, wolves, moose and a big cat.",
+   "url": "https://www.alaskazoo.org/event-calendar/2027/1/4/alaskas-wild-icons-winter-tour"
   },
   {
    "id": "2027-01-04-craft-club-2027-bingo-cards-at-loussac",
@@ -1443,6 +1725,20 @@
    "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21357"
   },
   {
+   "id": "2027-01-04-nfl-monday-football-at-the-whales-tail",
+   "date": "2027-01-04",
+   "time": "4 PM",
+   "title": "NFL Monday Football at the Whale's Tail",
+   "category": "Sports",
+   "venue": "Whale's Tail, Hotel Captain Cook, 939 W 5th Ave",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "16:00",
+   "end": "19:00",
+   "url": "https://captaincook.com/event/nfl-sunday-football-at-the-whales-tail-2/2027-01-04/"
+  },
+  {
    "id": "2027-01-04-paint-nite-at-anchorage-brewing-company",
    "date": "2027-01-04",
    "time": "6 PM",
@@ -1456,6 +1752,36 @@
    "end": "20:00",
    "note": "Guided paint night. Supplies included. 21 and over.",
    "url": "https://www.eventbrite.com/e/paint-nite-anchorage-brewing-company-anchorage-tickets-2003587658622"
+  },
+  {
+   "id": "2027-01-05-baby-lap-sit-at-palmer-public-library",
+   "date": "2027-01-05",
+   "time": "10 AM",
+   "title": "Baby Lap Sit at Palmer Public Library",
+   "category": "Family & Outdoors",
+   "venue": "Palmer Public Library",
+   "town": "Palmer",
+   "price": "Price not listed",
+   "ages": "All ages",
+   "start": "10:00",
+   "end": "11:00",
+   "note": "Board books and finger-play rhymes for babies and caregivers, ages 0 to 5.",
+   "url": "https://palmerpublic-ak.whofi.com/calendar/"
+  },
+  {
+   "id": "2027-01-05-winter-plant-id-walk",
+   "date": "2027-01-05",
+   "time": "10 AM",
+   "title": "Winter Plant ID Walk",
+   "category": "Family & Outdoors",
+   "venue": "Campbell Creek Science Center, 5600 Science Center Dr",
+   "town": "Anchorage",
+   "price": "$5",
+   "ages": "Ages not listed",
+   "start": "10:00",
+   "end": "11:00",
+   "note": "Learn to identify winter plants with a Campbell Creek naturalist. Register on Recreation.gov.",
+   "url": "https://www.blm.gov/learn/interpretive-centers/campbell-creek-science-center/public-programs-and-events"
   },
   {
    "id": "2027-01-05-free-play-mornings-at-gerrish-library",
@@ -1492,6 +1818,21 @@
    "end": "11:30",
    "note": "Stories, songs and movement for preschoolers. Free entry tickets are handed out first-come, first-served starting 15 minutes before storytime.",
    "url": "https://anchorage.librarycalendar.com/event/preschool-storytime-loussac-21994"
+  },
+  {
+   "id": "2027-01-05-storytime-at-palmer-public-library",
+   "date": "2027-01-05",
+   "time": "11 AM",
+   "title": "Storytime at Palmer Public Library",
+   "category": "Family & Outdoors",
+   "venue": "Palmer Public Library",
+   "town": "Palmer",
+   "price": "Price not listed",
+   "ages": "All ages",
+   "start": "11:00",
+   "end": "12:00",
+   "note": "Stories, songs and play for toddlers and preschoolers.",
+   "url": "https://palmerpublic-ak.whofi.com/calendar/"
   },
   {
    "id": "2027-01-05-knot-just-knitters-at-gerrish-library",
@@ -1556,6 +1897,34 @@
    "url": "https://anchorage.librarycalendar.com/event/family-storytime-mountain-view-21472"
   },
   {
+   "id": "2027-01-05-nerdvana-trivia-at-bear-paw-bar-and-grill",
+   "date": "2027-01-05",
+   "time": "6 PM",
+   "title": "Nerdvana Trivia at Bear Paw Bar & Grill",
+   "category": "Nightlife",
+   "venue": "Bear Paw Bar & Grill, 190 W Tudor Rd",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "18:00",
+   "end": "21:00",
+   "url": "https://www.facebook.com/events/1743468990240395/"
+  },
+  {
+   "id": "2027-01-05-nerdvana-trivia-at-humpys",
+   "date": "2027-01-05",
+   "time": "7 PM",
+   "title": "Nerdvana Trivia at Humpy's",
+   "category": "Nightlife",
+   "venue": "Humpy's Great Alaskan Alehouse, 610 W 6th Ave",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "19:00",
+   "end": "21:00",
+   "url": "https://www.facebook.com/events/1834791687940424/"
+  },
+  {
    "id": "2027-01-05-new-years-friends-fly-free-aerial-class-at-cirque-boreal",
    "date": "2027-01-05",
    "time": "7–8:15 PM",
@@ -1571,6 +1940,20 @@
    "url": "https://www.cirqueboreal.com/booknow"
   },
   {
+   "id": "2027-01-05-nerdvana-trivia-at-the-blue-fox",
+   "date": "2027-01-05",
+   "time": "7:30 PM",
+   "title": "Nerdvana Trivia at The Blue Fox",
+   "category": "Nightlife",
+   "venue": "The Blue Fox Restaurant, 3461 E Tudor Rd",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "19:30",
+   "end": "21:30",
+   "url": "https://www.facebook.com/events/1338554668491632/"
+  },
+  {
    "id": "2027-01-06-baby-storytime-at-chugiak-eagle-river-library",
    "date": "2027-01-06",
    "time": "10:30 AM",
@@ -1584,6 +1967,21 @@
    "end": "11:30",
    "note": "Nursery rhymes, songs and fingerplays for infants and caregivers, followed by playtime. Free entry tickets start 15 minutes before.",
    "url": "https://anchorage.librarycalendar.com/event/baby-storytime-chugiak-eagle-river-21887"
+  },
+  {
+   "id": "2027-01-06-family-storytime-at-gerrish-library",
+   "date": "2027-01-06",
+   "time": "10:30 AM",
+   "title": "Family Storytime at Gerrish Library",
+   "category": "Family & Outdoors",
+   "venue": "Scott and Wesley Gerrish Library, 250 Egloff Dr",
+   "town": "Girdwood",
+   "price": "Free",
+   "ages": "All ages",
+   "start": "10:30",
+   "end": "11:30",
+   "note": "Stories and songs for children from birth through kindergarten and their caregivers.",
+   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=22083"
   },
   {
    "id": "2027-01-06-parachute-storytime-at-muldoon-library",
@@ -1622,6 +2020,21 @@
    "end": "11:30",
    "note": "Toddler storytime at Loussac.",
    "url": "https://anchorage.librarycalendar.com/event/toddler-storytime-loussac-21963"
+  },
+  {
+   "id": "2027-01-06-winter-bird-walk-with-audubon",
+   "date": "2027-01-06",
+   "time": "12 PM",
+   "title": "Winter Bird Walk with Audubon",
+   "category": "Family & Outdoors",
+   "venue": "Campbell Creek Science Center, 5600 Science Center Dr",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "12:00",
+   "end": "13:00",
+   "note": "Easy winter bird walk with the Anchorage Audubon Society, followed by tea and cookies.",
+   "url": "https://www.blm.gov/learn/interpretive-centers/campbell-creek-science-center/public-programs-and-events"
   },
   {
    "id": "2027-01-06-sticker-contest-studio-at-muldoon-library",
@@ -1672,7 +2085,7 @@
    "time": "6 PM",
    "title": "Slow Craft Session: Dorset Buttons",
    "category": "Make & Taste",
-   "venue": "Anchorage Museum, 625 C St",
+   "venue": "Anchorage Museum Seed Lab, 111 W 6th Ave",
    "town": "Anchorage",
    "price": "$10 materials fee (registration required)",
    "ages": "Ages not listed",
@@ -1680,6 +2093,21 @@
    "end": "20:00",
    "note": "Learn historic garment closures and make Dorset and Yorkshire buttons. Materials provided.",
    "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=85jn8eu04cr729avasqfoq9i6o"
+  },
+  {
+   "id": "2027-01-06-first-wednesday-climbing-meet-up",
+   "date": "2027-01-06",
+   "time": "6:30 PM",
+   "title": "First Wednesday Climbing Meet-Up",
+   "category": "Sports",
+   "venue": "Alaska Rock Gym, 665 E 33rd Ave",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "18:30",
+   "end": "20:30",
+   "note": "Group climbing meetup for all skill levels, especially encouraging women.",
+   "url": "https://www.facebook.com/events/1505689268205922/"
   },
   {
    "id": "2027-01-06-fairbanks-funny-festival-the-sklar-brothers-at-north-pole-al",
@@ -1695,6 +2123,21 @@
    "worth_the_drive": true,
    "note": "Twin comics Randy and Jason Sklar (Curb Your Enthusiasm, Better Call Saul, Cheap Seats).",
    "url": "https://www.rubberptarmigan.com/events"
+  },
+  {
+   "id": "2027-01-07-blink-creative-play-in-tote-kid-space",
+   "date": "2027-01-07",
+   "time": "10:30 AM",
+   "title": "BLINK: Creative Play in TOTE Kid Space",
+   "category": "Family & Outdoors",
+   "venue": "Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "Included with museum admission",
+   "ages": "Ages not listed",
+   "start": "10:30",
+   "end": "11:30",
+   "note": "Drop-in creative play for toddlers and their caregivers. Best for ages 5 and younger.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=g2e6u53q203ukultumcd268r08_20270107T193000Z"
   },
   {
    "id": "2027-01-07-blink-storytime-in-the-dome",
@@ -1744,6 +2187,36 @@
    "url": "https://www.cirqueboreal.com/booknow"
   },
   {
+   "id": "2027-01-07-russian-christmas-celebration",
+   "date": "2027-01-07",
+   "time": "2 PM",
+   "title": "Russian Christmas Celebration",
+   "category": "Seasonal",
+   "venue": "Yagheli Shesh Q'enqa Anchorage Native Primary Care Center, 4320 Diplomacy Dr",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "14:00",
+   "end": "16:00",
+   "note": "Russian Christmas celebration presented by Southcentral Foundation and ANTHC.",
+   "url": "https://www.facebook.com/events/2153502636040680/"
+  },
+  {
+   "id": "2027-01-07-midweek-meet-up-legos-at-palmer-public-library",
+   "date": "2027-01-07",
+   "time": "3 PM",
+   "title": "Midweek Meet Up: Legos at Palmer Public Library",
+   "category": "Family & Outdoors",
+   "venue": "Palmer Public Library",
+   "town": "Palmer",
+   "price": "Price not listed",
+   "ages": "6+",
+   "start": "15:00",
+   "end": "17:00",
+   "note": "Lego time for kids ages 6 to 11.",
+   "url": "https://palmerpublic-ak.whofi.com/calendar/"
+  },
+  {
    "id": "2027-01-07-game-night-at-gerrish-library",
    "date": "2027-01-07",
    "time": "4 PM",
@@ -1773,6 +2246,80 @@
    "url": "https://goseawolves.com/sports/mens-basketball/schedule/2026-27"
   },
   {
+   "id": "2027-01-07-planetarium-video-games-in-the-dome",
+   "date": "2027-01-07",
+   "time": "5:30 PM",
+   "title": "Planetarium: Video Games in the Dome",
+   "category": "Family & Outdoors",
+   "venue": "Thomas Planetarium, Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "Included with museum admission",
+   "ages": "Ages not listed",
+   "start": "17:30",
+   "note": "Play multiplayer games on your smartphone under the planetarium dome. Ticket required.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=54tsntvk2nug9dc27cgpqajk9k"
+  },
+  {
+   "id": "2027-01-07-fireweed-mosaic-workshop-with-julie",
+   "date": "2027-01-07",
+   "time": "6 PM",
+   "title": "Fireweed Mosaic Workshop with Julie",
+   "category": "Make & Taste",
+   "venue": "61 Degrees North Winery, 5001 Arctic Blvd",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "18:00",
+   "end": "20:00",
+   "note": "Make a glass mosaic with Julie. Includes a first drink, wine or nonalcoholic.",
+   "url": "https://www.61degreesnorthwinery.com/calendar/mosaic-fireweed-workshop"
+  },
+  {
+   "id": "2027-01-07-new-moon-snowshoe-hike",
+   "date": "2027-01-07",
+   "time": "6 PM",
+   "title": "New Moon Snowshoe Hike",
+   "category": "Family & Outdoors",
+   "venue": "Campbell Creek Science Center, 5600 Science Center Dr",
+   "town": "Anchorage",
+   "price": "$5",
+   "ages": "Ages not listed",
+   "start": "18:00",
+   "end": "19:30",
+   "note": "Guided night snowshoe hike for all skill levels. Snowshoes provided. Register on Recreation.gov.",
+   "url": "https://www.blm.gov/learn/interpretive-centers/campbell-creek-science-center/public-programs-and-events"
+  },
+  {
+   "id": "2027-01-07-state-of-the-snowpack-with-hatcher-pass-avalanche-center",
+   "date": "2027-01-07",
+   "time": "6 PM",
+   "title": "State of the Snowpack with Hatcher Pass Avalanche Center",
+   "category": "Arts & Talks",
+   "venue": "HP Polaris",
+   "town": "Palmer",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "18:00",
+   "note": "Avalanche forecasters and Alaska Safe Riders discuss winter conditions and safe backcountry riding.",
+   "url": "https://hpavalanche.org/about/events/"
+  },
+  {
+   "id": "2027-01-07-community-jam-sessions-at-hcoa",
+   "date": "2027-01-07",
+   "time": "6:30 PM",
+   "title": "Community Jam Sessions at HCOA",
+   "category": "Music",
+   "venue": "Homer Council on the Arts Gallery, 355 W Pioneer Ave",
+   "town": "Homer",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "18:30",
+   "end": "21:00",
+   "worth_the_drive": true,
+   "note": "Bring an instrument and join a jam open to all skill levels.",
+   "url": "https://www.facebook.com/events/1830811278175766/"
+  },
+  {
    "id": "2027-01-07-comedy-night-open-mic-at-the-whales-tail",
    "date": "2027-01-07",
    "time": "7 PM",
@@ -1783,7 +2330,7 @@
    "price": "Price not listed",
    "ages": "Ages not listed",
    "start": "19:00",
-   "note": "First-Thursday stand-up open mic presented by Rubber Ptarmigan.",
+   "note": "First-Thursday stand-up open mic presented by Rubber Ptarmigan. Uncensored comedy for mature audiences. Sign-ups at 7 PM; show 7:30–9 PM.",
    "url": "https://captaincook.com/event/comedy-night-open-mic-presented-by-rubber-ptarmigan/2027-01-07/"
   },
   {
@@ -2095,6 +2642,28 @@
    "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21928"
   },
   {
+   "id": "2027-01-09-westchester-lagoon-family-skate",
+   "date": "2027-01-09",
+   "time": "1 PM",
+   "title": "Westchester Lagoon Family Skate",
+   "category": "Family & Outdoors",
+   "venue": "Westchester Lagoon, 1824 W 15th Ave",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "extra_dates": [
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "start": "13:00",
+   "end": "15:00",
+   "note": "Bring your skates. Warming barrels, free hot chocolate and music; ice conditions permitting.",
+   "url": "https://anchorageparkfoundation.org/events/westchester-lagoon-family-skate/"
+  },
+  {
    "id": "2027-01-09-teen-book-club-recommended-by-a-friend-at-loussac",
    "date": "2027-01-09",
    "time": "3 PM",
@@ -2322,6 +2891,21 @@
    "url": "https://anchorage.librarycalendar.com/event/zine-workshop-21412"
   },
   {
+   "id": "2027-01-12-trail-tales",
+   "date": "2027-01-12",
+   "time": "7 PM",
+   "title": "Trail Tales",
+   "category": "Arts & Talks",
+   "venue": "Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "$20",
+   "ages": "Ages not listed",
+   "start": "19:00",
+   "end": "20:30",
+   "note": "Alaska Trails storytelling to support the Anchorage Park Foundation. Doors open at 6:30 PM.",
+   "url": "https://anchorageparkfoundation.org/events/trail-tales/"
+  },
+  {
    "id": "2027-01-13-curator-tour-grandeur-and-grit-the-alaska-highway",
    "date": "2027-01-13",
    "time": "11 AM",
@@ -2363,6 +2947,21 @@
    "start": "18:30",
    "note": "Bring holey knit base layers and learn to mend them.",
    "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=au8mmn2tm0hptdpar14lhhcru0"
+  },
+  {
+   "id": "2027-01-13-wildlife-wednesdays-free-science-lecture",
+   "date": "2027-01-13",
+   "time": "7 PM",
+   "title": "Wildlife Wednesdays Free Science Lecture",
+   "category": "Arts & Talks",
+   "venue": "Alaska Zoo Gateway Hall, 4731 O'Malley Rd",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "19:00",
+   "end": "20:00",
+   "note": "Talk about Alaska wildlife with a question-and-answer session and free refreshments.",
+   "url": "https://www.alaskazoo.org/event-calendar/2026/1/13/wildlife-wednesdays-free-science-lecture-yfklh-zg2cw"
   },
   {
    "id": "2027-01-14-dungeons-and-dragons-at-loussac",
@@ -2505,6 +3104,21 @@
    "url": "https://alaskamusic.live/kenai-peninsula"
   },
   {
+   "id": "2027-01-16-frambwahaha-comedy-show-at-turnagain-brewing",
+   "date": "2027-01-16",
+   "time": "7 PM",
+   "title": "Frambwahaha Comedy Show at Turnagain Brewing",
+   "category": "Comedy",
+   "venue": "Turnagain Brewing, 7920 King St",
+   "town": "Anchorage",
+   "price": "By donation ($10 suggested)",
+   "ages": "Ages not listed (brewery tasting room)",
+   "start": "19:00",
+   "end": "21:00",
+   "note": "Stand-up comedy night presented by Rubber Ptarmigan.",
+   "url": "https://www.rubberptarmigan.com/events/frambwahaha-comedy-show-turnagain-brewing-jan-2027"
+  },
+  {
    "id": "2027-01-16-ibison-guitar-duo",
    "date": "2027-01-16",
    "time": "7:30 PM",
@@ -2547,6 +3161,21 @@
    "url": "https://beartooththeatre.filmbot.com/movies/airplane-presented-by-north-paw-k9-search-and-recovery/"
   },
   {
+   "id": "2027-01-19-kids-book-club-mystery-at-loussac",
+   "date": "2027-01-19",
+   "time": "4 PM",
+   "title": "Kids Book Club: Mystery at Loussac",
+   "category": "Family & Outdoors",
+   "venue": "Z.J. Loussac Library, 3600 Denali St",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "16:00",
+   "end": "17:00",
+   "note": "Monthly kids-only book club.",
+   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21960"
+  },
+  {
    "id": "2027-01-19-winter-reading-challenge-book-club-at-loussac",
    "date": "2027-01-19",
    "time": "5 PM",
@@ -2558,6 +3187,21 @@
    "ages": "Ages not listed",
    "start": "17:00",
    "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21026"
+  },
+  {
+   "id": "2027-01-19-colab-orations-the-art-of-collage",
+   "date": "2027-01-19",
+   "time": "5:30 PM",
+   "title": "CoLab-orations: The Art of Collage",
+   "category": "Make & Taste",
+   "venue": "Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "17:30",
+   "end": "19:00",
+   "note": "Learn about the history of collage and experiment with cutting, layering and rearranging.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=uv2d4ia6ubs2epctl7o733dh2o"
   },
   {
    "id": "2027-01-19-pro-craft-inators-at-loussac",
@@ -2573,6 +3217,21 @@
    "end": "19:30",
    "note": "Bring the hobby or craft you have been putting off and get help finishing it.",
    "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21219"
+  },
+  {
+   "id": "2027-01-20-lego-club-at-chugiak-eagle-river",
+   "date": "2027-01-20",
+   "time": "3 PM",
+   "title": "LEGO Club at Chugiak-Eagle River",
+   "category": "Family & Outdoors",
+   "venue": "Chugiak-Eagle River Library, 12001 Business Blvd",
+   "town": "Eagle River",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "15:00",
+   "end": "17:00",
+   "note": "Build a city, a spaceship or anything else with LEGO bricks.",
+   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21881"
   },
   {
    "id": "2027-01-20-frank-santos-jr-comic-hypnotist-power-plant-comedy",
@@ -2725,6 +3384,36 @@
    ],
    "start": "19:30",
    "url": "https://centertix.com/events/international-guitar-night"
+  },
+  {
+   "id": "2027-01-23-bead-weaving-class-with-tina-marie",
+   "date": "2027-01-23",
+   "time": "10 AM",
+   "title": "Bead Weaving Class with Tina Marie",
+   "category": "Make & Taste",
+   "venue": "Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "10:00",
+   "end": "16:00",
+   "note": "Hands-on introductory bead weaving workshop with Tina Marie.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=fos62ktkera83vq82n9unjfhas"
+  },
+  {
+   "id": "2027-01-23-eagle-river-fiber-spinners",
+   "date": "2027-01-23",
+   "time": "10 AM",
+   "title": "Eagle River Fiber Spinners",
+   "category": "Make & Taste",
+   "venue": "Chugiak-Eagle River Library, 12001 Business Blvd",
+   "town": "Eagle River",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "10:00",
+   "end": "12:00",
+   "note": "Monthly fiber spinning group. New members are welcome.",
+   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=20577"
   },
   {
    "id": "2027-01-23-author-talk-with-richard-day",
@@ -2917,6 +3606,95 @@
    "url": "https://www.thenavespenard.com/upcoming-events"
   },
   {
+   "id": "2027-01-29-live-in-the-planetarium-pulling-in-the-light-and-auroras",
+   "date": "2027-01-29",
+   "time": "6:30 PM",
+   "title": "Live in the Planetarium: Pulling in the Light & Auroras",
+   "category": "Music",
+   "venue": "Thomas Planetarium, Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "18:30",
+   "note": "Live sound and visuals in the planetarium.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=3alb6hug2o2d8dr3mhu8uqio98"
+  },
+  {
+   "id": "2027-01-30-asl-storytime",
+   "date": "2027-01-30",
+   "time": "10:30 AM",
+   "title": "ASL Storytime",
+   "category": "Family & Outdoors",
+   "venue": "Z.J. Loussac Library, 3600 Denali St",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "10:30",
+   "end": "12:00",
+   "note": "Interactive American Sign Language storytime with reading and music.",
+   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=20841"
+  },
+  {
+   "id": "2027-01-30-puzzle-swap",
+   "date": "2027-01-30",
+   "time": "1 PM",
+   "title": "Puzzle Swap",
+   "category": "Family & Outdoors",
+   "venue": "Chugiak-Eagle River Library, 12001 Business Blvd",
+   "town": "Eagle River",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "13:00",
+   "end": "14:30",
+   "note": "Bring gently used jigsaw puzzles to swap.",
+   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21749"
+  },
+  {
+   "id": "2027-01-30-slow-craft-session-natural-dyes-community-dye-vat",
+   "date": "2027-01-30",
+   "time": "1 PM",
+   "title": "Slow Craft Session: Natural Dyes + Community Dye Vat",
+   "category": "Make & Taste",
+   "venue": "Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "13:00",
+   "end": "15:00",
+   "note": "Explore natural dyes, including dye made from onion skins.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=lvc6ash7efq20oa76usj0n72s4"
+  },
+  {
+   "id": "2027-01-30-slow-craft-workshop-book-binding",
+   "date": "2027-01-30",
+   "time": "2 PM",
+   "title": "Slow Craft Workshop: Book Binding",
+   "category": "Make & Taste",
+   "venue": "Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "14:00",
+   "end": "16:00",
+   "note": "Learn to stitch folded paper into a hardcover handmade book.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=jbtk4nov6a41i85o3v77ifl92s"
+  },
+  {
+   "id": "2027-01-30-teen-movie-night-at-loussac",
+   "date": "2027-01-30",
+   "time": "3 PM",
+   "title": "Teen Movie Night at Loussac",
+   "category": "Arts & Talks",
+   "venue": "Z.J. Loussac Library, 3600 Denali St",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "15:00",
+   "end": "17:00",
+   "note": "Teen movie screening with popcorn.",
+   "url": "https://www.anchoragelibrary.org/events/full-calendar?eventId=21709"
+  },
+  {
    "id": "2027-01-30-breabach",
    "date": "2027-01-30",
    "time": "7:30 PM",
@@ -2929,6 +3707,43 @@
    "start": "19:30",
    "note": "Scottish folk with double bagpipes, fiddle, whistle, step-dance and song. Free pre-show talk at 6:30 PM.",
    "url": "https://centertix.com/events/breabach"
+  },
+  {
+   "id": "2027-02-05-treasure-island-reimagined",
+   "date": "2027-02-05",
+   "time": "7:30 PM",
+   "title": "Treasure Island Reimagined",
+   "category": "Theater",
+   "venue": "Discovery Theatre, Alaska Center for the Performing Arts, 621 W 6th Ave",
+   "town": "Anchorage",
+   "price": "From $53",
+   "ages": "6+",
+   "extra_dates": [
+    "2027-02-06"
+   ],
+   "start": "19:30",
+   "note": "A live-action graphic novel telling the pirate adventure of Jane Hawkins.",
+   "url": "https://www.anchorageconcerts.org/show/treasure-island-reimagined/"
+  },
+  {
+   "id": "2027-02-06-planetarium-drifting-north-into-the-polar-night",
+   "date": "2027-02-06",
+   "time": "1:30 PM",
+   "title": "Planetarium: Drifting North - Into the Polar Night",
+   "category": "Arts & Talks",
+   "venue": "Thomas Planetarium, Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "extra_dates": [
+    "2027-02-07",
+    "2027-02-13",
+    "2027-02-14"
+   ],
+   "start": "13:30",
+   "end": "14:00",
+   "note": "Planetarium journey onto an Arctic Ocean ice floe.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=e8j6rj0e9lmj9nmbg9jji2kle4_20270206T223000Z"
   },
   {
    "id": "2027-02-06-yogassage-enough-the-freedom-to-do-less",
@@ -2958,6 +3773,51 @@
    "start": "19:00",
    "note": "Touring stand-up comedian and podcast host. Doors 6:30 PM.",
    "url": "https://www.hooked-entertainment.com/events"
+  },
+  {
+   "id": "2027-02-09-urban-harvest-candle-making-and-the-history-of-artificial-li",
+   "date": "2027-02-09",
+   "time": "6:30 PM",
+   "title": "Urban Harvest: Candle Making & the History of Artificial Light",
+   "category": "Make & Taste",
+   "venue": "Anchorage Museum, 625 C St",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "18:30",
+   "end": "20:30",
+   "note": "Candle making and a look at how Alaskans adapted to long winter nights.",
+   "url": "https://www.anchoragemuseum.org/visit/calendar/event-details/?id=ctji656n9h2cpjrnk7g1ub3d5s"
+  },
+  {
+   "id": "2027-02-13-doktor-kaboom",
+   "date": "2027-02-13",
+   "time": "2 PM",
+   "title": "Doktor Kaboom",
+   "category": "Family & Outdoors",
+   "venue": "Discovery Theatre, Alaska Center for the Performing Arts, 621 W 6th Ave",
+   "town": "Anchorage",
+   "price": "From $22",
+   "ages": "5+",
+   "start": "14:00",
+   "end": "15:00",
+   "note": "Interactive science comedy show with Doktor Kaboom, followed by a milk and cookie reception.",
+   "url": "https://centertix.com/events/doktor-kaboom"
+  },
+  {
+   "id": "2027-02-14-sweetheart-skate",
+   "date": "2027-02-14",
+   "time": "5:30 PM",
+   "title": "Sweetheart Skate",
+   "category": "Family & Outdoors",
+   "venue": "Westchester Lagoon, 1824 W 15th Ave",
+   "town": "Anchorage",
+   "price": "Free",
+   "ages": "Ages not listed",
+   "start": "17:30",
+   "end": "21:00",
+   "note": "Valentine's evening skate with music, hot chocolate and a lighted photo spot; ice conditions permitting.",
+   "url": "https://anchorageparkfoundation.org/events/sweetheart-skate/"
   },
   {
    "id": "2027-03-06-yogassage-appreciate-noticing-what-nourishes",
@@ -2995,5 +3855,5 @@
   }
  ],
  "through": "2027-03-06",
- "last_verified": "2026-12-28"
+ "last_verified": "2026-12-30"
 }
