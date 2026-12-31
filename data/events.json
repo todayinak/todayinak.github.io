@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "timezone_note": "All times are Alaska time (AKDT through Sat Oct 31, AKST from Sun Nov 1).",
  "disclaimer": "Details can change. Check with the organizer before you go.",
  "events": [
@@ -735,6 +735,24 @@
    "url": "https://kodiak.org/event/new-years-eve-fireworks-over-the-kodiak-waterfront/"
   },
   {
+   "id": "2026-12-31-true-north-recovery-sober-new-years-eve-party-with-fireworks",
+   "date": "2026-12-31",
+   "time": "7 to 9:30 PM",
+   "title": "True North Recovery Sober New Year's Eve Party with Fireworks",
+   "category": "Seasonal",
+   "venue": "True North Recovery, 1419 S Kittiwake St",
+   "town": "Meadow Lakes",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "19:00",
+   "end": "21:30",
+   "note": "Alcohol-free party with fireworks, a bonfire, a recovery meeting and snacks. The exact fireworks time is not posted.",
+   "url": "https://www.facebook.com/events/3061906550838195/",
+   "source": "True North Recovery event page",
+   "verified_on": "2026-12-30",
+   "time_label": "7 to 9:30 PM"
+  },
+  {
    "id": "2026-12-31-valdez-new-years-eve-fireworks",
    "date": "2026-12-31",
    "time": "7:30 PM, fireworks at 8 PM",
@@ -822,6 +840,23 @@
    "end": "01:00",
    "note": "Social dancing into the new year.",
    "url": "https://www.anchoragesocialdanceclub.com/"
+  },
+  {
+   "id": "2026-12-31-new-years-eve-with-single-barrel-collective-at-odd-man-rush",
+   "date": "2026-12-31",
+   "time": "8 PM",
+   "title": "New Year's Eve with Single Barrel Collective at Odd Man Rush",
+   "category": "Music",
+   "venue": "Odd Man Rush Brewing",
+   "town": "Eagle River",
+   "price": "Price not listed",
+   "ages": "Ages not listed (brewery tasting room)",
+   "start": "20:00",
+   "note": "Live music from Single Barrel Collective on New Year's Eve.",
+   "url": "https://www.instagram.com/oddmanrushbrewing/p/Dhgk1zxgN8i/",
+   "source": "Odd Man Rush Brewing Instagram",
+   "verified_on": "2026-12-30",
+   "time_label": "8 PM"
   },
   {
    "id": "2026-12-31-new-years-eve-with-h3-at-907-alehouse",
@@ -944,6 +979,24 @@
    "verified_on": "2026-12-30"
   },
   {
+   "id": "2026-12-31-edstrom-construction-new-years-eve-fireworks",
+   "date": "2026-12-31",
+   "time": "Fireworks at 9 PM",
+   "title": "Edstrom Construction New Year's Eve Fireworks",
+   "category": "Seasonal",
+   "venue": "8 Star Events Center, 1485 30th Ave",
+   "town": "Fairbanks",
+   "price": "Price not listed",
+   "ages": "Ages not listed",
+   "start": "21:00",
+   "worth_the_drive": true,
+   "note": "Eighth annual show. 8 Star Events Center provides parking and viewing space. Arrive early for a good spot.",
+   "url": "https://www.facebook.com/61585852451597/posts/ring-in-2027-with-the-8th-annual-new-years-eve-fireworks-show-edstrom-constructi/122154408927195081/",
+   "source": "Edstrom Construction Facebook post",
+   "verified_on": "2026-12-30",
+   "time_label": "Fireworks at 9 PM"
+  },
+  {
    "id": "2026-12-31-hot-mess-new-years-eve-glow-party-at-the-mug-shot",
    "date": "2026-12-31",
    "time": "10 PM",
@@ -1058,6 +1111,24 @@
    "end": "19:00",
    "note": "Free learn-to-play Magic event. New players get welcome decks.",
    "url": "https://www.facebook.com/events/1181883510951574/"
+  },
+  {
+   "id": "2027-01-01-first-friday-at-ravens-ring-brewing-january-featured-artists",
+   "date": "2027-01-01",
+   "time": "4 PM",
+   "title": "First Friday at Ravens Ring Brewing: January Featured Artists",
+   "category": "Arts & Talks",
+   "venue": "Ravens Ring Brewing",
+   "town": "Anchorage",
+   "price": "Price not listed",
+   "ages": "Ages not listed (brewery tasting room)",
+   "start": "16:00",
+   "end": "20:00",
+   "note": "First Friday art show with January's featured artists.",
+   "url": "https://www.instagram.com/ravensringbrewingco/p/Dheda3FIH0T/",
+   "source": "Ravens Ring Brewing Instagram",
+   "verified_on": "2026-12-30",
+   "time_label": "4 PM"
   },
   {
    "id": "2027-01-01-boscos-friday-night-magic-commander",
