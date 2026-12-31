@@ -1473,11 +1473,12 @@
    "category": "Music",
    "venue": "Odd Man Rush Brewing, 10930 Mausel St",
    "town": "Eagle River",
-   "price": "Tickets; price not listed",
-   "ages": "Ages not listed (brewery tasting room)",
+   "price": "$10 presale; $15 at the door",
+   "ages": "All ages; under 21 with parent or guardian",
    "start": "19:00",
-   "note": "Rock show celebrating Weathermore's debut EP, Deadly Beauty.",
-   "url": "https://www.oddmanrushbrewing.com/events"
+   "end": "22:00",
+   "note": "Rock show celebrating Weathermore's debut EP, Deadly Beauty. Doors open at 6:30 PM; show 7–10 PM.",
+   "url": "https://www.eventbrite.com/e/weathermoretrichmesthe-nameless-tickets-2005731849956"
   },
   {
    "id": "2027-01-02-winter-colors-paint-night",
