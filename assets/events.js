@@ -645,8 +645,18 @@
     if (dayRoot) dayRoot.hidden = true;
     if (running) running.hidden = true;
     calBox.hidden = false;
-    var dayItems = items.filter(function (el) { return el._days.indexOf(calSel) > -1 && calFilters(el); });
+    var featuredIdsCal = {};
+    items.forEach(function (el) {
+      if (el.closest && el.closest('.featured-band')) featuredIdsCal[el.getAttribute('data-id') || ''] = true;
+    });
+    var dayItems = items.filter(function (el) {
+      if (el._days.indexOf(calSel) === -1 || !calFilters(el)) return false;
+      if (!(el.closest && el.closest('.featured-band')) && featuredIdsCal[el.getAttribute('data-id') || '']) return false;
+      return true;
+    });
     dayItems.sort(function (a, b) {
+      var af = a.classList.contains('featured-card') ? 0 : 1, bf = b.classList.contains('featured-card') ? 0 : 1;
+      if (af !== bf) return af - bf;
       var as = a._start || '99:99', bs = b._start || '99:99';
       if (as !== bs) return as < bs ? -1 : 1;
       var at = (a._title || '').toLowerCase(), bt = (b._title || '').toLowerCase();
@@ -934,8 +944,13 @@
     root.hidden = false;
     root.innerHTML = '';
     var byDay = {}, order = [];
+    var featuredIds = {};
+    cards.forEach(function (el) {
+      if (el.closest && el.closest('.featured-band')) featuredIds[el.getAttribute('data-id') || ''] = true;
+    });
     cards.forEach(function (el) {
       if (el._past || !el._next) return;
+      if (!(el.closest && el.closest('.featured-band')) && featuredIds[el.getAttribute('data-id') || '']) return;   // skip the duplicate category copy
       var iso = el._next;
       if (!byDay[iso]) { byDay[iso] = []; order.push(iso); }
       byDay[iso].push(el);
@@ -955,6 +970,8 @@
       var grid = document.createElement('div');
       grid.className = 'evgrid';
       byDay[iso].sort(function (a, b) {
+        var af = a.classList.contains('featured-card') ? 0 : 1, bf = b.classList.contains('featured-card') ? 0 : 1;
+        if (af !== bf) return af - bf;
         var as = a._start || '99:99', bs = b._start || '99:99';
         if (as !== bs) return as < bs ? -1 : 1;
         return a._i - b._i;

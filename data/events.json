@@ -865,7 +865,8 @@
    "start": "21:00",
    "end": "06:00",
    "note": "DC headliner Eyezic plus local DJs on two stages.",
-   "url": "https://www.eventbrite.com/e/electric-aks-7th-annual-new-years-eve-featuring-eyezic-tickets-2005762023205"
+   "url": "https://www.eventbrite.com/e/electric-aks-7th-annual-new-years-eve-featuring-eyezic-tickets-2005762023205",
+   "featured": true
   },
   {
    "id": "2026-12-31-new-years-eve-torchlight-parade-and-fireworks-at-alyeska",
