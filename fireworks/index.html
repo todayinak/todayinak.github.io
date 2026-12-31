@@ -1,0 +1,957 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alaska New Year&#x27;s Eve Fireworks 2027: Map of NYE Fireworks Shows · Today in AK</title>
+<meta name="description" content="Where to see New Year&#x27;s Eve fireworks in Alaska for 2027: Anchorage downtown at 8 PM, Eagle River, Girdwood, Wasilla, Homer, Nikiski, Fairbanks, Kodiak and Valdez, on one map with times, places and costs.">
+<meta name='impact-site-verification' value='296fdaff-3c85-4fa4-a2dd-ec15bf39f020'>
+<meta name="google-site-verification" content="R-UyxeZQOgapG3BMBy2vlycc2zH-wJ_AVFE5U5Wilqs">
+<meta name="google-site-verification" content="XUgCnjfqnmBOgDKfXt2SQeZYLD7qbN6veQSigK6uvdg">
+<meta name="theme-color" content="#0D1626" id="theme-color">
+<script>
+(function(){
+  var KEY="tia-theme";
+  var THEMES={aurora:"#0D1626",dark:"#0D1626",light:"#F3F6FB",bw:"#FFFFFF",fireweed:"#1A0B14",blush:"#FBF3F6",glacier:"#071820",sunset:"#1A0E0C"};
+  var NAMES={aurora:"Aurora",light:"Light",bw:"Black & White",fireweed:"Fireweed",blush:"Blush",glacier:"Glacier",sunset:"Sunset"};
+  function known(t){ if(!t) return null; if(t==="dark") return "aurora"; if(t==="pink") return "fireweed"; return THEMES[t] ? t : null; }
+  function preferred(){
+    try{ var s=known(localStorage.getItem(KEY)); if(s) return s; }catch(e){}
+    return (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) ? "bw" : "aurora";
+  }
+  function apply(theme){
+    theme=known(theme)||"aurora";
+    document.documentElement.setAttribute("data-theme", theme);
+    var meta=document.getElementById("theme-color");
+    if(meta) meta.setAttribute("content", THEMES[theme]);
+    var btn=document.getElementById("theme-menu");
+    if(btn) btn.setAttribute("aria-label", "Color theme, "+(NAMES[theme]||theme)+" selected. Open to change.");
+    var list=document.getElementById("theme-options");
+    if(list){
+      var opts=list.querySelectorAll("[data-theme-value]");
+      for(var i=0;i<opts.length;i++){
+        var on=opts[i].getAttribute("data-theme-value")===theme;
+        opts[i].setAttribute("aria-selected", on?"true":"false");
+        opts[i].tabIndex=on?0:-1;
+      }
+    }
+  }
+  function save(theme){ try{ localStorage.setItem(KEY, theme); }catch(e){} apply(theme); }
+  apply(preferred());
+  function closeMenu(){
+    var list=document.getElementById("theme-options"), btn=document.getElementById("theme-menu");
+    if(!list||!btn) return;
+    list.hidden=true;
+    btn.setAttribute("aria-expanded","false");
+  }
+  function openMenu(){
+    var list=document.getElementById("theme-options"), btn=document.getElementById("theme-menu");
+    if(!list||!btn) return;
+    list.hidden=false;
+    btn.setAttribute("aria-expanded","true");
+    var sel=list.querySelector('[aria-selected="true"]')||list.querySelector("[data-theme-value]");
+    if(sel) sel.focus();
+  }
+  function wire(){
+    apply(preferred());
+    var root=document.getElementById("theme-picker"), btn=document.getElementById("theme-menu"), list=document.getElementById("theme-options");
+    if(!root||!btn||!list) return;
+    btn.addEventListener("click", function(ev){ ev.stopPropagation(); if(list.hidden) openMenu(); else closeMenu(); });
+    list.addEventListener("click", function(ev){
+      var t=ev.target.closest("[data-theme-value]");
+      if(!t) return;
+      ev.preventDefault();
+      save(t.getAttribute("data-theme-value"));
+      closeMenu();
+      btn.focus();
+    });
+    document.addEventListener("click", function(ev){ if(!root.contains(ev.target)) closeMenu(); });
+    document.addEventListener("keydown", function(ev){
+      if(list.hidden) return;
+      var opts=[].slice.call(list.querySelectorAll("[data-theme-value]"));
+      var i=opts.indexOf(document.activeElement);
+      if(ev.key==="Escape"){ ev.preventDefault(); closeMenu(); btn.focus(); return; }
+      if(ev.key==="ArrowRight"||ev.key==="ArrowDown"){ ev.preventDefault(); opts[(i+1+opts.length)%opts.length].focus(); }
+      if(ev.key==="ArrowLeft"||ev.key==="ArrowUp"){ ev.preventDefault(); opts[(i-1+opts.length)%opts.length].focus(); }
+      if(ev.key==="Home"){ ev.preventDefault(); opts[0].focus(); }
+      if(ev.key==="End"){ ev.preventDefault(); opts[opts.length-1].focus(); }
+    });
+  }
+  document.addEventListener("DOMContentLoaded", wire);
+})();
+</script>
+
+<link rel="canonical" href="https://todayinak.com/fireworks/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Today in AK">
+<meta property="og:title" content="Alaska New Year&#x27;s Eve Fireworks 2027: Map of NYE Fireworks Shows · Today in AK">
+<meta property="og:description" content="Where to see New Year&#x27;s Eve fireworks in Alaska for 2027: Anchorage downtown at 8 PM, Eagle River, Girdwood, Wasilla, Homer, Nikiski, Fairbanks, Kodiak and Valdez, on one map with times, places and costs.">
+<meta property="og:url" content="https://todayinak.com/fireworks/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Alaska New Year&#x27;s Eve Fireworks 2027: Map of NYE Fireworks Shows · Today in AK">
+<meta name="twitter:description" content="Where to see New Year&#x27;s Eve fireworks in Alaska for 2027: Anchorage downtown at 8 PM, Eagle River, Girdwood, Wasilla, Homer, Nikiski, Fairbanks, Kodiak and Valdez, on one map with times, places and costs.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<style>
+.lights-mapwrap{margin:8px 0 6px}
+#lights-map{height:min(62vh,560px);min-height:340px;width:100%;border:1.5px solid rgba(255,184,107,.45);border-radius:var(--slab);background:var(--card);z-index:0;box-shadow:0 0 24px rgba(255,184,107,.12)}
+.lights-attr{font-size:13px;color:#C9D4E8;margin:8px 0 14px}
+.lights-attr a{font-weight:700}
+ul.spots.lights-list{grid-template-columns:1fr}
+@media (min-width:900px){
+  ul.spots.lights-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.lights-filters-label{font:800 13px/1.2 Montserrat;letter-spacing:.08em;text-transform:uppercase;color:var(--green);margin:14px 0 8px}
+.lights-filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.lights-filters .chip,.lights-form .chip{font-weight:700}
+.lights-list span{display:block;margin:4px 0 0}
+.lights-list li > b{color:var(--white);font:800 19px/1.25 Montserrat}
+.lights-list span b{display:inline;font:700 15px Inter;color:var(--white)}
+.lights-pills,.lights-popup-pills{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.lights-list .lights-where{font-weight:600}
+.lights-list .lights-when,.lights-list .lights-cost{display:inline-block;margin:0;font-weight:700}
+.lights-list .lights-blurb{color:#C9D4E8}
+.lights-list a{font-weight:700}
+.lights-list .btn2{width:auto;display:inline-flex;margin:10px 0 0;padding:10px 14px}
+.leaflet-container{font:inherit;background:#0D1626}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--card);color:var(--white);border:1.5px solid var(--line);box-shadow:0 0 18px rgba(255,184,107,.16)}
+.leaflet-popup-content{margin:12px 14px;font-size:15px;line-height:1.45;color:#E8EDF6}
+.leaflet-popup-content b{color:var(--white);font:800 17px/1.3 Montserrat;display:block;margin-bottom:6px}
+.leaflet-popup-content a{color:var(--green);font-weight:700}
+.leaflet-container a.leaflet-popup-close-button{color:var(--white);padding:6px 8px}
+.leaflet-popup-content .lights-popup-meta{display:inline-block;margin:0}
+.leaflet-popup-content .lights-popup-where{display:block;font-weight:600;margin:0 0 6px}
+.leaflet-bar a{background:var(--card);color:var(--white);border-bottom-color:var(--line)}
+.leaflet-bar a:hover{background:var(--chip-bg)}
+.leaflet-control-attribution{background:rgba(13,22,38,.85);color:#C9D4E8}
+.leaflet-control-attribution a{color:#E8EDF6}
+.lights-route{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin:10px 0 0;padding:12px 14px;border:1.5px solid var(--line);border-radius:var(--slab);background:var(--card)}
+.lights-route-summary{margin:0;color:var(--white)}
+.lights-route-actions{display:flex;flex-wrap:wrap;gap:8px}
+.lights-route .btn,.lights-route .btn2{width:auto;margin:0;padding:12px 16px}
+.lights-new{display:inline-block;margin-left:6px;padding:2px 7px;border-radius:999px;background:var(--green);color:var(--void);font:800 10.5px/1.2 Inter;letter-spacing:.04em;text-transform:uppercase;vertical-align:2px}
+.lights-popup-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.lights-popup-actions button{font:700 13px/1 Inter;padding:8px 11px;border-radius:var(--pillr);border:1.5px solid var(--line);background:var(--chip-bg);color:var(--white);cursor:pointer}
+.lights-popup-actions button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:var(--void)}
+.lights-respect{font-size:14.5px;color:#C9D4E8;margin:12px 0 18px}
+.lights-empty{font-size:14.5px;color:#C9D4E8;margin:4px 0 12px}
+.lights-form{margin:12px 0 18px}
+.lights-fieldset{margin:0 0 18px;padding:16px;border:1.5px solid var(--line);border-radius:var(--slab);background:var(--card)}
+.lights-fieldset legend{font:800 16px/1.2 Montserrat;color:var(--white);padding:0 6px}
+.lights-fieldset legend span{font:600 13px Inter;color:#C9D4E8;letter-spacing:0;text-transform:none;margin-left:6px}
+.lights-help,.lights-form .field .lights-help,span.lights-help{display:block;margin:6px 0 10px;font-size:13.5px;color:#C9D4E8}
+.lights-form-actions{margin:0 0 10px}
+.lights-form-actions .btn{width:100%;max-width:22rem;border:0;cursor:pointer}
+.lights-picker{height:240px;width:100%;border:1.5px solid var(--line);border-radius:var(--slab);background:var(--card);z-index:0;margin:0 0 10px}
+.lights-pin-label{margin:0 0 12px;font:700 14.5px/1.4 Inter;color:var(--white)}
+.lights-type-chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.lights-form .field{margin:0 0 16px}
+.lights-form .field label,.lights-form .agree label span{color:var(--white);font:600 14.5px/1.35 Inter}
+.lights-form .field label span{font:600 13.5px Inter;color:#C9D4E8;letter-spacing:0;text-transform:none}
+#lights-submit-panel .fine{color:#C9D4E8}
+.lights-form input.lights-file{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+body .lights-form .btn2.lights-file-btn{display:inline-flex;width:auto;max-width:100%;margin:0 0 6px;padding:10px 16px;cursor:pointer}
+.lights-photo-preview{display:block;margin:10px 0 0;max-width:min(100%,280px);max-height:160px;object-fit:cover;border-radius:12px;border:1.5px solid var(--line)}
+.lights-fieldset .agree{margin:12px 0 10px}
+.lights-form .btn{border:0;cursor:pointer}
+.lights-form-status{margin:0 0 12px;padding:12px 14px;border-radius:var(--slab);border:1.5px solid var(--green);background:color-mix(in srgb,var(--green) 10%,var(--card));color:var(--white)}
+.lights-form-status.is-error{border-color:#ff8fab;background:color-mix(in srgb,#ff8fab 12%,var(--card))}
+.lights-hp{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+.lights-popup-actions button.lights-vote[aria-pressed="true"]{background:#FF6B8E;border-color:#FF6B8E;color:var(--void)}
+.lights-popup-actions.share-row{margin-top:8px}
+.leaflet-popup-content .lights-popup-meta{display:block;margin:2px 0}
+.lights-allbtn{font:700 12.5px/1 Inter;padding:8px 10px;border-radius:var(--pillr);border:1.5px solid var(--line);background:var(--card);color:var(--white);cursor:pointer}
+.lights-allbtn:hover{background:var(--chip-bg)}
+.lights-jump{margin:16px 0 12px;padding:0;flex-wrap:wrap;overflow:visible}
+.lights-top{margin:8px 0 14px;padding:0 0 0 22px}
+.lights-top li{margin:6px 0;color:#C9D4E8}
+.lights-top a{font-weight:700;color:var(--white)}
+.lights-top-n{color:#FF8FAB;font-weight:700;margin-left:6px}
+.lights-top-empty{font-size:14.5px;color:#C9D4E8;margin:6px 0 18px;padding:12px 14px;border:1.5px dashed var(--line);border-radius:var(--slab)}
+.lights-a2hs{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;justify-content:space-between;margin:14px 0 18px;padding:12px 14px;border:1.5px solid var(--line);border-left:6px solid var(--green);border-radius:var(--slab);background:var(--card)}
+.lights-a2hs[hidden]{display:none}
+.lights-a2hs p{margin:0;font-size:14.5px;color:#C9D4E8}
+.lights-a2hs p b{color:var(--white)}
+.lights-a2hs-actions{display:flex;gap:8px;align-items:center}
+.lights-a2hs .btn2{width:auto;margin:0;padding:10px 14px}
+.lights-a2hs-x{background:none;border:0;color:#C9D4E8;font:600 13px Inter;cursor:pointer;padding:8px}
+.lights-story-modal{position:fixed;inset:0;z-index:60;background:var(--overlay);display:flex;align-items:center;justify-content:center;padding:16px}
+.lights-story-sheet{background:var(--card);border:1.5px solid var(--line);border-radius:var(--slab);padding:14px;max-width:360px;width:100%;max-height:calc(100vh - 32px);overflow:auto;text-align:center}
+.lights-story-sheet img{display:block;width:auto;max-width:100%;max-height:56vh;margin:0 auto 12px;border-radius:10px;border:1.5px solid var(--line)}
+.lights-story-actions{display:flex;flex-direction:column;gap:8px;align-items:stretch}
+.lights-story-actions .btn,.lights-story-actions .btn2{width:auto;margin:0;border:0;cursor:pointer}
+.lights-story-actions .btn2{border:1.5px solid var(--line)}
+/* Festive pin bulbs (color set per pin via --pin) */
+.leaflet-div-icon.lights-pin{background:transparent;border:0}
+.lights-pin-bulb{display:block;width:14px;height:20px;margin:2px auto 0;background:var(--pin,#5EF2B5);border:2px solid #0D1626;border-radius:8px 8px 10px 10px;box-shadow:0 0 8px color-mix(in srgb,var(--pin,#5EF2B5) 75%,transparent);position:relative}
+.lights-pin-bulb::before{content:"";position:absolute;top:-5px;left:50%;width:8px;height:5px;margin-left:-4px;background:#E8EDF6;border:2px solid #0D1626;border-bottom:0;border-radius:2px 2px 0 0}
+.lights-pin-star{background:transparent;border:0}
+.lights-star-mark{display:flex;align-items:center;justify-content:center;width:36px;height:36px;font-size:32px;line-height:1;filter:drop-shadow(0 0 8px rgba(255,211,106,.9));text-shadow:0 0 10px rgba(255,184,107,.85)}
+.leaflet-tooltip.lights-star-label{
+  font:800 14px/1.25 Montserrat,sans-serif;color:#1A1408;background:#FFD36A;border:2px solid #1A1408;
+  border-radius:16px;padding:6px 11px;box-shadow:0 2px 10px rgba(0,0,0,.28);
+  white-space:normal;width:168px;max-width:168px;text-align:center
+}
+.leaflet-tooltip.lights-star-label::before{display:none}
+.leaflet-popup-content .lights-popup-blurb{display:block;margin:8px 0 6px;font:400 16px/1.4 Inter,sans-serif;color:inherit}
+.leaflet-popup.lights-pop-kind-landmark .leaflet-popup-content{margin:10px 12px 8px}
+.leaflet-popup.lights-pop-kind-landmark .leaflet-popup-content a{display:inline-block;margin:2px 0 8px}
+.leaflet-popup.lights-pop-kind-landmark .lights-popup-pills{display:block;gap:0}
+.leaflet-popup.lights-pop-kind-landmark .lights-popup-pills span{
+  display:block;background:transparent;border:0;box-shadow:none;padding:0;margin:0 0 4px;border-radius:0;
+  min-height:0;font:600 15px/1.4 Inter,sans-serif;color:inherit
+}
+body.lights-theme-candy .leaflet-popup.lights-pop-kind-landmark .lights-popup-pills span,
+body.lights-theme-candy .leaflet-popup.lights-pop-kind-landmark .lights-popup-pills span b{color:var(--white);background:transparent}
+body.lights-popup-open .lights-allbtn,body.lights-popup-open .leaflet-control-zoom{visibility:hidden}
+.leaflet-popup.lights-pop-kind-landmark .lights-popup-actions button{min-height:44px;padding:8px 12px;font-size:16px}
+
+/* Add-your-display CTA: warm, glowing, distinct from the green .btn */
+.lights-addwrap{margin:0 0 14px}
+.lights-addcta{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:28rem;min-height:48px;padding:14px 18px;border:0;border-radius:var(--slab);background:#FFC44D;color:#070B14;font:800 16px/1.2 Montserrat,Inter,sans-serif;text-decoration:none;box-shadow:0 0 0 3px rgba(255,196,77,.28),0 0 20px rgba(255,184,107,.6);animation:lights-add-glow 2.4s ease-in-out infinite}
+.lights-addcta:hover,.lights-addcta:focus-visible{background:#FFD36A;color:#070B14}
+.lights-addcta:focus-visible{outline:3px solid var(--white);outline-offset:3px}
+.lights-addcta-ico{flex:none;color:#070B14;filter:drop-shadow(0 0 4px rgba(255,246,208,.8))}
+@keyframes lights-add-glow{
+  0%,100%{box-shadow:0 0 0 3px rgba(255,196,77,.22),0 0 16px rgba(255,184,107,.45)}
+  50%{box-shadow:0 0 0 5px rgba(255,196,77,.4),0 0 28px rgba(255,184,107,.85)}
+}
+#submit,#lights-submit-panel{scroll-margin-top:16px}
+
+/* Holiday theme: hero garland, warm glow, subtle sparkles */
+body.lights-page header.hero{position:relative;padding-bottom:40px}
+body.lights-page header.hero::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;background-image:
+  radial-gradient(80% 45% at 50% 100%,rgba(255,184,107,.14),transparent 70%),
+  radial-gradient(2px 2px at 12% 22%,rgba(255,255,255,.5) 50%,transparent 51%),
+  radial-gradient(1.5px 1.5px at 28% 58%,rgba(255,211,106,.45) 50%,transparent 51%),
+  radial-gradient(1px 1px at 46% 18%,rgba(255,255,255,.4) 50%,transparent 51%),
+  radial-gradient(2px 2px at 63% 42%,rgba(255,255,255,.35) 50%,transparent 51%),
+  radial-gradient(1.5px 1.5px at 78% 16%,rgba(255,143,171,.45) 50%,transparent 51%),
+  radial-gradient(1px 1px at 88% 62%,rgba(110,200,255,.4) 50%,transparent 51%),
+  radial-gradient(1.5px 1.5px at 18% 78%,rgba(94,242,181,.35) 50%,transparent 51%),
+  radial-gradient(1px 1px at 54% 80%,rgba(255,255,255,.3) 50%,transparent 51%)}
+body.lights-page header.hero>.wrap{position:relative;z-index:1}
+body.lights-page .hero h1::after{box-shadow:0 0 12px rgba(94,242,181,.55)}
+.lights-garland{position:absolute;left:0;right:0;bottom:0;height:38px;pointer-events:none;z-index:2;overflow:hidden}
+.lights-wire-svg{position:absolute;left:0;right:0;top:0;width:100%;height:14px;display:block}
+.lights-bulb{position:absolute;width:10px;height:14px;border-radius:5px 5px 6px 6px;border:1.5px solid #0D1626;box-shadow:0 0 7px color-mix(in srgb,var(--pin,#FFD36A) 80%,transparent);animation:lights-twinkle 2.8s ease-in-out infinite}
+.lights-bulb::before{content:"";position:absolute;top:-4px;left:50%;width:6px;height:4px;margin-left:-3px;background:#E8EDF6;border:1.5px solid #0D1626;border-bottom:0;border-radius:1px 1px 0 0}
+@keyframes lights-twinkle{
+  0%,100%{filter:brightness(1);opacity:1}
+  40%{filter:brightness(1.35);opacity:1}
+  55%{filter:brightness(.7);opacity:.82}
+}
+@media (prefers-reduced-motion:reduce){
+  .lights-addcta,.lights-bulb{animation:none}
+}
+@media (min-width:900px){
+  .lights-addwrap{margin:4px 0 16px}
+  .lights-addcta{width:auto;min-width:18rem}
+}
+@media (max-width:640px){
+  body.lights-page header.hero,body.lights-page .hero{padding-bottom:34px}
+  .hero{padding-bottom:16px}
+  .hero .range,.hero .updated{display:none}
+  .hero h1::after{margin:12px 0 0}
+  .lights-maphead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .lights-mapwrap{margin:0 0 6px}
+  #lights-map{height:60vh;min-height:320px;max-height:600px}
+  .lights-scroll{flex-wrap:nowrap;overflow-x:auto;margin:0 -20px 8px;padding:0 20px 4px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 44px),transparent)}
+  .lights-scroll::-webkit-scrollbar{display:none}
+  .lights-scroll.at-end{-webkit-mask-image:none;mask-image:none}
+  .lights-scroll .chip{flex:none}
+  .hero .chips{-webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 44px),transparent)}
+  .hero .chips.at-end{-webkit-mask-image:none;mask-image:none}
+  .lights-jump a{padding:8px 12px}
+  .lights-picker{height:210px}
+  .lights-form-actions .btn,.lights-form .formfall .btn{max-width:none}
+}
+
+/* ---- Theme variants (switch with body.lights-theme-* or ?theme=) ---- */
+.lights-pill,body.lights-page .lights-when,body.lights-page .lights-cost,
+.leaflet-popup-content .lights-popup-when,.leaflet-popup-content .lights-popup-hours,
+.leaflet-popup-content .lights-popup-price,.leaflet-popup-content .lights-popup-hours{
+  font:700 13px/1.35 Inter,sans-serif;padding:5px 10px;border-radius:999px;border:1px solid transparent
+}
+.leaflet-popup-content .lights-popup-where{font:600 14.5px/1.4 Inter,sans-serif}
+
+/* A) Warm Glow: cream/gold type, amber glowing borders, rounded gold pills */
+body.lights-theme-warm .hero h1,body.lights-theme-warm .sec h2,
+body.lights-theme-warm .lights-list li>b,body.lights-theme-warm .leaflet-popup-content b{color:#FFF6D8}
+body.lights-theme-warm .lights-list .lights-where,body.lights-theme-warm .leaflet-popup-content .lights-popup-where{color:#FFD19A}
+body.lights-theme-warm .lights-list .lights-blurb,body.lights-theme-warm .lights-attr,
+body.lights-theme-warm .lights-help,body.lights-theme-warm .lights-respect,
+body.lights-theme-warm .leaflet-popup-content{color:#FFE7C2}
+body.lights-theme-warm .lights-filters-label{color:#FFC44D}
+body.lights-theme-warm .lights-when,body.lights-theme-warm .lights-cost,
+body.lights-theme-warm .leaflet-popup-content .lights-popup-when,
+body.lights-theme-warm .leaflet-popup-content .lights-popup-hours,
+body.lights-theme-warm .leaflet-popup-content .lights-popup-price{
+  color:#14110E;background:#FFC44D;border-color:#FFC44D;box-shadow:0 0 10px rgba(255,184,107,.45)
+}
+body.lights-theme-warm .lights-when b,body.lights-theme-warm .lights-cost b{color:#14110E;font-weight:800}
+body.lights-theme-warm ul.spots.lights-list li,body.lights-theme-warm .lights-fieldset,
+body.lights-theme-warm .lights-route{
+  background:#14110E;border:1.5px solid rgba(255,196,77,.6);border-radius:16px;
+  box-shadow:0 0 18px rgba(255,184,107,.32)
+}
+body.lights-theme-warm .leaflet-popup-content-wrapper,body.lights-theme-warm .leaflet-popup-tip{
+  background:#14110E;color:#FFF6D8;border:1.5px solid rgba(255,196,77,.7);
+  box-shadow:0 0 22px rgba(255,184,107,.4)
+}
+body.lights-theme-warm #lights-map{border-color:rgba(255,196,77,.65);box-shadow:0 0 28px rgba(255,184,107,.22)}
+
+/* B) Candy Lights: crisp white type, chunky category-colored outlines */
+body.lights-theme-candy .hero h1,body.lights-theme-candy .sec h2,
+body.lights-theme-candy .lights-list li>b,body.lights-theme-candy .leaflet-popup-content b{color:var(--white)}
+body.lights-theme-candy .lights-list .lights-where,body.lights-theme-candy .leaflet-popup-content .lights-popup-where{color:var(--white)}
+body.lights-theme-candy .lights-list .lights-blurb,body.lights-theme-candy .lights-attr,
+body.lights-theme-candy .lights-help,body.lights-theme-candy .lights-respect,
+body.lights-theme-candy .leaflet-popup-content{color:var(--white)}
+body.lights-theme-candy .lights-filters-label{color:var(--white)}
+body.lights-theme-candy .lights-when,body.lights-theme-candy .leaflet-popup-content .lights-popup-when{
+  color:#070B14;background:#5EF2B5;border-color:#5EF2B5
+}
+body.lights-theme-candy .lights-cost,body.lights-theme-candy .leaflet-popup-content .lights-popup-price{
+  color:#070B14;background:#FF8FAB;border-color:#FF8FAB
+}
+body.lights-theme-candy .leaflet-popup-content .lights-popup-hours{
+  color:#070B14;background:#FFD36A;border-color:#FFD36A
+}
+body.lights-theme-candy .lights-when b,body.lights-theme-candy .lights-cost b{color:#070B14;font-weight:800}
+body.lights-theme-candy ul.spots.lights-list li,body.lights-theme-candy .leaflet-popup-content-wrapper,
+body.lights-theme-candy .lights-fieldset,body.lights-theme-candy .lights-route{
+  border-radius:22px;border:3px solid #5EF2B5;background:var(--card);box-shadow:none
+}
+body.lights-theme-candy .signup{border-radius:22px;border:3px solid #5EF2B5;background:var(--card);box-shadow:none}
+body.lights-theme-candy .signup h2{color:var(--white)}
+body.lights-theme-candy .leaflet-popup-tip{border:3px solid #5EF2B5;background:var(--card);box-shadow:none}
+body.lights-theme-candy .lights-list li[data-kind="walk"],
+body.lights-theme-candy .leaflet-popup.lights-pop-kind-walk .leaflet-popup-content-wrapper,
+body.lights-theme-candy .leaflet-popup.lights-pop-kind-walk .leaflet-popup-tip{border-color:#FFD36A}
+body.lights-theme-candy .lights-list li[data-kind="drive"],
+body.lights-theme-candy .leaflet-popup.lights-pop-kind-drive .leaflet-popup-content-wrapper,
+body.lights-theme-candy .leaflet-popup.lights-pop-kind-drive .leaflet-popup-tip{border-color:#FF5A5A}
+body.lights-theme-candy .lights-list li[data-kind="parade"],
+body.lights-theme-candy .leaflet-popup.lights-pop-kind-parade .leaflet-popup-content-wrapper,
+body.lights-theme-candy .leaflet-popup.lights-pop-kind-parade .leaflet-popup-tip{border-color:#6EC8FF}
+body.lights-theme-candy .lights-list li[data-kind="event"],
+body.lights-theme-candy .leaflet-popup.lights-pop-kind-event .leaflet-popup-content-wrapper,
+body.lights-theme-candy .leaflet-popup.lights-pop-kind-event .leaflet-popup-tip{border-color:#5EF2B5}
+body.lights-theme-candy .lights-list li[data-kind="downtown"],
+body.lights-theme-candy .leaflet-popup.lights-pop-kind-downtown .leaflet-popup-content-wrapper,
+body.lights-theme-candy .leaflet-popup.lights-pop-kind-downtown .leaflet-popup-tip{border-color:#FF8FAB}
+body.lights-theme-candy .lights-list li[data-kind="landmark"],
+body.lights-theme-candy .leaflet-popup.lights-pop-kind-landmark .leaflet-popup-content-wrapper,
+body.lights-theme-candy .leaflet-popup.lights-pop-kind-landmark .leaflet-popup-tip{border-color:#C9A0FF}
+body.lights-theme-candy .lights-list li[data-kind="home"],
+body.lights-theme-candy .leaflet-popup.lights-pop-kind-home .leaflet-popup-content-wrapper,
+body.lights-theme-candy .leaflet-popup.lights-pop-kind-home .leaflet-popup-tip{border-color:#FFE08A}
+body.lights-theme-candy #lights-map{border:3px solid #C9A0FF;border-radius:22px;box-shadow:none}
+
+/* C) Frosty Night: icy type, frosted cards, thin bright borders, red/green accents */
+body.lights-theme-frosty .hero h1,body.lights-theme-frosty .sec h2,
+body.lights-theme-frosty .lights-list li>b,body.lights-theme-frosty .leaflet-popup-content b{color:#E8F4FF}
+body.lights-theme-frosty .lights-list .lights-where,body.lights-theme-frosty .leaflet-popup-content .lights-popup-where{color:#B8E0FF}
+body.lights-theme-frosty .lights-list .lights-blurb,body.lights-theme-frosty .lights-attr,
+body.lights-theme-frosty .lights-help,body.lights-theme-frosty .lights-respect,
+body.lights-theme-frosty .leaflet-popup-content{color:#D6F0FF}
+body.lights-theme-frosty .lights-filters-label{color:#B8E0FF}
+body.lights-theme-frosty .lights-when,body.lights-theme-frosty .leaflet-popup-content .lights-popup-when,
+body.lights-theme-frosty .leaflet-popup-content .lights-popup-hours{
+  color:#E8F4FF;background:rgba(94,242,181,.14);border-color:#5EF2B5
+}
+body.lights-theme-frosty .lights-cost,body.lights-theme-frosty .leaflet-popup-content .lights-popup-price{
+  color:#E8F4FF;background:rgba(255,90,90,.16);border-color:#FF6B6B
+}
+body.lights-theme-frosty .lights-when b,body.lights-theme-frosty .lights-cost b{color:#E8F4FF;font-weight:800}
+body.lights-theme-frosty ul.spots.lights-list li,body.lights-theme-frosty .lights-fieldset,
+body.lights-theme-frosty .lights-route{
+  background:rgba(200,230,255,.08);border:1px solid rgba(214,240,255,.55);border-radius:14px;
+  box-shadow:none;border-left:3px solid #5EF2B5
+}
+body.lights-theme-frosty .leaflet-popup-content-wrapper,body.lights-theme-frosty .leaflet-popup-tip{
+  background:rgba(16,28,46,.88);color:#E8F4FF;border:1px solid rgba(214,240,255,.7);
+  box-shadow:0 0 18px rgba(110,200,255,.22);backdrop-filter:blur(8px)
+}
+body.lights-theme-frosty #lights-map{border:1px solid rgba(214,240,255,.6);box-shadow:0 0 20px rgba(110,200,255,.16)}
+
+/* v5: easier reading, bigger taps, intro facts, list view, sticky route, stepped form */
+body.lights-page,body.lights-page p,body.lights-page li,body.lights-page .lede,
+body.lights-page .lights-attr,body.lights-page .lights-help,body.lights-page .fine,
+body.lights-page .lights-empty,body.lights-page .lights-list-hint,body.lights-page .updated{
+  font-size:18px;line-height:1.45;color:var(--white)
+}
+body.lights-page .sec h2,body.lights-page .lights-listhead{font-size:clamp(28px,7vw,40px);color:var(--white)}
+.lights-list-kicker{list-style:none;margin:18px 0 8px;padding:0;border:0;background:none;box-shadow:none}
+.lights-list-kicker b{display:block;font:800 20px/1.2 Montserrat,sans-serif;color:var(--white)}
+ul.spots.lights-list li.lights-list-kicker{border:0;background:transparent;padding:4px 2px;margin:16px 0 4px;box-shadow:none}
+body.lights-page .chip,body.lights-page .lights-jump a,body.lights-page .lights-popup-actions button,
+body.lights-page .lights-allbtn,body.lights-page .btn2,body.lights-page .lights-file-btn,
+body.lights-page .lights-route-add,body.lights-page .lights-directions{
+  min-height:48px;padding:12px 16px;font-size:17px;font-weight:700;line-height:1.2
+}
+body.lights-page .lights-filters .chip,body.lights-page .lights-form .chip{min-height:48px;font-size:17px;padding:12px 16px}
+body.lights-page .lights-comm-filter{display:none}
+body.lights-page.lights-show-comm .lights-comm-filter{display:inline-flex}
+.lights-preview-badge{display:inline-block;margin:0 0 12px;padding:6px 12px;border-radius:999px;border:2px solid #C9A0FF;background:var(--card);color:var(--white);font:700 16px/1.2 Inter}
+.lights-addwrap{margin:0 0 10px}
+.lights-planwrap{margin:0 0 14px}
+.lights-plan{display:inline-flex;align-items:center;justify-content:center;width:100%;max-width:28rem;min-height:48px;padding:14px 18px;border:3px solid #6EC8FF;border-radius:var(--slab);background:var(--card);color:var(--white);font:800 16px/1.2 Montserrat,Inter,sans-serif;cursor:pointer}
+.lights-plan:focus-visible{outline:3px solid var(--white);outline-offset:3px}
+.lights-view-toggle{display:flex;gap:8px;margin:0 0 14px}
+.lights-view-toggle button{flex:1;min-height:48px;border-radius:14px;border:3px solid var(--white);background:var(--card);color:var(--white);font:800 17px/1.2 Montserrat,Inter,sans-serif;cursor:pointer}
+.lights-view-toggle button[aria-pressed="true"]{background:#5EF2B5;color:#070B14;border-color:#5EF2B5}
+.lights-view-toggle button:focus-visible{outline:3px solid var(--white);outline-offset:3px}
+.lights-listhead{margin:8px 0 8px}
+.lights-list-hint{margin:0 0 12px;color:var(--white);font:400 18px/1.45 Inter}
+.lights-list-actions{display:flex;flex-wrap:nowrap;gap:8px;margin:12px 0 0;align-items:stretch}.lights-list-actions .lights-directions,.lights-list-actions .lights-route-add{flex:1 1 0;min-width:0;text-align:center;white-space:normal;line-height:1.2}
+.lights-directions{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:var(--pillr);border:3px solid #6EC8FF;background:var(--card);color:var(--white);font:700 17px Inter}
+body.lights-theme-candy a.lights-directions{color:var(--white)}
+.lights-route-add,.leaflet-popup-content button.lights-add-route{
+  background:#5EF2B5;border:3px solid #5EF2B5;color:#070B14;font:800 17px/1.2 Montserrat,Inter,sans-serif;border-radius:14px;cursor:pointer
+}
+.lights-route-add[aria-pressed="true"],.leaflet-popup-content button.lights-add-route[aria-pressed="true"]{
+  background:var(--card);border-color:#FF8FAB;color:var(--white)
+}
+.leaflet-popup-content .lights-popup-actions{gap:10px}
+.leaflet-popup-content .lights-popup-actions button,.leaflet-popup-content .lights-directions{
+  min-height:48px;width:100%;box-sizing:border-box
+}
+.leaflet-container a.leaflet-popup-close-button{width:48px;height:48px;font-size:24px;line-height:48px;text-align:center;color:var(--white)}
+/* Keep the card and its close button fully inside the rounded map on phones.
+   Do not use percentage max-width here: Leaflet panes have no width, and
+   percent caps collapse the popup to 0. Pixel caps are applied in JS. */
+#lights-map .leaflet-popup-content-wrapper{box-sizing:border-box;overflow-y:auto;-webkit-overflow-scrolling:touch}
+#lights-map .leaflet-popup-content{
+  margin:12px 14px;padding-right:36px;box-sizing:border-box;
+  overflow-wrap:break-word;word-wrap:break-word
+}
+#lights-map .leaflet-popup-content b,
+#lights-map .leaflet-popup-content span,
+#lights-map .leaflet-popup-content a{overflow-wrap:break-word;word-wrap:break-word}
+#lights-map a.leaflet-popup-close-button{top:0;right:0;padding:0;z-index:1}
+#lights-map .leaflet-popup.lights-pop-clamped .leaflet-popup-tip-container{visibility:hidden}
+.lights-intro{margin:22px 0 28px}
+.lights-jump{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;margin:0 0 16px;padding:0 0 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.lights-jump::-webkit-scrollbar{display:none}
+.lights-jump a{flex:none;display:inline-flex;align-items:center;min-height:48px;padding:12px 16px;border-radius:999px;border:2px solid #C9A0FF;background:var(--card);color:var(--white);font:700 17px/1 Inter;text-decoration:none}
+.lights-lede{font:400 20px/1.45 Inter,sans-serif;color:var(--white);margin:0 0 16px;max-width:40rem}
+.lights-facts{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-direction:column;gap:10px}
+.lights-facts li{display:flex;gap:12px;align-items:flex-start;margin:0;padding:16px;border:3px solid #5EF2B5;border-radius:18px;background:var(--card);color:var(--white);font:700 18px/1.35 Inter,sans-serif}
+.lights-facts li:nth-child(2){border-color:#FFD36A}
+.lights-facts li:nth-child(3){border-color:#FF8FAB}
+.lights-facts li:nth-child(4){border-color:#C9A0FF}
+.lights-fact-ico{flex:none;font-size:24px;line-height:1.2}
+.lights-tip{display:flex;gap:10px;align-items:flex-start;margin:0 0 16px;color:var(--white);font:600 18px/1.4 Inter,sans-serif}
+.lights-a2hs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 8px;padding:10px 12px;border:2px solid #6EC8FF;border-radius:16px;background:var(--card)}
+.lights-a2hs[hidden]{display:none}
+.lights-a2hs p{margin:0;flex:1 1 12rem;font:600 18px/1.35 Inter;color:var(--white)}
+.lights-a2hs .btn,.lights-a2hs-x{min-height:48px;width:auto;margin:0;padding:12px 16px;font:700 17px Inter;cursor:pointer}
+.lights-a2hs-x{border:2px solid var(--white);border-radius:12px;background:transparent;color:var(--white)}
+.lights-route{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin:12px 0 16px;padding:14px;border:3px solid #5EF2B5;border-radius:18px;background:var(--card)}
+.lights-route-summary{margin:0;color:var(--white);font:700 18px Inter}
+.lights-route .btn,.lights-route .btn2{width:auto;margin:0;min-height:48px;padding:12px 16px;font-size:18px}
+.lights-step-status{font:800 18px/1.3 Montserrat,Inter,sans-serif;color:var(--white);margin:0 0 14px}
+.lights-form-nav{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 10px}
+.lights-form-nav .btn,.lights-form-nav .btn2{flex:1;min-width:8rem;min-height:52px;width:auto;max-width:none;font-size:18px;margin:0}
+body.lights-page .lights-form input[type="text"],body.lights-page .lights-form input[type="email"]{min-height:52px;font-size:18px}
+body.lights-page .lights-form-status{font:700 20px/1.4 Inter;color:var(--white);padding:16px}
+body.lights-page .agree label{font-size:18px;color:var(--white)}
+#submit,#pin-list,#lights-submit-panel,#map{scroll-margin-top:12px}
+@media (min-width:900px){
+  .lights-plan{width:auto;min-width:18rem}
+  .lights-addwrap,.lights-planwrap{display:inline-block;margin-right:12px;vertical-align:top}
+}
+@media (max-width:640px){
+  body.lights-route-on{padding-bottom:7.5rem}
+  body.lights-route-on .lights-a2hs{display:none}
+  #lights-route.lights-route{position:fixed;left:10px;right:10px;bottom:10px;z-index:45;margin:0;box-shadow:0 8px 28px rgba(0,0,0,.5)}
+}
+
+body.lights-page{
+  --twinkle:rgba(255,255,255,.7);--twinkle-gold:rgba(255,211,106,.6);
+  --twinkle-pink:rgba(255,143,171,.55);--twinkle-mint:rgba(94,242,181,.5);
+  --twinkle-ice:rgba(110,200,255,.5);--twinkle-lilac:rgba(201,160,255,.55)
+}
+html[data-theme="light"] body.lights-page,html[data-theme="blush"] body.lights-page{
+  --twinkle:rgba(16,32,56,.42);--twinkle-gold:rgba(154,78,15,.5);
+  --twinkle-pink:rgba(168,27,88,.45);--twinkle-mint:rgba(11,107,76,.45);
+  --twinkle-ice:rgba(14,110,122,.45);--twinkle-lilac:rgba(91,63,181,.42)
+}
+html[data-theme="bw"] body.lights-page{
+  --twinkle:rgba(17,17,17,.4);--twinkle-gold:rgba(17,17,17,.5);
+  --twinkle-pink:rgba(17,17,17,.35);--twinkle-mint:rgba(17,17,17,.45);
+  --twinkle-ice:rgba(17,17,17,.4);--twinkle-lilac:rgba(17,17,17,.38)
+}
+/* Soft twinkles behind content. Opacity-only, two star fields, no filters. */
+body.lights-page header.hero,
+body.lights-page main,
+body.lights-page footer.foot{position:relative;z-index:1}
+body.lights-page::before,
+body.lights-page::after{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-repeat:no-repeat;opacity:.6
+}
+body.lights-page::before{
+  background-image:
+    radial-gradient(1.5px 1.5px at 6% 8%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(2px 2px at 18% 22%,var(--twinkle-gold) 50%,transparent 51%),
+    radial-gradient(1px 1px at 29% 14%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 41% 31%,var(--twinkle-lilac) 50%,transparent 51%),
+    radial-gradient(1px 1px at 53% 9%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(2px 2px at 67% 19%,var(--twinkle-mint) 50%,transparent 51%),
+    radial-gradient(1px 1px at 78% 7%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 89% 26%,var(--twinkle-pink) 50%,transparent 51%),
+    radial-gradient(1px 1px at 12% 48%,var(--twinkle-ice) 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 24% 63%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(1px 1px at 37% 54%,var(--twinkle-gold) 50%,transparent 51%),
+    radial-gradient(2px 2px at 58% 44%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(1px 1px at 73% 58%,var(--twinkle-lilac) 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 91% 49%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(1px 1px at 8% 79%,var(--twinkle-mint) 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 33% 86%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(1px 1px at 61% 81%,var(--twinkle-pink) 50%,transparent 51%),
+    radial-gradient(2px 2px at 84% 90%,var(--twinkle-gold) 50%,transparent 51%);
+  animation:lights-sky-a 4.6s ease-in-out infinite
+}
+body.lights-page::after{
+  background-image:
+    radial-gradient(1px 1px at 11% 16%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 22% 38%,var(--twinkle-ice) 50%,transparent 51%),
+    radial-gradient(1px 1px at 34% 6%,var(--twinkle-gold) 50%,transparent 51%),
+    radial-gradient(2px 2px at 47% 24%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(1px 1px at 62% 11%,var(--twinkle-pink) 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 74% 33%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(1px 1px at 86% 14%,var(--twinkle-mint) 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 95% 36%,var(--twinkle-lilac) 50%,transparent 51%),
+    radial-gradient(1px 1px at 5% 57%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(2px 2px at 19% 74%,var(--twinkle-gold) 50%,transparent 51%),
+    radial-gradient(1px 1px at 42% 68%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 56% 92%,var(--twinkle-ice) 50%,transparent 51%),
+    radial-gradient(1px 1px at 69% 71%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 81% 84%,var(--twinkle-pink) 50%,transparent 51%),
+    radial-gradient(1px 1px at 93% 66%,var(--twinkle) 50%,transparent 51%);
+  animation:lights-sky-b 6.2s ease-in-out infinite 1s
+}
+body.lights-page header.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-repeat:no-repeat;opacity:.7;
+  background-image:
+    radial-gradient(2px 2px at 10% 28%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 23% 12%,var(--twinkle-gold) 50%,transparent 51%),
+    radial-gradient(1px 1px at 36% 36%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(2px 2px at 49% 18%,var(--twinkle-pink) 50%,transparent 51%),
+    radial-gradient(1px 1px at 58% 44%,var(--twinkle-ice) 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 71% 22%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(2px 2px at 82% 40%,var(--twinkle-mint) 50%,transparent 51%),
+    radial-gradient(1px 1px at 91% 16%,var(--twinkle-lilac) 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 14% 62%,var(--twinkle) 50%,transparent 51%),
+    radial-gradient(1px 1px at 66% 70%,var(--twinkle-gold) 50%,transparent 51%);
+  animation:lights-sky-a 3.8s ease-in-out infinite .5s
+}
+@keyframes lights-sky-a{0%,100%{opacity:.35}50%{opacity:.85}}
+@keyframes lights-sky-b{0%,100%{opacity:.3}45%{opacity:.8}70%{opacity:.45}}
+.lights-pin-bulb{animation:lights-pin-glow 3.2s ease-in-out infinite}
+.leaflet-marker-icon:nth-child(3n) .lights-pin-bulb{animation-duration:3.8s;animation-delay:.35s}
+.leaflet-marker-icon:nth-child(3n+1) .lights-pin-bulb{animation-duration:2.9s;animation-delay:1.1s}
+.leaflet-marker-icon:nth-child(3n+2) .lights-pin-bulb{animation-duration:3.5s;animation-delay:1.85s}
+@keyframes lights-pin-glow{
+  0%,100%{box-shadow:0 0 8px color-mix(in srgb,var(--pin,#5EF2B5) 70%,transparent)}
+  50%{box-shadow:0 0 16px color-mix(in srgb,var(--pin,#5EF2B5) 95%,transparent),0 0 5px rgba(255,255,255,.7)}
+}
+@media (prefers-reduced-motion:reduce){
+  body.lights-page::before,body.lights-page::after,
+  body.lights-page header.hero::after,.lights-pin-bulb{animation:none;opacity:.65}
+}
+body.lights-page a.lights-stay{display:inline-flex;align-items:center;min-height:48px;font:700 18px/1.3 Inter,sans-serif}
+body.lights-page p.lights-stayline{
+  margin:0;padding:38px 0 4px;border:0;
+  background-image:linear-gradient(color-mix(in srgb,var(--gray) 70%,transparent),color-mix(in srgb,var(--gray) 70%,transparent));
+  background-size:100% 1px;background-repeat:no-repeat;background-position:0 24px
+}
+body.lights-page .lights-stayline a{display:block;padding:10px 0;background:none;border:0;border-radius:0;box-shadow:none;color:var(--gray);font:400 14px/1.45 Inter,sans-serif;font-weight:400;text-decoration:none}
+.lights-mapframe{position:relative}
+body.lights-page a.lights-map-stay{
+  position:absolute;left:8px;bottom:40px;z-index:500;
+  display:inline-flex;align-items:center;max-width:calc(100% - 88px);
+  padding:7px 11px;border-radius:999px;border:1.5px solid var(--line);
+  background:color-mix(in srgb,var(--card) 94%,transparent);color:var(--gray);
+  font:600 13px/1.2 Inter,sans-serif;text-decoration:none;
+  box-shadow:0 1px 8px rgba(7,11,20,.28)
+}
+body.lights-page a.lights-map-stay:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+body.lights-page.lights-popup-open a.lights-map-stay{visibility:hidden}
+body.lights-page p.lights-foot-stay{margin:28px 0 0;padding:0;font-size:14px;line-height:1.45;color:var(--gray)}
+body.lights-page .lights-foot-stay a{
+  display:inline-block;padding:10px 0;background:none;border:0;border-radius:0;box-shadow:none;
+  color:var(--gray);font:400 14px/1.45 Inter,sans-serif;font-weight:400;
+  text-decoration:underline;text-underline-offset:2px
+}
+body.lights-page .lights-foot-stay a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+body.lights-page .lights-stayline a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+body.lights-page .lights-list .lights-stayline .lights-stay-link,
+body.lights-page .lights-stayline .lights-stay-link{display:inline;margin:0;font-weight:700;text-decoration:underline;text-underline-offset:2px;color:inherit}
+body.lights-page .affil-note{margin:10px 0 16px;font:400 18px/1.45 Inter,sans-serif;color:var(--white)}
+body.lights-page .affil-note a{font-weight:700;color:var(--white)}
+
+/* Rotating sponsor strip. Sits under the hero, never over the map. Hidden when empty (no markup). */
+.lights-sponsors{margin:0 0 18px;padding:14px 16px 16px;border:3px solid #5EF2B5;border-radius:18px;background:var(--card);box-shadow:0 0 20px rgba(94,242,181,.16)}
+.lights-sponsors-label{margin:0 0 10px;font:800 14px/1.2 Montserrat,Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+.lights-sponsors-track{position:relative;min-height:64px}
+.lights-sponsors-track .lights-sponsor{
+  display:flex;align-items:center;gap:14px;min-height:56px;max-width:100%;
+  color:var(--white);text-decoration:none;
+  position:absolute;inset:0;opacity:0;visibility:hidden;pointer-events:none;
+  transition:opacity .7s ease
+}
+.lights-sponsors-track .lights-sponsor.is-on{position:relative;opacity:1;visibility:visible;pointer-events:auto}
+.lights-sponsor-logo{display:block;flex:none;width:auto;height:48px;max-width:42%;object-fit:contain}
+.lights-sponsor-name{font:800 20px/1.25 Montserrat,Inter,sans-serif;color:var(--white)}
+.lights-sponsors-track a.lights-sponsor:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:10px}
+body.lights-theme-warm .lights-sponsors{border-color:#FFC44D;box-shadow:0 0 20px rgba(255,184,107,.22)}
+body.lights-theme-warm .lights-sponsors-label{color:#FFC44D}
+body.lights-theme-frosty .lights-sponsors{border-color:#6EC8FF;box-shadow:0 0 18px rgba(110,200,255,.2)}
+body.lights-theme-frosty .lights-sponsors-label{color:#B8E0FF}
+@media (min-width:900px){
+  .lights-sponsors{padding:16px 20px 18px}
+  .lights-sponsor-logo{height:56px}
+  .lights-sponsor-name{font-size:24px}
+}
+@media (prefers-reduced-motion:reduce){
+  .lights-sponsors-track{display:flex;flex-wrap:wrap;gap:12px 20px;position:static;min-height:0}
+  .lights-sponsors-track .lights-sponsor{
+    position:static;opacity:1;visibility:visible;pointer-events:auto;transition:none;
+    flex:1 1 12rem;min-width:0
+  }
+}
+</style>
+<!-- Generated by tools/guides_pages.py. Do not hand-edit; edit that file and re-run tools/render.py. -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Alaska New Year's Eve fireworks 2027", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Event", "name": "True North Recovery sober New Year's Eve party with fireworks", "startDate": "2026-12-31T19:00:00-09:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "True North Recovery, 1419 S Kittiwake St", "address": {"@type": "PostalAddress", "addressLocality": "Meadow Lakes", "addressRegion": "AK", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.56622, "longitude": -149.59599}}, "url": "https://www.facebook.com/events/3061906550838195/"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Event", "name": "Kodiak New Year's Eve fireworks over the waterfront", "startDate": "2026-12-31T19:00:00-09:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Kodiak waterfront, downtown", "address": {"@type": "PostalAddress", "addressLocality": "Kodiak", "addressRegion": "AK", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 57.7862543, "longitude": -152.4087207}}, "url": "https://kodiak.org/2026/12/29/kodiak-new-years-eve-fireworks-2026/"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Event", "name": "Downtown Anchorage New Year's Eve celebration and fireworks", "startDate": "2026-12-31T20:00:00-09:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Chinook Parking Lot, 3rd Ave and E St", "address": {"@type": "PostalAddress", "addressLocality": "Anchorage", "addressRegion": "AK", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.2198809, "longitude": -149.8893344}}, "url": "https://anchoragedowntown.org/adp-events/newyearsevecelebration/"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Event", "name": "Eagle River New Year's Eve fireworks at Lions Park", "startDate": "2026-12-31T20:00:00-09:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Lions Park, 18344 Eagle River Rd", "address": {"@type": "PostalAddress", "addressLocality": "Eagle River", "addressRegion": "AK", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.3097, "longitude": -149.542}}, "url": "https://www.facebook.com/events/1528311679218846/"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Event", "name": "City of Wasilla New Year's Eve fireworks", "startDate": "2026-12-31T20:00:00-09:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Iditapark, Wonderland Playground area, 594 W Nelson Ave", "address": {"@type": "PostalAddress", "addressLocality": "Wasilla", "addressRegion": "AK", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.584, "longitude": -149.4625}}, "url": "https://www.facebook.com/events/1457317399803459/"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Event", "name": "Alaska West Air New Year's Eve fireworks", "startDate": "2026-12-31T20:00:00-09:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Alaska West Air, 45495 Citabria St", "address": {"@type": "PostalAddress", "addressLocality": "Nikiski", "addressRegion": "AK", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 60.6384918, "longitude": -151.3023591}}, "url": "https://www.facebook.com/events/1198291396469441/"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Event", "name": "Sparktacular fireworks at UAF", "startDate": "2026-12-31T20:00:00-09:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "UAF West Ridge, University of Alaska Fairbanks", "address": {"@type": "PostalAddress", "addressLocality": "Fairbanks", "addressRegion": "AK", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 64.86, "longitude": -147.8492}}, "url": "https://www.uaf.edu/news/uaf-to-host-new-years-eve-sparktacular-fireworks-display2026.php"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Event", "name": "Valdez New Year's Eve fireworks", "startDate": "2026-12-31T20:00:00-09:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Valdez Convention and Civic Center, 314 Clifton Dr", "address": {"@type": "PostalAddress", "addressLocality": "Valdez", "addressRegion": "AK", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.126434, "longitude": -146.3571272}}, "url": "https://www.facebook.com/events/1183861700785328/"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Event", "name": "Homer's crowdfunded New Year's Eve fireworks at Mariner Park", "startDate": "2026-12-31T20:05:00-09:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Mariner Park, Homer Spit Rd", "address": {"@type": "PostalAddress", "addressLocality": "Homer", "addressRegion": "AK", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 59.6321, "longitude": -151.4956}}, "url": "https://www.facebook.com/events/29240543302239187/"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Event", "name": "Edstrom Construction New Year's Eve fireworks", "startDate": "2026-12-31T21:00:00-09:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "8 Star Events Center, 1485 30th Ave", "address": {"@type": "PostalAddress", "addressLocality": "Fairbanks", "addressRegion": "AK", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 64.820182, "longitude": -147.7386515}}, "url": "https://www.facebook.com/61585852451597/posts/ring-in-2027-with-the-8th-annual-new-years-eve-fireworks-show-edstrom-constructi/122154408927195081/"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Event", "name": "Alyeska Resort Torchlight Parade and fireworks", "startDate": "2026-12-31T21:30:00-09:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Alyeska Resort, 1000 Arlberg Ave", "address": {"@type": "PostalAddress", "addressLocality": "Girdwood", "addressRegion": "AK", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 60.9702713, "longitude": -149.0986622}}, "url": "https://www.visitgirdwood.com/events/new-years-eve-torchlight-parade-alyeska-resort"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "Event", "name": "New Year's Eve fireworks at Everett's, Mat-Su Resort", "startDate": "2026-12-31T21:45:00-09:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Everett's at Mat-Su Resort, 1850 E Bogard Rd", "address": {"@type": "PostalAddress", "addressLocality": "Wasilla", "addressRegion": "AK", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 61.586915, "longitude": -149.4045411}}, "url": "https://www.facebook.com/events/1158215006581969/"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "Event", "name": "Nikiski Community Fireworks Show", "startDate": "2027-01-02T20:00:00-09:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Nikiski High School, 52275 Education Dr", "address": {"@type": "PostalAddress", "addressLocality": "Nikiski", "addressRegion": "AK", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 60.7343999, "longitude": -151.296526}}, "url": "https://www.facebook.com/events/4607739946149699/"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where can I see New Year's Eve fireworks in Anchorage?", "acceptedAnswer": {"@type": "Answer", "text": "The Anchorage Downtown Partnership's free New Year's Eve celebration is at the Chinook Parking Lot at 3rd Avenue and E Street on Thursday, December 31, 2026, from 7 to 9 PM, with fireworks at 8 PM. Eagle River has free fireworks at Lions Park at 8 PM, and Alyeska Resort in Girdwood has its torchlight parade at 9 PM with fireworks about 9:30 PM."}}, {"@type": "Question", "name": "What time are the Anchorage New Year's fireworks in 2027?", "acceptedAnswer": {"@type": "Answer", "text": "The downtown Anchorage fireworks are at 8 PM on New Year's Eve, Thursday, December 31, 2026. Most Alaska shows go off at 8 PM Alaska time, which is midnight on the East Coast."}}, {"@type": "Question", "name": "Are there fireworks in Alaska after New Year's Eve?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Nikiski Community Fireworks Show is on Saturday, January 2, 2027, at 8 PM at Nikiski High School. Kodiak lists Friday, January 1 at 7 PM as its alternate date if weather forces a change."}}, {"@type": "Question", "name": "Can I set off my own fireworks in Anchorage?", "acceptedAnswer": {"@type": "Answer", "text": "Rules for personal fireworks vary by area. Check the rules for your city or borough before you buy or set off fireworks."}}]}</script>
+<link rel="preload" href="/assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=0f748277">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3737202766158746" crossorigin="anonymous"></script>
+<script>
+(function (s, t, a, y, twenty, two) {
+s.Stay22 = s.Stay22 || {};
+s.Stay22.params = { lmaID: '6b25950e3af9d259557f386f' };
+twenty = t.createElement(a);
+two = t.getElementsByTagName(a)[0];
+twenty.async = 1;
+twenty.src = y;
+two.parentNode.insertBefore(twenty, two);
+})(window, document, 'script', 'https://lma.stay22.com/letmeallez.js');
+</script>
+
+<style>
+#fw-map{height:min(64vh,580px);min-height:360px;width:100%;border:1.5px solid rgba(255,184,107,.45);border-radius:var(--slab);background:var(--card);z-index:0}
+.fw-attr{font-size:13px;color:var(--gray);margin:8px 0 12px}
+.fw-lede{font-size:16.5px;line-height:1.5;margin:0 0 12px}
+.fw-jump{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;margin:0 0 8px;-webkit-overflow-scrolling:touch}
+.fw-jump a,.fw-jump button{flex:none;display:inline-block;padding:9px 13px;border-radius:var(--pillr);border:1.5px solid var(--line);background:var(--chip-bg);color:var(--white);font:700 14px/1 Inter;text-decoration:none}
+.fw-legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;color:var(--gray);margin:0 0 10px}
+.fw-legend span{display:inline-flex;align-items:center;gap:6px}
+.fw-dot{width:14px;height:14px;border-radius:50%;display:inline-block;border:2px solid #0D1626}
+.leaflet-div-icon.fw-pin{background:transparent;border:0}
+.fw-marker{width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#FFB347;border:2px solid #0D1626;box-shadow:0 0 10px rgba(255,179,71,.75);display:flex;align-items:center;justify-content:center}
+.fw-marker i{transform:rotate(45deg);font:800 11px/1 Inter;color:#0D1626;font-style:normal}
+.fw-marker.later{background:#7EE0F2}
+.fw-marker.check{background:#C9D4E8}
+.fw-jump button{cursor:pointer}
+.fw-jump button[aria-pressed="true"]{background:var(--green);color:var(--void);border-color:var(--green)}
+.fw-region{margin:26px 0 10px;scroll-margin-top:12px}
+.fw-region h2{font-size:clamp(24px,6.5vw,34px);margin:0 0 10px}
+ul.fw-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ul.fw-list li{background:var(--card);border:1.5px solid var(--line);border-left:8px solid #FFB347;border-radius:var(--slab);padding:12px 14px}
+ul.fw-list li.check{border-left-color:var(--gray)}
+ul.fw-list li.later{border-left-color:#7EE0F2}
+.fw-pills{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.fw-pill{display:inline-block;border-radius:var(--pillr);padding:4px 10px;font:700 13px/1.3 Inter;background:var(--green);color:var(--void)}
+.fw-pill.time{background:var(--chip-bg);color:var(--white);border:1px solid var(--line)}
+.fw-pill.check{background:transparent;border:1.5px solid var(--ember);color:var(--ember)}
+ul.fw-list b.fw-title{font:800 18px/1.25 Montserrat;display:block;color:var(--white)}
+.fw-meta{display:block;margin:5px 0 0;font-size:15px;line-height:1.45;color:var(--gray)}
+.fw-meta b{color:var(--white)}
+.fw-note{display:block;margin:6px 0 0;font-size:14.5px;line-height:1.45;color:var(--gray)}
+.fw-links{display:flex;flex-wrap:wrap;gap:8px 14px;margin:8px 0 0;font-size:14.5px}
+.fw-links a{font-weight:700}
+.fw-callout{margin:18px 0;padding:12px 14px;border:1.5px solid var(--line);border-radius:var(--slab);background:var(--card);font-size:15px;line-height:1.5}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--card);color:var(--white);border:1.5px solid var(--line)}
+.leaflet-popup-content{margin:12px 14px;font-size:15px;line-height:1.45;color:var(--gray)}
+.leaflet-popup-content b{color:var(--white);font:800 16px/1.3 Montserrat;display:block;margin-bottom:4px}
+.leaflet-popup-content a{color:var(--green);font-weight:700}
+.leaflet-container a.leaflet-popup-close-button{color:var(--white)}
+.leaflet-bar a{background:var(--card);color:var(--white);border-bottom-color:var(--line)}
+.leaflet-control-attribution{background:rgba(13,22,38,.85);color:var(--gray)}
+.leaflet-control-attribution a{color:var(--gray)}
+.fw-faq details{border-bottom:1px solid var(--line);padding:10px 0}
+.fw-faq summary{font-weight:700;cursor:pointer}
+@media (min-width:900px){
+  .fw-jump{flex-wrap:wrap;overflow:visible}
+  main .wrap, main.wrap{max-width:1040px}
+  ul.fw-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #fw-map{height:600px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brandrow"><span class="mark"><i></i>TODAY IN AK</span><div class="brandactions"><a class="nav21" href="/21-plus/">21+ Nights</a><div class="theme-picker" id="theme-picker"><button type="button" class="theme-toggle" id="theme-menu" aria-label="Color theme, Aurora selected. Open to change." aria-haspopup="listbox" aria-expanded="false" aria-controls="theme-options"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 2.2 17.7c.7-.2 1-1 .6-1.6-.3-.5-.5-1.1-.5-1.7a2.4 2.4 0 0 1 2.4-2.4h1.2A4.1 4.1 0 0 0 21 11.1 9 9 0 0 0 12 3z"/><circle class="dot" cx="8" cy="10" r="1.15"/><circle class="dot" cx="12" cy="7.4" r="1.15"/><circle class="dot" cx="16.2" cy="9.2" r="1.15"/><circle class="dot" cx="9.6" cy="14.2" r="1.15"/></svg></button><div class="theme-menu" id="theme-options" role="listbox" aria-label="Color theme" hidden><p class="theme-menu-label" id="theme-menu-label">Color theme</p><button type="button" role="option" class="theme-swatch" data-theme-value="aurora" aria-label="Aurora" aria-selected="true"><i style="--swatch:#5EF2B5;--swatch-bg:#0D1626"></i><span>Aurora</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="light" aria-label="Light" aria-selected="false" tabindex="-1"><i style="--swatch:#0B6B4C;--swatch-bg:#F3F6FB"></i><span>Light</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="bw" aria-label="Black &amp; White" aria-selected="false" tabindex="-1"><i style="--swatch:#111111;--swatch-bg:#FFFFFF"></i><span>Black &amp; White</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="fireweed" aria-label="Fireweed" aria-selected="false" tabindex="-1"><i style="--swatch:#FF6BA8;--swatch-bg:#1A0B14"></i><span>Fireweed</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="blush" aria-label="Blush" aria-selected="false" tabindex="-1"><i style="--swatch:#A81B58;--swatch-bg:#FBF3F6"></i><span>Blush</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="glacier" aria-label="Glacier" aria-selected="false" tabindex="-1"><i style="--swatch:#7EE0F2;--swatch-bg:#071820"></i><span>Glacier</span></button><button type="button" role="option" class="theme-swatch" data-theme-value="sunset" aria-label="Sunset" aria-selected="false" tabindex="-1"><i style="--swatch:#FF8A5B;--swatch-bg:#1A0E0C"></i><span>Sunset</span></button></div></div><a class="handle" href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">@todayinak</a></div></div>
+    <p class="kicker">New Year's Eve guide</p>
+    <h1>Alaska New Year's Eve fireworks map</h1>
+    <p class="hero-q">Where can I see New Year's fireworks in Alaska?</p>
+    <p class="range">Public fireworks shows for New Year's Eve, Thu Dec 31, 2026, plus Sat Jan 2, on one map</p>
+    <nav class="chips" aria-label="Sections"><a href="/">This week</a><a href="/things-to-do-in-anchorage/">Things to do</a><a href="/this-weekend/">This weekend</a><a href="/holiday-events/">Holiday events</a><a href="/christmas-new-years-open/">New Year's hours</a><a href="/december/">December</a><a href="/guides/">Guides</a><a href="/submit/">Submit your event</a></nav>
+    <p class="updated">Updated Wed Dec 30, 2026 · Alaska time</p>
+  </div>
+</header>
+
+<main>
+<section class="sec wrap guide">
+  <p class="fw-lede">Public fireworks shows across Alaska for New Year's Eve, Thursday, December 31, 2026. Most go off at 8 PM Alaska time, which is midnight on the East Coast. Tap a pin for the time, place and official link.</p>
+  <nav class="fw-jump" aria-label="Regions"><button type="button" class="fw-zoom" data-region="all">All of Alaska</button><button type="button" class="fw-zoom" data-region="anchorage">Anchorage, Eagle River &amp; Girdwood</button><button type="button" class="fw-zoom" data-region="matsu">Mat-Su</button><button type="button" class="fw-zoom" data-region="kenai">Kenai Peninsula</button><button type="button" class="fw-zoom" data-region="fairbanks">Fairbanks &amp; Interior</button><button type="button" class="fw-zoom" data-region="southwest">Kodiak, Valdez &amp; Western Alaska</button></nav>
+  <div id="fw-map" role="region" aria-label="Map of public New Year's fireworks shows in Alaska"></div>
+  <p class="fw-attr">Map: <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap</a>. Pins mark the public viewing spot or venue.</p>
+  <p class="fw-legend"><span><i class="fw-dot" style="background:#FFB347"></i>New Year's Eve, Thu Dec 31</span><span><i class="fw-dot" style="background:#7EE0F2"></i>Sat Jan 2</span><span><i class="fw-dot" style="background:#C9D4E8"></i>Check before you go</span></p>
+  <p class="fw-callout">Times can change with wind and cold, and some shows have been postponed in past years. Check the organizer's page on the day. Rules for personal fireworks vary by area, so check local rules before setting any off.</p>
+
+  <h2 id="list" style="margin-top:22px">Fireworks shows by region</h2>
+  <section class="fw-region" id="anchorage"><h2>Anchorage, Eagle River &amp; Girdwood</h2><ul class="fw-list"><li class="" id="anchorage-downtown">
+  <p class="fw-pills"><span class="fw-pill">Thu Dec 31</span><span class="fw-pill time">Fireworks at 8 PM</span></p>
+  <b class="fw-title">Downtown Anchorage New Year&#x27;s Eve celebration and fireworks</b>
+  <span class="fw-meta"><b>Anchorage</b> · Chinook Parking Lot, 3rd Ave and E St</span>
+  <span class="fw-meta">Celebration 7 to 9 PM, fireworks at 8 PM · Free</span>
+  <span class="fw-note">Live music by Raised by Elephants, Alaska Fire Circus, a sledding hill and food trucks. The mayor leads the countdown to the fireworks. For a rooftop view, 49th State Brewing sells $20 rooftop tickets (rooftops open at 7 PM).</span>
+  <p class="fw-links"><a href="https://anchoragedowntown.org/adp-events/newyearsevecelebration/" rel="noopener" target="_blank">Anchorage Downtown Partnership</a><a href="#fw-map" data-pin="anchorage-downtown">Show on map</a><a href="https://www.google.com/maps/search/?api=1&query=61.2198809,-149.8893344" rel="noopener" target="_blank">Directions</a></p>
+</li>
+<li class="" id="eagle-river">
+  <p class="fw-pills"><span class="fw-pill">Thu Dec 31</span><span class="fw-pill time">Fireworks at 8 PM</span></p>
+  <b class="fw-title">Eagle River New Year&#x27;s Eve fireworks at Lions Park</b>
+  <span class="fw-meta"><b>Eagle River</b> · Lions Park, 18344 Eagle River Rd</span>
+  <span class="fw-meta">Starts 6 PM, fireworks at 8 PM · Free</span>
+  <span class="fw-note">Hosted by ACF Church. Food trucks and fire pits from 6 PM.</span>
+  <p class="fw-links"><a href="https://www.facebook.com/events/1528311679218846/" rel="noopener" target="_blank">Organizer&#x27;s event page</a><a href="#fw-map" data-pin="eagle-river">Show on map</a><a href="https://www.google.com/maps/search/?api=1&query=61.3097,-149.542" rel="noopener" target="_blank">Directions</a></p>
+</li>
+<li class="" id="girdwood-alyeska">
+  <p class="fw-pills"><span class="fw-pill">Thu Dec 31</span><span class="fw-pill time">Fireworks about 9:30 PM</span></p>
+  <b class="fw-title">Alyeska Resort Torchlight Parade and fireworks</b>
+  <span class="fw-meta"><b>Girdwood</b> · Alyeska Resort, 1000 Arlberg Ave</span>
+  <span class="fw-meta">Torchlight parade at 9 PM, fireworks about 9:30 PM · Cost not listed</span>
+  <span class="fw-note">Skiers carry torches down the mountain. The best viewing spot is outside the Daylodge. No night skiing on New Year&#x27;s Eve; the mountain closes at 5 PM.</span>
+  <p class="fw-links"><a href="https://www.visitgirdwood.com/events/new-years-eve-torchlight-parade-alyeska-resort" rel="noopener" target="_blank">Visit Girdwood</a><a href="#fw-map" data-pin="girdwood-alyeska">Show on map</a><a href="https://www.google.com/maps/search/?api=1&query=60.9702713,-149.0986622" rel="noopener" target="_blank">Directions</a></p>
+</li></ul></section><section class="fw-region" id="matsu"><h2>Mat-Su</h2><ul class="fw-list"><li class="" id="meadow-lakes-true-north">
+  <p class="fw-pills"><span class="fw-pill">Thu Dec 31</span><span class="fw-pill time">Fireworks time not posted</span></p>
+  <b class="fw-title">True North Recovery sober New Year&#x27;s Eve party with fireworks</b>
+  <span class="fw-meta"><b>Meadow Lakes</b> · True North Recovery, 1419 S Kittiwake St</span>
+  <span class="fw-meta">7 to 9:30 PM, fireworks during the evening · Cost not listed</span>
+  <span class="fw-note">Alcohol-free party with fireworks, a bonfire, a recovery meeting and snacks. The exact fireworks time is not posted.</span>
+  <p class="fw-links"><a href="https://www.facebook.com/events/3061906550838195/" rel="noopener" target="_blank">Organizer&#x27;s event page</a><a href="#fw-map" data-pin="meadow-lakes-true-north">Show on map</a><a href="https://www.google.com/maps/search/?api=1&query=61.56622,-149.59599" rel="noopener" target="_blank">Directions</a></p>
+</li>
+<li class="" id="wasilla-iditapark">
+  <p class="fw-pills"><span class="fw-pill">Thu Dec 31</span><span class="fw-pill time">Fireworks at 8 PM</span></p>
+  <b class="fw-title">City of Wasilla New Year&#x27;s Eve fireworks</b>
+  <span class="fw-meta"><b>Wasilla</b> · Iditapark, Wonderland Playground area, 594 W Nelson Ave</span>
+  <span class="fw-meta">Festivities from 7 PM, countdown 7:59 PM, fireworks at 8 PM · Free</span>
+  <span class="fw-note">Hot cocoa, cider and snacks at the Red Pavilion while supplies last, a DJ and fire pits. Fireworks are synced to music on 95.5 FM. Weather permitting.</span>
+  <p class="fw-links"><a href="https://www.facebook.com/events/1457317399803459/" rel="noopener" target="_blank">Organizers&#x27; event page</a><a href="#fw-map" data-pin="wasilla-iditapark">Show on map</a><a href="https://www.google.com/maps/search/?api=1&query=61.584,-149.4625" rel="noopener" target="_blank">Directions</a></p>
+</li>
+<li class="" id="wasilla-everetts">
+  <p class="fw-pills"><span class="fw-pill">Thu Dec 31</span><span class="fw-pill time">Fireworks at 9:45 PM</span></p>
+  <b class="fw-title">New Year&#x27;s Eve fireworks at Everett&#x27;s, Mat-Su Resort</b>
+  <span class="fw-meta"><b>Wasilla</b> · Everett&#x27;s at Mat-Su Resort, 1850 E Bogard Rd</span>
+  <span class="fw-meta">Party 9 PM to 1 AM, fireworks at 9:45 PM · No cover</span>
+  <span class="fw-note">Fireworks over the lake during the Jerry Wessling Band&#x27;s New Year&#x27;s Eve party. Reservations suggested.</span>
+  <p class="fw-links"><a href="https://www.facebook.com/events/1158215006581969/" rel="noopener" target="_blank">Event page</a><a href="#fw-map" data-pin="wasilla-everetts">Show on map</a><a href="https://www.google.com/maps/search/?api=1&query=61.586915,-149.4045411" rel="noopener" target="_blank">Directions</a></p>
+</li></ul></section><section class="fw-region" id="kenai"><h2>Kenai Peninsula</h2><ul class="fw-list"><li class="check" id="soldotna-sports-lake">
+  <p class="fw-pills"><span class="fw-pill">Thu Dec 31</span><span class="fw-pill time">Fireworks at 5 PM</span><span class="fw-pill check">Check before you go</span></p>
+  <b class="fw-title">Family ice fishing and New Year&#x27;s Eve fireworks at Sports Lake</b>
+  <span class="fw-meta"><b>Soldotna</b> · Sports Lake, Moser Rd</span>
+  <span class="fw-meta">2 to 6 PM, fireworks at 5 PM · Free</span>
+  <span class="fw-note">Alcohol-free afternoon hosted by Americans Allied Against Addiction, with hot dogs, cider and cocoa. Check before you go.</span>
+  <p class="fw-links"><a href="https://onthekenai.com/events/family-ice-fishing-and-new-years-eve-fireworks-at-sports-lake/" rel="noopener" target="_blank">Event listing with the organizer&#x27;s announcement</a><a href="#fw-map" data-pin="soldotna-sports-lake">Show on map</a><a href="https://www.google.com/maps/search/?api=1&query=60.513367,-151.057361" rel="noopener" target="_blank">Directions</a></p>
+</li>
+<li class="" id="nikiski-alaska-west-air">
+  <p class="fw-pills"><span class="fw-pill">Thu Dec 31</span><span class="fw-pill time">Fireworks at 8 PM</span></p>
+  <b class="fw-title">Alaska West Air New Year&#x27;s Eve fireworks</b>
+  <span class="fw-meta"><b>Nikiski</b> · Alaska West Air, 45495 Citabria St</span>
+  <span class="fw-meta">Fireworks begin at 8 PM · Cost not listed</span>
+  <span class="fw-note">Bonfire and hot cocoa.</span>
+  <p class="fw-links"><a href="https://www.facebook.com/events/1198291396469441/" rel="noopener" target="_blank">Organizer&#x27;s event page</a><a href="#fw-map" data-pin="nikiski-alaska-west-air">Show on map</a><a href="https://www.google.com/maps/search/?api=1&query=60.6384918,-151.3023591" rel="noopener" target="_blank">Directions</a></p>
+</li>
+<li class="" id="homer-mariner-park">
+  <p class="fw-pills"><span class="fw-pill">Thu Dec 31</span><span class="fw-pill time">Fireworks at 8:05 PM</span></p>
+  <b class="fw-title">Homer&#x27;s crowdfunded New Year&#x27;s Eve fireworks at Mariner Park</b>
+  <span class="fw-meta"><b>Homer</b> · Mariner Park, Homer Spit Rd</span>
+  <span class="fw-meta">Fireworks at 8:05 PM, about 18 minutes · Free to watch</span>
+  <span class="fw-note">Ninth year of the community-funded show. Music on K-Wave 104.9 FM. Come early, because traffic on the Spit road backs up.</span>
+  <p class="fw-links"><a href="https://www.facebook.com/events/29240543302239187/" rel="noopener" target="_blank">Organizer&#x27;s event page</a><a href="#fw-map" data-pin="homer-mariner-park">Show on map</a><a href="https://www.google.com/maps/search/?api=1&query=59.6321,-151.4956" rel="noopener" target="_blank">Directions</a></p>
+</li>
+<li class="check" id="anchor-point">
+  <p class="fw-pills"><span class="fw-pill">Thu Dec 31</span><span class="fw-pill time">Fireworks at 9:30 PM</span><span class="fw-pill check">Check before you go</span></p>
+  <b class="fw-title">Anchor Point New Year&#x27;s Eve gathering and VFW fireworks</b>
+  <span class="fw-meta"><b>Anchor Point</b> · Greatland Church pavilion</span>
+  <span class="fw-meta">Gathering from 8:30 PM, fireworks at 9:30 PM · Cost not listed</span>
+  <span class="fw-note">Hot dogs, cocoa and glow necklaces for kids. The local VFW sets off the fireworks. You can also watch from your car. Check before you go.</span>
+  <p class="fw-links"><a href="https://onthekenai.com/events/anchor-point-new-years-eve-gathering-and-fireworks/" rel="noopener" target="_blank">Event listing with the organizer&#x27;s announcement</a><a href="#fw-map" data-pin="anchor-point">Show on map</a><a href="https://www.google.com/maps/search/?api=1&query=59.7763954,-151.8379553" rel="noopener" target="_blank">Directions</a></p>
+</li>
+<li class="later" id="nikiski-community">
+  <p class="fw-pills"><span class="fw-pill">Sat Jan 2</span><span class="fw-pill time">Fireworks at 8 PM</span></p>
+  <b class="fw-title">Nikiski Community Fireworks Show</b>
+  <span class="fw-meta"><b>Nikiski</b> · Nikiski High School, 52275 Education Dr</span>
+  <span class="fw-meta">Fireworks at 8 PM · Cost not listed</span>
+  <span class="fw-note">Community show two nights after New Year&#x27;s Eve, after the afternoon basketball alumni event at the school.</span>
+  <p class="fw-links"><a href="https://www.facebook.com/events/4607739946149699/" rel="noopener" target="_blank">Organizer&#x27;s event page</a><a href="#fw-map" data-pin="nikiski-community">Show on map</a><a href="https://www.google.com/maps/search/?api=1&query=60.7343999,-151.296526" rel="noopener" target="_blank">Directions</a></p>
+</li></ul></section><section class="fw-region" id="fairbanks"><h2>Fairbanks &amp; Interior</h2><ul class="fw-list"><li class="" id="fairbanks-sparktacular">
+  <p class="fw-pills"><span class="fw-pill">Thu Dec 31</span><span class="fw-pill time">Fireworks at 8 PM</span></p>
+  <b class="fw-title">Sparktacular fireworks at UAF</b>
+  <span class="fw-meta"><b>Fairbanks</b> · UAF West Ridge, University of Alaska Fairbanks</span>
+  <span class="fw-meta">Fireworks start at 8 PM · Cost not listed</span>
+  <span class="fw-note">Fairbanks Curling Lions&#x27; 36th Sparktacular, hosted by UAF and livestreamed on UAF&#x27;s Facebook and YouTube. Roads and ski trails near the staging area start closing about 7 PM. Personal fireworks, bonfires, drones and sky lanterns are not allowed.</span>
+  <p class="fw-links"><a href="https://www.uaf.edu/news/uaf-to-host-new-years-eve-sparktacular-fireworks-display2026.php" rel="noopener" target="_blank">UAF news</a><a href="#fw-map" data-pin="fairbanks-sparktacular">Show on map</a><a href="https://www.google.com/maps/search/?api=1&query=64.86,-147.8492" rel="noopener" target="_blank">Directions</a></p>
+</li>
+<li class="" id="fairbanks-edstrom">
+  <p class="fw-pills"><span class="fw-pill">Thu Dec 31</span><span class="fw-pill time">Fireworks at 9 PM</span></p>
+  <b class="fw-title">Edstrom Construction New Year&#x27;s Eve fireworks</b>
+  <span class="fw-meta"><b>Fairbanks</b> · 8 Star Events Center, 1485 30th Ave</span>
+  <span class="fw-meta">Fireworks at 9 PM · Cost not listed</span>
+  <span class="fw-note">Eighth annual show. 8 Star Events Center provides parking and viewing space. Arrive early for a good spot.</span>
+  <p class="fw-links"><a href="https://www.facebook.com/61585852451597/posts/ring-in-2027-with-the-8th-annual-new-years-eve-fireworks-show-edstrom-constructi/122154408927195081/" rel="noopener" target="_blank">Organizer&#x27;s post</a><a href="#fw-map" data-pin="fairbanks-edstrom">Show on map</a><a href="https://www.google.com/maps/search/?api=1&query=64.820182,-147.7386515" rel="noopener" target="_blank">Directions</a></p>
+</li></ul></section><section class="fw-region" id="southwest"><h2>Kodiak, Valdez &amp; Western Alaska</h2><ul class="fw-list"><li class="" id="kodiak">
+  <p class="fw-pills"><span class="fw-pill">Thu Dec 31</span><span class="fw-pill time">Fireworks at 7 PM</span></p>
+  <b class="fw-title">Kodiak New Year&#x27;s Eve fireworks over the waterfront</b>
+  <span class="fw-meta"><b>Kodiak</b> · Kodiak waterfront, downtown</span>
+  <span class="fw-meta">Fireworks at 7 PM · Cost not listed</span>
+  <span class="fw-note">Presented by the City of Kodiak. Watch from the waterfront or higher spots around town. The city keeps a 250-foot safety zone around Oscar&#x27;s Spit. If weather requires it, the alternate date is Fri Jan 1 at 7 PM.</span>
+  <p class="fw-links"><a href="https://kodiak.org/2026/12/29/kodiak-new-years-eve-fireworks-2026/" rel="noopener" target="_blank">Discover Kodiak</a><a href="#fw-map" data-pin="kodiak">Show on map</a><a href="https://www.google.com/maps/search/?api=1&query=57.7862543,-152.4087207" rel="noopener" target="_blank">Directions</a></p>
+</li>
+<li class="" id="valdez">
+  <p class="fw-pills"><span class="fw-pill">Thu Dec 31</span><span class="fw-pill time">Fireworks at 8 PM</span></p>
+  <b class="fw-title">Valdez New Year&#x27;s Eve fireworks</b>
+  <span class="fw-meta"><b>Valdez</b> · Valdez Convention and Civic Center, 314 Clifton Dr</span>
+  <span class="fw-meta">Doors 7:30 PM, fireworks at 8 PM · Free</span>
+  <span class="fw-note">Cookies, cocoa and a film for the city&#x27;s 125th anniversary. You can watch the fireworks and their reflection on the water from indoors. All ages.</span>
+  <p class="fw-links"><a href="https://www.facebook.com/events/1183861700785328/" rel="noopener" target="_blank">City of Valdez event page</a><a href="#fw-map" data-pin="valdez">Show on map</a><a href="https://www.google.com/maps/search/?api=1&query=61.126434,-146.3571272" rel="noopener" target="_blank">Directions</a></p>
+</li>
+<li class="check" id="bethel">
+  <p class="fw-pills"><span class="fw-pill">Thu Dec 31</span><span class="fw-pill time">Fireworks at 8 PM</span><span class="fw-pill check">Check before you go</span></p>
+  <b class="fw-title">Bethel New Year&#x27;s Eve fireworks</b>
+  <span class="fw-meta"><b>Bethel</b> · Bethel Fire Department, 320 Chief Eddie Hoffman Hwy</span>
+  <span class="fw-meta">Fireworks at 8 PM · Cost not listed</span>
+  <span class="fw-note">The city asks people not to park along the highway. Wind could postpone the show. Check before you go.</span>
+  <p class="fw-links"><a href="https://www.facebook.com/people/City-of-Bethel-Alaska/100069118663602/" rel="noopener" target="_blank">City of Bethel on Facebook</a><a href="#fw-map" data-pin="bethel">Show on map</a><a href="https://www.google.com/maps/search/?api=1&query=60.7908399,-161.7724501" rel="noopener" target="_blank">Directions</a></p>
+</li>
+<li class="check" id="unalaska">
+  <p class="fw-pills"><span class="fw-pill">Thu Dec 31</span><span class="fw-pill time">Fireworks at 8 PM</span><span class="fw-pill check">Check before you go</span></p>
+  <b class="fw-title">Unalaska New Year&#x27;s Eve fireworks</b>
+  <span class="fw-meta"><b>Unalaska</b> · Viewing spot not posted for this year</span>
+  <span class="fw-meta">Fireworks at 8 PM, weather permitting · Cost not listed</span>
+  <span class="fw-note">Launched by local firefighters. This year&#x27;s viewing spot was not posted, so the pin marks the town only. Check before you go.</span>
+  <p class="fw-links"><a href="https://www.unalaska.gov/" rel="noopener" target="_blank">City of Unalaska</a><a href="#fw-map" data-pin="unalaska">Show on map</a></p>
+</li></ul></section>
+
+  <div class="fw-callout"><b>Not happening on New Year's Eve:</b> the Seward Chamber of Commerce moved its New Year's Eve fireworks to Polar Bear Jump weekend in January 2027. We did not find a public New Year's Eve fireworks show posted for Palmer, Kenai, Juneau, Ketchikan, Sitka or North Pole.</div>
+
+  <h2 style="margin-top:26px">More for New Year's</h2>
+  <p class="fw-links"><a href="/christmas-new-years-open/">What's open on New Year's Eve and New Year's Day</a><a href="/this-weekend/">This weekend in Alaska</a><a href="/holiday-lights/">Holiday lights map</a><a href="/submit/">Submit your event</a></p>
+
+  <section class="fw-faq" aria-label="Questions">
+    <h2 style="margin-top:26px">Questions</h2>
+    <details><summary>Where can I see New Year&#x27;s Eve fireworks in Anchorage?</summary><p>The Anchorage Downtown Partnership&#x27;s free New Year&#x27;s Eve celebration is at the Chinook Parking Lot at 3rd Avenue and E Street on Thursday, December 31, 2026, from 7 to 9 PM, with fireworks at 8 PM. Eagle River has free fireworks at Lions Park at 8 PM, and Alyeska Resort in Girdwood has its torchlight parade at 9 PM with fireworks about 9:30 PM.</p></details><details><summary>What time are the Anchorage New Year&#x27;s fireworks in 2027?</summary><p>The downtown Anchorage fireworks are at 8 PM on New Year&#x27;s Eve, Thursday, December 31, 2026. Most Alaska shows go off at 8 PM Alaska time, which is midnight on the East Coast.</p></details><details><summary>Are there fireworks in Alaska after New Year&#x27;s Eve?</summary><p>Yes. The Nikiski Community Fireworks Show is on Saturday, January 2, 2027, at 8 PM at Nikiski High School. Kodiak lists Friday, January 1 at 7 PM as its alternate date if weather forces a change.</p></details><details><summary>Can I set off my own fireworks in Anchorage?</summary><p>Rules for personal fireworks vary by area. Check the rules for your city or borough before you buy or set off fireworks.</p></details>
+  </section>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span class="mark"><i></i>TODAY IN AK</span>
+    <p>Alaska events, all in one place.</p>
+    <div class="footsignup footsignup-slim" id="weekmail">
+    <div class="signup-grid">
+      <p class="signup-slim-line"><span class="k">Weekly email</span> Get the best Alaska events every Thursday.</p>
+      <div class="signup-action">
+        <!-- Newsletter embed is the Beehiiv v3 loader. Form id comes from beehiiv_form_id in data/site.json. -->
+    <div class="signupembed" id="footsignup">
+      <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="2e680f3e-5587-47b9-ac3c-01aea594638c"></script>
+      <noscript><p class="fine">Get the email at <a href="https://todays-newsletter-29fbf8.beehiiv.com" rel="noopener" target="_blank">todays-newsletter-29fbf8.beehiiv.com</a>.</p></noscript>
+    </div>
+        <p class="signup-text-link"><a class="signup-text-btn" href="/text-alerts/">I'd rather get a text <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      </div>
+    </div>
+  </div>
+    <p class="links"><a href="/">This week in Alaska</a><a href="/things-to-do-in-anchorage/">Things to do</a><a href="/this-weekend/">This weekend</a><a href="/guides/">Guides</a><a href="/holiday-events/">Holiday events</a><a href="/holiday-lights/">Holiday lights map</a><a href="/december/">December</a><a href="/christmas-new-years-open/">What's open on Christmas and New Year's?</a><a href="/submit/">Submit your event</a><a href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">Instagram · @todayinak</a><a href="https://www.facebook.com/profile.php?id=61595774151541" rel="noopener" target="_blank">Facebook</a><a href="/about/">About</a><a href="/text-alerts/">Text-alert waitlist</a><a href="/advertise/">Advertise</a><a href="/privacy/">Privacy</a><a href="/affiliate-disclosure/">Affiliate disclosure</a><a href="/21-plus/">21+ Nights</a></p>
+    <p><b>Want your event featured?</b> <a href="/submit/">Submit it here</a>, or <a href="https://www.instagram.com/todayinak/" rel="noopener" target="_blank">DM @todayinak on Instagram</a>.</p>
+    <p class="fine">Most listings are free. Featured events are paid placements and are marked as Featured. Details, menus and hours change. Always check with the venue, organizer or truck before you go.</p>
+    <p class="lights-foot-stay"><a href="https://www.stay22.com/allez/roam?aid=todayinak&amp;address=Anchorage%2C%20Alaska&amp;campaign=holiday-lights-footer" rel="sponsored noopener" target="_blank">Visiting? Places to stay in Anchorage</a></p>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+(function(){
+  var pins = [{"id": "anchorage-downtown", "title": "Downtown Anchorage New Year's Eve celebration and fireworks", "town": "Anchorage", "place": "Chinook Parking Lot, 3rd Ave and E St", "day": "Thu Dec 31", "time": "Fireworks at 8 PM", "cost": "Free", "url": "https://anchoragedowntown.org/adp-events/newyearsevecelebration/", "lat": 61.2198809, "lon": -149.8893344, "status": "verified", "date": "2026-12-31", "region": "anchorage"}, {"id": "eagle-river", "title": "Eagle River New Year's Eve fireworks at Lions Park", "town": "Eagle River", "place": "Lions Park, 18344 Eagle River Rd", "day": "Thu Dec 31", "time": "Fireworks at 8 PM", "cost": "Free", "url": "https://www.facebook.com/events/1528311679218846/", "lat": 61.3097, "lon": -149.542, "status": "verified", "date": "2026-12-31", "region": "anchorage"}, {"id": "girdwood-alyeska", "title": "Alyeska Resort Torchlight Parade and fireworks", "town": "Girdwood", "place": "Alyeska Resort, 1000 Arlberg Ave", "day": "Thu Dec 31", "time": "Fireworks about 9:30 PM", "cost": "Cost not listed", "url": "https://www.visitgirdwood.com/events/new-years-eve-torchlight-parade-alyeska-resort", "lat": 60.9702713, "lon": -149.0986622, "status": "verified", "date": "2026-12-31", "region": "anchorage"}, {"id": "wasilla-iditapark", "title": "City of Wasilla New Year's Eve fireworks", "town": "Wasilla", "place": "Iditapark, Wonderland Playground area, 594 W Nelson Ave", "day": "Thu Dec 31", "time": "Fireworks at 8 PM", "cost": "Free", "url": "https://www.facebook.com/events/1457317399803459/", "lat": 61.584, "lon": -149.4625, "status": "verified", "date": "2026-12-31", "region": "matsu"}, {"id": "wasilla-everetts", "title": "New Year's Eve fireworks at Everett's, Mat-Su Resort", "town": "Wasilla", "place": "Everett's at Mat-Su Resort, 1850 E Bogard Rd", "day": "Thu Dec 31", "time": "Fireworks at 9:45 PM", "cost": "No cover", "url": "https://www.facebook.com/events/1158215006581969/", "lat": 61.586915, "lon": -149.4045411, "status": "verified", "date": "2026-12-31", "region": "matsu"}, {"id": "meadow-lakes-true-north", "title": "True North Recovery sober New Year's Eve party with fireworks", "town": "Meadow Lakes", "place": "True North Recovery, 1419 S Kittiwake St", "day": "Thu Dec 31", "time": "Fireworks time not posted", "cost": "Cost not listed", "url": "https://www.facebook.com/events/3061906550838195/", "lat": 61.56622, "lon": -149.59599, "status": "verified", "date": "2026-12-31", "region": "matsu"}, {"id": "soldotna-sports-lake", "title": "Family ice fishing and New Year's Eve fireworks at Sports Lake", "town": "Soldotna", "place": "Sports Lake, Moser Rd", "day": "Thu Dec 31", "time": "Fireworks at 5 PM", "cost": "Free", "url": "https://onthekenai.com/events/family-ice-fishing-and-new-years-eve-fireworks-at-sports-lake/", "lat": 60.513367, "lon": -151.057361, "status": "check", "date": "2026-12-31", "region": "kenai"}, {"id": "nikiski-alaska-west-air", "title": "Alaska West Air New Year's Eve fireworks", "town": "Nikiski", "place": "Alaska West Air, 45495 Citabria St", "day": "Thu Dec 31", "time": "Fireworks at 8 PM", "cost": "Cost not listed", "url": "https://www.facebook.com/events/1198291396469441/", "lat": 60.6384918, "lon": -151.3023591, "status": "verified", "date": "2026-12-31", "region": "kenai"}, {"id": "homer-mariner-park", "title": "Homer's crowdfunded New Year's Eve fireworks at Mariner Park", "town": "Homer", "place": "Mariner Park, Homer Spit Rd", "day": "Thu Dec 31", "time": "Fireworks at 8:05 PM", "cost": "Free to watch", "url": "https://www.facebook.com/events/29240543302239187/", "lat": 59.6321, "lon": -151.4956, "status": "verified", "date": "2026-12-31", "region": "kenai"}, {"id": "anchor-point", "title": "Anchor Point New Year's Eve gathering and VFW fireworks", "town": "Anchor Point", "place": "Greatland Church pavilion", "day": "Thu Dec 31", "time": "Fireworks at 9:30 PM", "cost": "Cost not listed", "url": "https://onthekenai.com/events/anchor-point-new-years-eve-gathering-and-fireworks/", "lat": 59.7763954, "lon": -151.8379553, "status": "check", "date": "2026-12-31", "region": "kenai"}, {"id": "nikiski-community", "title": "Nikiski Community Fireworks Show", "town": "Nikiski", "place": "Nikiski High School, 52275 Education Dr", "day": "Sat Jan 2", "time": "Fireworks at 8 PM", "cost": "Cost not listed", "url": "https://www.facebook.com/events/4607739946149699/", "lat": 60.7343999, "lon": -151.296526, "status": "verified", "date": "2027-01-02", "region": "kenai"}, {"id": "fairbanks-sparktacular", "title": "Sparktacular fireworks at UAF", "town": "Fairbanks", "place": "UAF West Ridge, University of Alaska Fairbanks", "day": "Thu Dec 31", "time": "Fireworks at 8 PM", "cost": "Cost not listed", "url": "https://www.uaf.edu/news/uaf-to-host-new-years-eve-sparktacular-fireworks-display2026.php", "lat": 64.86, "lon": -147.8492, "status": "verified", "date": "2026-12-31", "region": "fairbanks"}, {"id": "fairbanks-edstrom", "title": "Edstrom Construction New Year's Eve fireworks", "town": "Fairbanks", "place": "8 Star Events Center, 1485 30th Ave", "day": "Thu Dec 31", "time": "Fireworks at 9 PM", "cost": "Cost not listed", "url": "https://www.facebook.com/61585852451597/posts/ring-in-2027-with-the-8th-annual-new-years-eve-fireworks-show-edstrom-constructi/122154408927195081/", "lat": 64.820182, "lon": -147.7386515, "status": "verified", "date": "2026-12-31", "region": "fairbanks"}, {"id": "kodiak", "title": "Kodiak New Year's Eve fireworks over the waterfront", "town": "Kodiak", "place": "Kodiak waterfront, downtown", "day": "Thu Dec 31", "time": "Fireworks at 7 PM", "cost": "Cost not listed", "url": "https://kodiak.org/2026/12/29/kodiak-new-years-eve-fireworks-2026/", "lat": 57.7862543, "lon": -152.4087207, "status": "verified", "date": "2026-12-31", "region": "southwest"}, {"id": "valdez", "title": "Valdez New Year's Eve fireworks", "town": "Valdez", "place": "Valdez Convention and Civic Center, 314 Clifton Dr", "day": "Thu Dec 31", "time": "Fireworks at 8 PM", "cost": "Free", "url": "https://www.facebook.com/events/1183861700785328/", "lat": 61.126434, "lon": -146.3571272, "status": "verified", "date": "2026-12-31", "region": "southwest"}, {"id": "bethel", "title": "Bethel New Year's Eve fireworks", "town": "Bethel", "place": "Bethel Fire Department, 320 Chief Eddie Hoffman Hwy", "day": "Thu Dec 31", "time": "Fireworks at 8 PM", "cost": "Cost not listed", "url": "https://www.facebook.com/people/City-of-Bethel-Alaska/100069118663602/", "lat": 60.7908399, "lon": -161.7724501, "status": "check", "date": "2026-12-31", "region": "southwest"}, {"id": "unalaska", "title": "Unalaska New Year's Eve fireworks", "town": "Unalaska", "place": "Viewing spot not posted for this year", "day": "Thu Dec 31", "time": "Fireworks at 8 PM", "cost": "Cost not listed", "url": "https://www.unalaska.gov/", "lat": 53.8735828, "lon": -166.5328654, "status": "check", "date": "2026-12-31", "region": "southwest"}];
+  var map = L.map('fw-map', {scrollWheelZoom: false, tap: true});
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 18, attribution: '&copy; OpenStreetMap'}).addTo(map);
+  var markers = {};
+  var bounds = [];
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  pins.forEach(function(p, i){
+    var cls = p.date !== '2026-12-31' ? ' later' : (p.status === 'check' ? ' check' : '');
+    var icon = L.divIcon({className: 'fw-pin', html: '<div class="fw-marker' + cls + '"><i>' + (i + 1) + '</i></div>', iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28]});
+    var m = L.marker([p.lat, p.lon], {icon: icon, title: p.title}).addTo(map);
+    m.bindPopup('<b>' + esc(p.title) + '</b>' + esc(p.day) + ' · ' + esc(p.time) + '<br>' + esc(p.place) + ', ' + esc(p.town) + '<br>' + esc(p.cost) + (p.status === 'check' ? '<br><b style="display:inline;font-size:14px">Check before you go</b>' : '') + '<br><a href="#' + esc(p.id) + '">See details</a> · <a href="' + esc(p.url) + '" target="_blank" rel="noopener">Official page</a>');
+    markers[p.id] = m;
+    bounds.push([p.lat, p.lon]);
+  });
+  map.fitBounds(bounds, {padding: [28, 28]});
+  document.addEventListener('click', function(ev){
+    var a = ev.target.closest && ev.target.closest('a[data-pin]');
+    if (!a) return;
+    var m = markers[a.getAttribute('data-pin')];
+    if (!m) return;
+    ev.preventDefault();
+    document.getElementById('fw-map').scrollIntoView({behavior: 'smooth', block: 'center'});
+    map.setView(m.getLatLng(), Math.max(map.getZoom(), 11));
+    m.openPopup();
+  });
+  var all = bounds.slice();
+  document.querySelectorAll('.fw-zoom').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var r = btn.getAttribute('data-region');
+      document.querySelectorAll('.fw-zoom').forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      map.closePopup();
+      if (r === 'all') { map.fitBounds(all, {padding: [28, 28]}); return; }
+      var pts = pins.filter(function(p){ return p.region === r; }).map(function(p){ return [p.lat, p.lon]; });
+      if (pts.length === 1) map.setView(pts[0], 12); else map.fitBounds(pts, {padding: [36, 36], maxZoom: 13});
+    });
+  });
+  window.__fwMap = map;
+})();
+</script>
+
+<script>
+(function(){
+  var skip = /(?:^|\.)(instagram\.com|facebook\.com|todayinak\.com)$/i;
+  document.addEventListener("click", function(ev){
+    var a = ev.target.closest && ev.target.closest("a[href]");
+    if (!a || !window.goatcounter || !goatcounter.count) return;
+    var href = a.getAttribute("href") || "";
+    if (href.charAt(0) === "#" || href.indexOf("mailto:") === 0) return;
+    var host = "";
+    try { host = a.hostname || ""; } catch (err) { return; }
+    if (!host || host === location.hostname) return;
+    if (skip.test(host)) return;
+    var name = (/\bsponsored\b/.test(a.getAttribute("rel") || "") ? "affiliate-" : "out-") + host.replace(/^www\./, "");
+    goatcounter.count({path: "/click/" + name, title: (a.textContent || "").replace(/\s+/g, " ").trim().slice(0, 80), event: true});
+  }, true);
+})();
+</script>
+</body>
+</html>
